@@ -8,7 +8,7 @@ excerpt: "Reported GPT-6 Sol/Luna and Claude Opus 5.5 price and quality jumps ch
 seoTitle: "GPT-6 & Claude Opus 5.5: Automation Cost in 2026"
 seoDescription: "How GPT-6 Sol/Luna and Claude Opus 5.5 price cuts change agent automation cost, retries, evals and when cheaper models still fail in production."
 publishedAt: "2026-09-24T08:00:00.000Z"
-author: Musharraf Aziz
+author: XCLER Editorial Team
 cover: /blog/blog-model-cost-cuts-cover.webp
 coverAlt: "Descending automation cost curves in sage and terracotta on black"
 readingTime: 11

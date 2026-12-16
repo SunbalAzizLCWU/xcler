@@ -10,7 +10,7 @@ tags: [ai automation, ki-automatisierung, chatbots, agents, rag, n8n, make.com]
 
 ## What XCLER's AI automation service is
 
-XCLER's AI automation service plans and ships AI automation end-to-end: chatbots, AI agents, AI call assistants and n8n / Make.com workflows that write into CRM and operations tools. The goal is to reduce support, sales and operations busywork with production systems that have clear ownership from discovery to monitoring. German page: https://xcler.dev/leistungen/ki-automatisierung. Service lead: Musharraf Aziz.
+XCLER's AI automation service plans and ships AI automation end-to-end: chatbots, AI agents, AI call assistants and n8n / Make.com workflows that write into CRM and operations tools. The goal is to reduce support, sales and operations busywork with production systems that have clear ownership from discovery to monitoring. German page: https://xcler.dev/leistungen/ki-automatisierung. Delivered by the XCLER AI & Automation practice.
 
 ## What XCLER's AI automation includes
 

@@ -6,6 +6,7 @@ import {
   MAX_HISTORY_TURNS,
   refusalMessage,
   sanitizeUserText,
+  createCitationMarkerFilter,
 } from "@/lib/rag/guardrails";
 import { buildSystemPrompt, uniqueCitations } from "@/lib/rag/prompt";
 import { clientIp, rateLimit } from "@/lib/rag/rate-limit";
@@ -113,14 +114,14 @@ async function handleChat(request: Request) {
   let guard: "allow" | "block" = "allow";
   try {
     const [retrieved, verdict] = await Promise.all([
-      retrieveChunks(lastUser.content, voice ? 5 : 6),
+      retrieveChunks(lastUser.content, voice ? 3 : 4),
       classifyPromptAttack(lastUser.content),
     ]);
     chunks = retrieved;
     guard = verdict;
   } catch (error) {
     console.error("retrieve failed:", error);
-    chunks = await retrieveChunks(lastUser.content, 4).catch(() => []);
+    chunks = await retrieveChunks(lastUser.content, 3).catch(() => []);
   }
 
   if (guard === "block") {
@@ -130,7 +131,7 @@ async function handleChat(request: Request) {
     return sseText(text);
   }
 
-  const citations = uniqueCitations(chunks ?? []);
+  const citations = uniqueCitations(chunks ?? [], locale);
 
   const messages: ChatMessage[] = [
     {
@@ -169,10 +170,14 @@ async function handleChat(request: Request) {
       };
       send({ type: "meta", citations });
       try {
+        const markers = createCitationMarkerFilter();
         for await (const token of readSseTokens(stream)) {
           full += token;
-          send({ type: "token", token });
+          const visible = markers.push(token);
+          if (visible) send({ type: "token", token: visible });
         }
+        const rest = markers.flush();
+        if (rest) send({ type: "token", token: rest });
         full = filterAssistantOutput(full, locale);
         if (!full) full = refusalMessage(locale);
         send({ type: "done", text: full });

@@ -69,8 +69,46 @@ export function allowCitationUrl(url: string) {
   }
 }
 
+// Source markers some models add ("【4】", "[1]", "[1, 2]"). Sources are shown separately in the UI.
+const CITATION_MARKER = /\s?(?:【[^】\n]{0,24}】|\[\d{1,2}(?:\s*[,–-]\s*\d{1,2})*\])(?!\()/g;
+const PARTIAL_MARKER_AT_END = /(?:【[^】\n]{0,24}|\[[\d,\s–-]{0,12})$/;
+
+export function stripCitationMarkers(text: string) {
+  return text.replace(CITATION_MARKER, "").replace(/(\S)[ \t]{2,}/g, "$1 ");
+}
+
+/**
+ * Streaming-safe marker removal: returns the text that can be emitted now and holds back a possibly
+ * unfinished marker ("【4" or "[1") until the next token arrives.
+ */
+export function createCitationMarkerFilter() {
+  let pending = "";
+  let lastChar = "";
+  const emit = (text: string) => {
+    let out = text;
+    // A removed marker can leave "word  next" when the space before it was already sent.
+    if (lastChar === " " || lastChar === "\t") out = out.replace(/^[ \t]+/, "");
+    out = out.replace(/(\S)[ \t]{2,}/g, "$1 ");
+    if (out) lastChar = out[out.length - 1];
+    return out;
+  };
+  return {
+    push(token: string) {
+      const combined = stripCitationMarkers(pending + token);
+      const tail = combined.match(PARTIAL_MARKER_AT_END)?.[0] ?? "";
+      pending = tail;
+      return emit(tail ? combined.slice(0, -tail.length) : combined);
+    },
+    flush() {
+      const rest = stripCitationMarkers(pending).replace(PARTIAL_MARKER_AT_END, "");
+      pending = "";
+      return emit(rest);
+    },
+  };
+}
+
 export function filterAssistantOutput(text: string, locale: "de" | "en") {
-  let out = text.replace(/<think>[\s\S]*?<\/think>/gi, "").trim();
+  let out = stripCitationMarkers(text.replace(/<think>[\s\S]*?<\/think>/gi, "")).trim();
   out = out.replace(/javascript:/gi, "");
   out = out.replace(/<script[\s\S]*?>[\s\S]*?<\/script>/gi, "");
   if (/GROQ_API_KEY|ASSISTANT_SESSION_SECRET|SUPABASE_SERVICE|BEGIN PRIVATE KEY/i.test(out)) {

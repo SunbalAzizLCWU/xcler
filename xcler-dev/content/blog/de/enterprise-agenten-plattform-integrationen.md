@@ -5,10 +5,10 @@ slug_en: enterprise-agent-platform-integrations
 slug_de: enterprise-agenten-plattform-integrationen
 title: "Job-Ready-Agenten: Salesforce, UiPath, Copilot und Vertex in einer Architektur"
 excerpt: "Agenten sitzen in CRM, RPA und No-Code-Clouds. So mischen Sie Agentforce, Power Automate, UiPath und Vertex, ohne fünf widersprüchliche Gehirne."
-seoTitle: "Enterprise-Agenten: Agentforce, UiPath, Copilot integrieren"
+seoTitle: "Enterprise-Agenten: Agentforce, UiPath & Copilot"
 seoDescription: "Salesforce Agentforce, Microsoft Copilot, UiPath und Vertex mit durablen Jobs, IAM und einer Orchestrierungsschicht für DACH-Teams verbinden."
 publishedAt: "2026-09-24T10:00:00.000Z"
-author: Musharraf Aziz
+author: XCLER Redaktion
 cover: /blog/blog-enterprise-agent-platforms-cover.webp
 coverAlt: "Enterprise-Plattformen mit Agenten auf charcoal Signal-Raster"
 readingTime: 12

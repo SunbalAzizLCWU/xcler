@@ -9,7 +9,7 @@ seoTitle: "KI-Pacing-Debatte erklärt: Frontier-Sicherheit für Firmen"
 seoDescription: "Die Pacing-Debatte bei Frontier-KI erklärt: gestaffelte Releases, Sicherheitstests, Red Teaming, EU AI Act und welche Fragen Firmen Anbietern stellen."
 publishedAt: "2026-09-20T09:00:00.000Z"
 updatedAt: "2026-09-23T09:00:00.000Z"
-author: Musharraf Aziz
+author: XCLER Redaktion
 cover: /blog/blog-frontier-pacing-cover.webp
 coverAlt: "Pacing-Debatte bei Frontier-KI – Leistungsstufen mit Sicherheitsprüfungen"
 readingTime: 7

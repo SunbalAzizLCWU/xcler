@@ -1,0 +1,300 @@
+import type { GeoPlace } from "./types";
+
+export const californiaPlaces: GeoPlace[] = [
+  {
+    slug: "california",
+    market: "us",
+    kind: "state",
+    name: { en: "California" },
+    area: { type: "State", name: "California", containedIn: { type: "Country", name: "United States" } },
+    updatedAt: "2026-12-16",
+    services: ["/services/ai-chatbots-agents", "/services/ai-automation", "/services/workflow-automation", "/services/web-development"],
+    caseStudies: ["overwatch-ai", "aegisflow", "green-navigator"],
+    blogEn: ["gdpr-compliant-ai-chatbot", "enterprise-multi-agent-systems-2026", "rag-chatbot-company-knowledge"],
+    nearby: ["los-angeles", "san-francisco", "san-diego", "san-jose"],
+    content: {
+      en: {
+        metaTitle: "AI Automation Agency for California Teams",
+        metaDescription:
+          "Production AI chatbots, RAG agents and workflow automation for California companies, designed around CCPA/CPRA and the state's bot disclosure law.",
+        h1: "AI automation for California companies",
+        eyebrow: "California · Pacific Time · remote delivery",
+        intro: [
+          "California buyers have seen every AI demo. What they want now is an assistant that answers correctly, respects privacy law and connects to the systems the business actually runs on. XCLER builds production AI chatbots, retrieval-augmented agents and n8n or Make.com workflows with evaluation, guardrails and a human handover path from day one.",
+          "This state page explains what California's privacy and bot-disclosure rules mean for an AI build and how we deliver remotely across the Pacific Time zone. Dedicated pages cover Los Angeles, San Francisco and the Bay Area, San Diego and San Jose.",
+        ],
+        marketHeading: "California's market: sophisticated buyers, strict rules",
+        market: [
+          "California is home to the densest concentration of software and AI companies in the world, but also to large entertainment, life sciences, logistics, agriculture and retail sectors. Many of the companies that most need automation are not tech companies at all: they are distributors, clinics, studios, property managers and DTC brands whose teams are buried in inboxes and spreadsheets.",
+          "Because buyers are sophisticated and competition for engineering talent is intense, a remote, senior automation team is often the practical choice for mid-sized companies that cannot hire a full in-house AI group.",
+        ],
+        industriesHeading: "California sectors we design for",
+        industries: [
+          { title: "SaaS and venture-backed startups", body: "Support deflection, onboarding agents and internal knowledge assistants with evaluation suites that can survive a demanding product team." },
+          { title: "Media, entertainment and creative production", body: "Asset and rights request workflows, production scheduling automation and research assistants over internal archives." },
+          { title: "Life sciences and healthcare", body: "Document-heavy processes such as intake, literature triage and SOP lookup, built around HIPAA-aware data handling." },
+          { title: "E-commerce, logistics and distribution", body: "Order-status assistants, returns automation and supplier communication flows across Shopify, ERP and 3PL systems." },
+        ],
+        useCasesHeading: "What we typically build in California",
+        useCases: [
+          { title: "Production RAG assistants with evaluation", body: "Assistants grounded in your documents, measured against a test set before launch and monitored for drift and failure cases after." },
+          { title: "Privacy-request and data workflows", body: "n8n flows that route consumer privacy requests (access, deletion, correction, opt-out) to the right systems and track deadlines." },
+          { title: "Agentic back-office automation", body: "Agents that read emails and documents, act through approved tools and leave an audit log, with a person approving consequential steps." },
+        ],
+        complianceHeading: "CCPA/CPRA, automated decisions and bot disclosure",
+        compliance: [
+          "The California Consumer Privacy Act as amended by the CPRA applies to for-profit businesses that meet its thresholds (an annual revenue threshold adjusted for inflation, buying, selling or sharing personal information of 100,000 or more consumers or households, or earning half of revenue from selling or sharing it). In-scope companies must honor access, deletion, correction and opt-out rights, and the California Privacy Protection Agency's regulations on risk assessments and automated decision-making technology add further obligations that phase in over 2026 and 2027. We document what personal data an assistant collects, why, and how it is deleted.",
+          "California's bot disclosure law (Business and Professions Code section 17940 and following) makes it unlawful to use a bot to mislead people about its artificial identity in order to incentivize a sale or influence a vote. Our chatbots and voice agents state clearly that they are AI, which is also simply good practice. This is an engineering summary, not legal advice.",
+        ],
+        deliveryHeading: "Remote delivery on Pacific Time",
+        delivery: [
+          "XCLER has no California office. We schedule discovery calls, workshops and reviews in Pacific Time business hours, then build asynchronously with written updates, so your team typically finds new progress at the start of the day.",
+          "Engagements start with a scoped pilot on one process, an agreed accuracy target and a launch checklist that includes privacy notices, AI disclosure and human escalation.",
+        ],
+        faq: [
+          { question: "Does the CCPA apply to my company?", answer: "Only if you meet one of its thresholds. If you do, your AI assistant must fit into your privacy notices and request handling. We design the data flow so that is straightforward; your counsel confirms applicability." },
+          { question: "Do chatbots need to say they are AI in California?", answer: "When a bot is used to incentivize a sale or influence a vote, California law requires that it not mislead people about being a bot. We disclose AI identity in every assistant we build." },
+          { question: "Can you work in Pacific Time?", answer: "Yes. Calls and workshops are scheduled in Pacific business hours; development continues asynchronously." },
+          { question: "Do you have a California office?", answer: "No. XCLER is a remote agency operating from Lahore, Pakistan, and we do not list addresses we do not have." },
+        ],
+      },
+    },
+  },
+  {
+    slug: "los-angeles",
+    market: "us",
+    kind: "city",
+    parent: "california",
+    name: { en: "Los Angeles" },
+    area: { type: "City", name: "Los Angeles", containedIn: { type: "State", name: "California" } },
+    updatedAt: "2026-12-16",
+    services: ["/services/ai-chatbots-agents", "/services/wordpress-shopify", "/services/workflow-automation"],
+    caseStudies: ["overwatch-ai", "visapath"],
+    blogEn: ["agentic-commerce-autonomous-shopping", "how-much-does-a-shopify-store-cost", "voice-multimodal-workflow-automation"],
+    nearby: ["san-diego", "san-francisco", "san-jose"],
+    content: {
+      en: {
+        metaTitle: "AI Automation Agency for Los Angeles",
+        metaDescription:
+          "AI shopping assistants, Shopify automation and production workflows for Los Angeles DTC brands, studios, agencies and logistics teams. Pacific Time.",
+        h1: "AI automation for Los Angeles brands and studios",
+        eyebrow: "Los Angeles · Pacific Time · remote delivery",
+        intro: [
+          "Los Angeles combines three economies that rarely sit together: entertainment and creative production, a dense cluster of direct-to-consumer and fashion brands, and the freight flowing through the ports of Los Angeles and Long Beach. Each has a different kind of manual work, and each benefits from automation in a different way.",
+          "XCLER builds AI shopping and support assistants, Shopify and commerce automation, and internal workflows for LA teams, delivered remotely in Pacific Time business hours.",
+        ],
+        marketHeading: "What makes LA automation different",
+        market: [
+          "DTC brands in LA live and die by conversion rate and customer experience. They need assistants that answer sizing, shipping and returns questions in the brand's voice, plus back-office flows that keep inventory, fulfillment and customer service aligned during drops and promotions.",
+          "Studios, agencies and production companies have the opposite problem: fewer customers but complex internal coordination, with call sheets, rights clearances, asset requests and vendor paperwork spread across email and shared drives.",
+        ],
+        industriesHeading: "Los Angeles sectors we build for",
+        industries: [
+          { title: "DTC, fashion and beauty brands", body: "Shopping assistants, returns automation and Shopify flows that connect storefront, 3PL and help desk." },
+          { title: "Entertainment, media and agencies", body: "Request intake, asset and rights tracking, scheduling automation and research assistants over internal archives." },
+          { title: "Ports, freight and wholesale", body: "Shipment status communication, document extraction and exception handling for importers and distributors." },
+        ],
+        useCasesHeading: "Typical Los Angeles projects",
+        useCases: [
+          { title: "Brand-voice shopping assistant", body: "Answers product, sizing, shipping and returns questions from your catalog and policies, recommends products and hands off to support with the conversation attached." },
+          { title: "Drop and promotion runbooks", body: "Make.com or n8n flows that coordinate inventory alerts, customer messaging and support macros before, during and after a launch." },
+          { title: "Production request automation", body: "Turns emailed and form-based requests into structured tickets, assigns owners and chases missing approvals automatically." },
+        ],
+        complianceHeading: "Privacy and AI rules for LA consumer brands",
+        compliance: [
+          "Consumer brands that reach CCPA/CPRA thresholds must give shoppers notice at collection, honor opt-outs of sale and sharing (including Global Privacy Control signals) and process access and deletion requests. A shopping assistant collects personal data, so it must sit inside that framework; we limit what it stores and connect deletion requests to the conversation logs.",
+          "California's bot disclosure statute requires bots used to drive sales not to mislead users about being bots, so assistants identify themselves as AI. For creative work, we also keep likeness and voice cloning out of scope unless you hold the rights and consents, a topic California has been actively legislating on.",
+        ],
+        deliveryHeading: "How we work with LA teams",
+        delivery: [
+          "XCLER works remotely and has no Los Angeles office. Calls run in Pacific Time, and we align launches with your marketing calendar so new assistants are tested before high-traffic periods.",
+          "Every commerce assistant ships with conversation analytics that show which questions it answered, which it escalated and where your product content needs work.",
+        ],
+        faq: [
+          { question: "Do you work with Shopify Plus brands?", answer: "Yes. We build assistants and automations on Shopify and Shopify Plus, connected to your help desk, 3PL and marketing tools." },
+          { question: "Can the assistant match our brand voice?", answer: "Yes, within guardrails. We define tone guidelines, test responses against examples and keep factual answers tied to your catalog and policies." },
+          { question: "Is there an LA office?", answer: "No. XCLER is a remote agency operating from Lahore, Pakistan, working in Pacific Time for Los Angeles clients." },
+          { question: "Can you automate work outside e-commerce?", answer: "Yes. Request intake, scheduling, document processing and internal knowledge assistants are common projects for agencies and production companies." },
+        ],
+      },
+    },
+  },
+  {
+    slug: "san-francisco",
+    market: "us",
+    kind: "city",
+    parent: "california",
+    name: { en: "San Francisco Bay Area" },
+    area: { type: "City", name: "San Francisco", containedIn: { type: "State", name: "California" } },
+    updatedAt: "2026-12-16",
+    services: ["/services/ai-chatbots-agents", "/services/ai-automation", "/services/app-development"],
+    caseStudies: ["overwatch-ai", "aegisflow"],
+    blogEn: ["enterprise-multi-agent-systems-2026", "agent-memory-benchmarks-reliability", "decoupled-architectures-computer-use-agents"],
+    nearby: ["san-jose", "los-angeles", "san-diego"],
+    content: {
+      en: {
+        metaTitle: "AI Agent Development for the Bay Area",
+        metaDescription:
+          "Senior remote engineering for San Francisco and Bay Area startups: production RAG agents, evaluation harnesses, tool-calling automation and AI MVPs.",
+        h1: "AI agent engineering for San Francisco and the Bay Area",
+        eyebrow: "San Francisco Bay Area · Pacific Time · remote delivery",
+        intro: [
+          "In the Bay Area, building an AI prototype is easy. Getting an agent to behave reliably in production, under real traffic, with real customer data, is the hard part, and it is where most internal roadmaps slip. XCLER is a remote engineering team that takes agents from promising demo to monitored production system.",
+          "We work with startups and scale-ups that need extra senior capacity for a defined scope: a RAG assistant, an evaluation harness, a tool-calling agent integrated with internal APIs, or an AI-first MVP. Calls run in Pacific Time; the build continues asynchronously.",
+        ],
+        marketHeading: "Why Bay Area teams bring in outside help",
+        market: [
+          "Hiring experienced AI engineers in San Francisco is slow and expensive, and in-house teams are usually committed to the core product. Automation of support, sales operations or internal knowledge often sits in the backlog for quarters.",
+          "A focused external team can own that scope end to end, with code in your repository, your cloud account and your conventions, and hand it back with documentation when it is done.",
+        ],
+        industriesHeading: "Bay Area teams we typically support",
+        industries: [
+          { title: "B2B SaaS companies", body: "In-product assistants, support deflection and onboarding agents connected to your docs, tickets and product data." },
+          { title: "AI-native startups", body: "Evaluation harnesses, retrieval pipelines, guardrails and observability so your agent's quality is measured, not guessed." },
+          { title: "Fintech and security startups", body: "Agents with strict tool permissions, audit logs and human approval paths for actions that move money or change access." },
+        ],
+        useCasesHeading: "Typical Bay Area engagements",
+        useCases: [
+          { title: "From prototype to production agent", body: "Harden a working prototype: retrieval quality, tool schemas, retries, rate limits, tracing and a regression suite that runs on every change." },
+          { title: "Evaluation and monitoring setup", body: "Golden datasets from real conversations, automated scoring, dashboards and alerting for hallucinations, refusals and latency." },
+          { title: "AI-first MVP", body: "A Next.js product with an LLM core, authentication, billing and analytics, built to be handed to your future in-house team." },
+        ],
+        complianceHeading: "Privacy, automated decisions and enterprise readiness",
+        compliance: [
+          "Startups selling to enterprises are asked about data handling long before they reach CCPA thresholds. We design for it early: data minimization in prompts and logs, retention limits, provider settings that exclude your data from training, and documentation that supports SOC 2 and vendor security questionnaires.",
+          "If your product makes or supports significant decisions about consumers, the California Privacy Protection Agency's rules on automated decision-making technology and risk assessments, phasing in during 2026 and 2027, may apply once you are in scope. We help you build the logging, explanations and opt-out paths those rules expect; your counsel decides what applies.",
+        ],
+        deliveryHeading: "Working style for Bay Area teams",
+        delivery: [
+          "XCLER has no San Francisco office. We join your Slack, work in your GitHub and ship through your CI. Planning and reviews happen in Pacific Time; most implementation happens while your team is offline, so pull requests are waiting in the morning.",
+          "Engagements are scoped in weeks, with a written definition of done, measurable quality targets and a handover session for the engineers who will own the system.",
+        ],
+        faq: [
+          { question: "Will the code live in our repository?", answer: "Yes. We work in your repositories and cloud accounts by default, so you own everything from the first commit." },
+          { question: "Which model providers do you work with?", answer: "We are provider-neutral and commonly work with OpenAI, Anthropic, Google and open-weight models, choosing per task on quality, latency, cost and data terms." },
+          { question: "Can you help with SOC 2 questions about our AI features?", answer: "We provide architecture and data-flow documentation that supports SOC 2 and security questionnaires. We are not an auditor." },
+          { question: "Are you based in San Francisco?", answer: "No. XCLER is fully remote, operating from Lahore, Pakistan, and works in Pacific Time with Bay Area clients." },
+        ],
+      },
+    },
+  },
+  {
+    slug: "san-diego",
+    market: "us",
+    kind: "city",
+    parent: "california",
+    name: { en: "San Diego" },
+    area: { type: "City", name: "San Diego", containedIn: { type: "State", name: "California" } },
+    updatedAt: "2026-12-16",
+    services: ["/services/ai-automation", "/services/ai-chatbots-agents", "/services/workflow-automation"],
+    caseStudies: ["green-navigator", "overwatch-ai"],
+    blogEn: ["ai-research-agents-scientific-discovery", "rag-chatbot-company-knowledge", "generative-ai-use-cases-sme"],
+    nearby: ["los-angeles", "san-jose", "san-francisco"],
+    content: {
+      en: {
+        metaTitle: "AI Automation for San Diego Life Sciences",
+        metaDescription:
+          "Research assistants, document AI and workflow automation for San Diego biotech, medical device, defense-adjacent and cross-border trade teams.",
+        h1: "AI automation for San Diego teams",
+        eyebrow: "San Diego · Pacific Time · remote delivery",
+        intro: [
+          "San Diego's economy is built on research and engineering: one of the largest life sciences clusters in the country around Torrey Pines and Sorrento Valley, wireless and telecom engineering, a major Navy presence with its contractor ecosystem, and trade across the border with Tijuana. The common thread is documentation, and lots of it.",
+          "XCLER builds AI research assistants, document automation and internal knowledge tools for San Diego teams, delivered remotely on Pacific Time.",
+        ],
+        marketHeading: "Documentation is the bottleneck",
+        market: [
+          "Biotech and medical device companies maintain protocols, SOPs, regulatory correspondence and literature libraries that scientists search by memory. Engineering firms maintain specifications and test reports. Cross-border manufacturers juggle customs paperwork in English and Spanish.",
+          "Retrieval-augmented assistants with citations, combined with workflows that route and summarize documents, give these teams back hours every week without replacing the expert judgment their work depends on.",
+        ],
+        industriesHeading: "San Diego sectors we support",
+        industries: [
+          { title: "Biotech and life sciences", body: "Literature triage, SOP and protocol assistants and document workflows that keep regulated records intact." },
+          { title: "Medical devices and diagnostics", body: "Complaint intake classification, quality documentation lookup and supplier communication automation." },
+          { title: "Engineering, telecom and defense-adjacent firms", body: "Internal knowledge assistants over specifications and reports, deployed with strict access control." },
+          { title: "Cross-border manufacturing and trade", body: "Bilingual English and Spanish document extraction and shipment communication across the US-Mexico border." },
+        ],
+        useCasesHeading: "Typical San Diego projects",
+        useCases: [
+          { title: "Research and literature assistant", body: "Searches your internal reports and selected public literature, summarizes findings and always shows the source passage." },
+          { title: "SOP and quality assistant", body: "Answers procedure questions from controlled documents only, shows the document version and logs every query for quality review." },
+          { title: "Bilingual trade document flows", body: "Extracts fields from Spanish and English invoices and customs documents and updates your ERP or TMS." },
+        ],
+        complianceHeading: "Regulated data and research integrity",
+        compliance: [
+          "Life sciences teams may handle health information covered by HIPAA or the California Confidentiality of Medical Information Act, and records subject to FDA expectations such as 21 CFR Part 11 for electronic records. We keep assistants read-only on controlled documents, avoid patient data unless the architecture is approved for it, and maintain audit logs. Validation of GxP systems remains your quality team's decision.",
+          "Companies within CCPA/CPRA thresholds must also cover employee and contact data in their privacy program. For defense-adjacent clients we only work on unclassified, non-export-controlled business processes.",
+        ],
+        deliveryHeading: "How we work with San Diego teams",
+        delivery: [
+          "XCLER is remote and has no San Diego office. Workshops and reviews take place in Pacific Time, and we work with your IT and quality teams on hosting, access and documentation requirements before any data is connected.",
+          "We start with a small, measurable pilot, for example one SOP library or one document type, and expand once accuracy is proven on your own material.",
+        ],
+        faq: [
+          { question: "Can the assistant cite its sources?", answer: "Yes. Every answer links to the document passages it used, and the assistant says when it cannot find a supported answer." },
+          { question: "Is this suitable for GxP environments?", answer: "We build with audit trails, version awareness and access control, but validation for GxP use is a decision for your quality organization." },
+          { question: "Do you support Spanish documents?", answer: "Yes. Extraction and assistants can work across English and Spanish, with accuracy measured per language." },
+          { question: "Do you have a San Diego office?", answer: "No. XCLER is a remote agency operating from Lahore, Pakistan, working with San Diego clients in Pacific Time." },
+        ],
+      },
+    },
+  },
+  {
+    slug: "san-jose",
+    market: "us",
+    kind: "city",
+    parent: "california",
+    name: { en: "San Jose" },
+    area: { type: "City", name: "San Jose", containedIn: { type: "State", name: "California" } },
+    updatedAt: "2026-12-16",
+    services: ["/services/ai-automation", "/services/workflow-automation", "/services/app-development"],
+    caseStudies: ["aegisflow", "green-navigator"],
+    blogEn: ["agent-infrastructure-gpu-cpu-on-device", "enterprise-agent-platform-integrations", "ai-agents-vs-workflow-automation"],
+    nearby: ["san-francisco", "los-angeles", "san-diego"],
+    content: {
+      en: {
+        metaTitle: "AI Automation for San Jose and South Bay",
+        metaDescription:
+          "Engineering knowledge assistants, supply chain workflows and enterprise integrations for San Jose semiconductor, hardware and enterprise software teams.",
+        h1: "AI automation for San Jose and the South Bay",
+        eyebrow: "San Jose · Pacific Time · remote delivery",
+        intro: [
+          "San Jose and the South Bay are the hardware end of Silicon Valley: semiconductor companies, equipment makers, networking vendors and enterprise software firms with long product cycles, complex supply chains and enormous amounts of engineering documentation. Automation here is less about chatbots for consumers and more about making engineers, support teams and operations faster.",
+          "XCLER builds engineering knowledge assistants, supply chain and order workflows and integrations with enterprise systems, delivered remotely in Pacific Time.",
+        ],
+        marketHeading: "Hardware cycles, enterprise systems",
+        market: [
+          "Hardware companies run on ERP, PLM and ticketing systems that rarely talk to each other well. Field applications engineers and support teams search datasheets, errata and past tickets to answer customer questions. Supply chain teams chase confirmations from suppliers by email.",
+          "Well-scoped AI and workflow automation sits between these systems: it reads, classifies and drafts, while the systems of record stay authoritative and people approve anything consequential.",
+        ],
+        industriesHeading: "South Bay sectors we support",
+        industries: [
+          { title: "Semiconductors and equipment", body: "Engineering knowledge assistants over datasheets, application notes and resolved support cases, with strict access scoping." },
+          { title: "Networking and hardware vendors", body: "Support case triage, RMA workflows and customer-facing documentation assistants." },
+          { title: "Enterprise software", body: "Integration workflows between CRM, billing and support, plus internal assistants for sales engineering." },
+        ],
+        useCasesHeading: "Typical San Jose projects",
+        useCases: [
+          { title: "Field and support engineering assistant", body: "Answers technical questions from approved documentation and closed tickets, with citations and confidence signals for engineers." },
+          { title: "Supplier and order communication workflows", body: "n8n flows that send, track and parse supplier confirmations and flag delays or mismatches in your ERP." },
+          { title: "RMA and case triage automation", body: "Classifies incoming cases, gathers missing details from the customer and routes them with a summary to the right team." },
+        ],
+        complianceHeading: "IP protection, export rules and privacy",
+        compliance: [
+          "For hardware and semiconductor clients the biggest risk is intellectual property leakage. We use enterprise model agreements that exclude training on your data, keep retrieval indexes in your cloud and scope document access per team. Technical data subject to export controls (EAR or ITAR) stays out of scope unless your export compliance team has approved the architecture and hosting.",
+          "Employee and customer contact data processed by assistants falls under CCPA/CPRA for companies in scope, including notice, access and deletion obligations, so logs are retained only as long as needed.",
+        ],
+        deliveryHeading: "Delivery for South Bay teams",
+        delivery: [
+          "XCLER works remotely and has no San Jose office. We coordinate in Pacific Time, deploy into your cloud tenancy and follow your change-management process for production systems.",
+          "Pilots are measured against a baseline such as time to answer a support case or supplier confirmation lead time, so the decision to scale is based on data.",
+        ],
+        faq: [
+          { question: "Can retrieval run entirely in our cloud?", answer: "Yes. Indexes, workflows and logs can live in your AWS, Azure or GCP tenancy, with model calls going only to providers you approve." },
+          { question: "Do you work with SAP or Oracle ERP?", answer: "We integrate through available APIs, middleware or file exchange. Feasibility depends on your setup and is checked in discovery." },
+          { question: "How do you handle export-controlled data?", answer: "By default we exclude it. Any exception requires your export compliance team's approval of hosting, access and providers." },
+          { question: "Is XCLER located in San Jose?", answer: "No. We are a remote agency operating from Lahore, Pakistan, serving South Bay clients in Pacific Time." },
+        ],
+      },
+    },
+  },
+];

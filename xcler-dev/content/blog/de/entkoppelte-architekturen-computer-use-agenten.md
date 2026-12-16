@@ -9,7 +9,7 @@ seoTitle: "Entkoppelte Architektur für Computer-Use-Agenten (2026)"
 seoDescription: "Computer-Use- und Browser-Agenten skalierbar bauen: Wahrnehmung, schnelle Entscheidungsmodelle und Frontier-LLMs trennen. Architektur, Kosten, Latenz, Fallstricke."
 publishedAt: "2026-09-21T09:00:00.000Z"
 updatedAt: "2026-09-23T09:00:00.000Z"
-author: Musharraf Aziz
+author: XCLER Redaktion
 cover: /blog/blog-decoupled-agents-cover.webp
 coverAlt: "Entkoppelte Architektur für Computer-Use-Agenten trennt schnelle Entscheidungen von Textgenerierung"
 readingTime: 8

@@ -10,7 +10,7 @@ tags: [workflow automation, n8n, make.com, zapier, gohighlevel, process automati
 
 ## What XCLER's workflow automation service is
 
-XCLER works as an n8n agency and Make.com agency. XCLER builds workflow automation that removes repetitive handoffs between tools — syncing CRM, messaging, inboxes, billing and operations — and replaces fragile spreadsheets and manual copy-paste. German page: https://xcler.dev/leistungen/workflow-automatisierung. Service lead: Musharraf Aziz.
+XCLER works as an n8n agency and Make.com agency. XCLER builds workflow automation that removes repetitive handoffs between tools — syncing CRM, messaging, inboxes, billing and operations — and replaces fragile spreadsheets and manual copy-paste. German page: https://xcler.dev/leistungen/workflow-automatisierung. Delivered by the XCLER AI & Automation practice.
 
 ## Which automation tools XCLER uses
 

@@ -8,7 +8,7 @@ excerpt: "Google Agent Builder, n8n-MCP-Server, mit denen Agenten Workflows schr
 seoTitle: "No-Code- und Low-Code-KI-Agent-Builder (2026)"
 seoDescription: "Vertex Agent Builder, n8n-MCP und UiPath-No-Code-Agenten: wer bauen darf, was zu steuern ist und wann Engineering die Produktion besitzen muss."
 publishedAt: "2026-09-22T10:00:00.000Z"
-author: Musharraf Aziz
+author: XCLER Redaktion
 cover: /blog/blog-nocode-agent-builder-cover.webp
 coverAlt: "No-Code-Agent-Builder-Canvas in Signal-Sage und Charcoal"
 readingTime: 11

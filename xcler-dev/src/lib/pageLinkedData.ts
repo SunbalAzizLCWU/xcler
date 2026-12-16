@@ -26,7 +26,6 @@ type PageGraphInput = {
  */
 export function buildPageLinkedDataGraph(input: PageGraphInput) {
   const absoluteUrl = getAbsoluteCanonical(input.locale, input.path);
-  const webpageId = `${absoluteUrl}#webpage`;
   const breadcrumbId = `${absoluteUrl}#breadcrumb`;
   const imageId = `${absoluteUrl}#primaryimage`;
   const imageUrl = input.primaryImageUrl ?? `${BASE_URL}/og-image-v2.webp`;

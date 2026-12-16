@@ -10,7 +10,7 @@ tags: [web development, nextjs, website, seo, core web vitals, webentwicklung]
 
 ## What XCLER's web development service is
 
-XCLER builds custom websites and web applications with Next.js that load fast, rank in search and convert visitors into enquiries — especially for B2B teams in Germany and DACH. XCLER's web delivery is not template assembly: it combines Next.js architecture, API data flows, clean information design and measurable conversion paths. German page: https://xcler.dev/leistungen/webentwicklung. Service lead: Abeel Mehr.
+XCLER builds custom websites and web applications with Next.js that load fast, rank in search and convert visitors into enquiries — especially for B2B teams in Germany and DACH. XCLER's web delivery is not template assembly: it combines Next.js architecture, API data flows, clean information design and measurable conversion paths. German page: https://xcler.dev/leistungen/webentwicklung. Delivered by the XCLER Product Engineering practice.
 
 ## What XCLER's web development includes
 

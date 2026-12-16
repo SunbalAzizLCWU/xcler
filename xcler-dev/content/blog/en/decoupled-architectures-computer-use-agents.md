@@ -5,11 +5,11 @@ slug_en: decoupled-architectures-computer-use-agents
 slug_de: entkoppelte-architekturen-computer-use-agenten
 title: "Decoupled Architectures for Computer-Use Agents: Fast Decisions, Smart Prose"
 excerpt: "Why sending a full screenshot to a frontier model on every click does not scale, and how splitting perception, fast decisions and language generation fixes it."
-seoTitle: "Decoupled Architecture for Computer-Use Agents (2026 Guide)"
+seoTitle: "Decoupled Architecture for Computer-Use Agents"
 seoDescription: "How to build computer-use and browser agents that scale: split perception, fast decision models and frontier LLMs. Architecture, costs, latency and pitfalls."
 publishedAt: "2026-09-21T09:00:00.000Z"
 updatedAt: "2026-09-23T09:00:00.000Z"
-author: Musharraf Aziz
+author: XCLER Editorial Team
 cover: /blog/blog-decoupled-agents-cover.webp
 coverAlt: "Decoupled computer-use agent architecture separating fast decisions from language generation"
 readingTime: 8

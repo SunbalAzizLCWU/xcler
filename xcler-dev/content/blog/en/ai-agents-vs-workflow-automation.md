@@ -8,7 +8,7 @@ excerpt: "Agentic AI is the hype of the year, but most business processes still 
 seoTitle: "AI Agents vs Workflow Automation: When to Use Agentic AI"
 seoDescription: "AI agents vs deterministic workflows explained: costs, reliability, auditability, a decision chart and hybrid patterns for n8n and Make in B2B companies."
 publishedAt: "2026-09-11T08:00:00.000Z"
-author: Musharraf Aziz
+author: XCLER Editorial Team
 cover: /blog/blog-ai-agents-vs-workflows-cover.webp
 coverAlt: "AI agents versus deterministic workflow automation comparison"
 readingTime: 6

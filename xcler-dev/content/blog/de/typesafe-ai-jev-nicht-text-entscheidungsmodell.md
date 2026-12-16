@@ -5,11 +5,11 @@ slug_en: typesafe-ai-jev-non-text-decision-model
 slug_de: typesafe-ai-jev-nicht-text-entscheidungsmodell
 title: "Jev von TypeSafe AI: Das Entscheidungsmodell ohne Text erklärt"
 excerpt: "Jev liefert typisierte Auswahlen, Scores und Wahrscheinlichkeiten in einem parallelen Durchlauf statt Text. Was es ist, wofür es taugt und wie Sie es testen."
-seoTitle: "Jev von TypeSafe AI erklärt: Entscheidungsmodell ohne Text"
+seoTitle: "TypeSafe AI Jev: Entscheidungsmodell ohne Text"
 seoDescription: "Jev von TypeSafe AI erklärt: ein Entscheidungsmodell, das typisierte Auswahlen und Scores statt Text liefert. Latenz, Kosten, Einsatzfälle, Grenzen und Rollout."
 publishedAt: "2026-09-22T09:00:00.000Z"
 updatedAt: "2026-09-23T09:00:00.000Z"
-author: Musharraf Aziz
+author: XCLER Redaktion
 cover: /blog/blog-jev-decision-model-cover.webp
 coverAlt: "Jev von TypeSafe AI – Entscheidungsmodell mit typisierten Ausgaben statt Text"
 readingTime: 10

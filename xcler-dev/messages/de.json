@@ -12,16 +12,16 @@
     "close": "Chat schliessen",
     "eyebrow": "XCLER Assistent",
     "title": "Fragen zu Leistungen, Preisen oder Ablauf.",
-    "gateIntro": "Bitte Name und E-Mail angeben — danach koennen Sie chatten oder sprechen.",
+    "gateIntro": "Bitte Name und E-Mail angeben — danach können Sie chatten oder sprechen.",
     "nameLabel": "Name",
     "emailLabel": "E-Mail",
-    "start": "Gespraech starten",
+    "start": "Gespräch starten",
     "privacy": "Chats werden 30 Tage gespeichert, um Antworten zu verbessern. Audio wird nicht gespeichert.",
     "placeholder": "Fragen Sie nach Chatbot, Workflow oder Projekt…",
     "send": "Senden",
     "voice": "Zum Sprechen tippen",
     "voiceStop": "Stopp & senden",
-    "listening": "Ich hoere zu",
+    "listening": "Ich höre zu",
     "speaking": "XCLER spricht",
     "thinking": "Ich suche das nach…",
     "error": "Etwas ist schiefgelaufen. Bitte erneut versuchen oder hello@xcler.dev schreiben.",
@@ -29,26 +29,27 @@
     "citations": "Quellen",
     "switchToText": "Text",
     "switchToVoice": "Sprache",
-    "gateInvalid": "Bitte einen gueltigen Namen und eine E-Mail angeben.",
+    "gateInvalid": "Bitte einen gültigen Namen und eine E-Mail angeben.",
     "statusIdle": "Bereit, wenn Sie es sind",
-    "welcome": "Hallo {name}. Was moechten Sie automatisieren oder bauen?",
+    "welcome": "Hallo {name}. Was möchten Sie automatisieren oder bauen?",
     "endChat": "Chat beenden",
     "ending": "Wird beendet…",
-    "endedIdle": "Dieser Chat wurde nach 10 Minuten Inaktivitaet beendet. Starten Sie erneut, wenn Sie weiter Hilfe brauchen.",
-    "endedManual": "Chat beendet. Starten Sie jederzeit ein neues Gespraech."
+    "endedIdle": "Dieser Chat wurde nach 10 Minuten Inaktivität beendet. Starten Sie erneut, wenn Sie weiter Hilfe brauchen.",
+    "endedManual": "Chat beendet. Starten Sie jederzeit ein neues Gespräch."
   },
   "Footer": {
     "cta": {
       "headingLine1": "Sagen Sie uns, was Sie",
       "headingLine2": "automatisieren oder bauen wollen.",
-      "description": "Wir antworten mit einem klaren naechsten Schritt — meist innerhalb von 24 Stunden.",
+      "description": "Wir antworten mit einem klaren nächsten Schritt — meist innerhalb von 24 Stunden.",
       "button": "XCLER kontaktieren"
     },
-    "brandDescription": "XCLER ist Ihre KI-Automatisierungsagentur fuer Chatbots, n8n, Make.com und Webentwicklung-Agentur-Lieferung in Deutschland, DACH und remote US.",
+    "brandDescription": "XCLER ist Ihre KI-Automatisierungsagentur für Chatbots, n8n, Make.com und Webentwicklung-Agentur-Lieferung in Deutschland, DACH und remote US.",
     "sections": {
       "services": "Leistungen",
       "company": "Unternehmen",
-      "legal": "Rechtliches"
+      "legal": "Rechtliches",
+      "regions": "Regionen"
     },
     "links": {
       "services": {
@@ -62,7 +63,7 @@
         "shopifyGermany": "Shopify Deutschland"
       },
       "company": {
-        "about": "Ueber uns",
+        "about": "Über uns",
         "contact": "Kontakt",
         "work": "Projekte",
         "blog": "Blog",
@@ -73,6 +74,10 @@
         "privacy": "Datenschutz",
         "cookies": "Cookies",
         "terms": "AGB"
+      },
+      "regions": {
+        "hubDach": "KI-Agentur DACH",
+        "hubUsa": "USA (English)"
       }
     },
     "contact": {
@@ -83,11 +88,11 @@
   },
   "Metadata": {
     "siteTitle": "XCLER — KI-Automatisierungsagentur | Chatbots, n8n & Make.com",
-    "siteDescription": "XCLER ist eine KI-Automatisierungsagentur in Deutschland fuer KI-Chatbots, RAG-Agenten, n8n- und Make.com-Workflow-Automatisierung sowie Webentwicklung fuer DACH, Benelux und remote US-Teams.",
-    "pageTitle": "XCLER — KI-Automatisierungsagentur Deutschland",
-    "pageDescription": "KI-Automatisierungsagentur fuer Chatbots, Agenten, n8n und Make.com. XCLER liefert zusaetzlich Web und Commerce fuer Deutschland, DACH, Benelux und remote US-Maerkte.",
-    "homeTitle": "KI-Automatisierungsagentur fuer Chatbots, Agenten und Workflows",
-    "homeDescription": "XCLER ist eine KI-Automatisierungsagentur fuer Chatbots, RAG-Agenten und n8n-/Make.com-Workflows in Deutschland, DACH und Benelux — plus Webentwicklung, wenn Ihr Produkt eine Flaeche braucht."
+    "siteDescription": "XCLER ist eine KI-Automatisierungsagentur für Deutschland für KI-Chatbots, RAG-Agenten, n8n- und Make.com-Workflow-Automatisierung sowie Webentwicklung für DACH, Benelux und remote US-Teams.",
+    "pageTitle": "XCLER – KI-Agentur für Automatisierung",
+    "pageDescription": "KI-Automatisierungsagentur für Chatbots, Agenten, n8n und Make.com. XCLER liefert zusätzlich Web und Commerce für Deutschland, DACH, Benelux und remote US-Märkte.",
+    "homeTitle": "KI-Agentur für Automatisierung, Chatbots & n8n",
+    "homeDescription": "KI-Agentur für Automatisierung: KI-Chatbots, RAG-Agenten und n8n- oder Make.com-Workflows für Unternehmen in Deutschland, Österreich und der Schweiz."
   },
   "home": {
     "heroTitle": "Wir bauen",
@@ -99,22 +104,23 @@
     "work": "Projekte",
     "about": "Über uns",
     "blog": "Blog",
+    "regions": "Regionen",
     "pricing": "Preise",
     "contactBtn": "Kontakt"
   },
   "Hero": {
-    "title": "KI-Automatisierungsagentur fuer Chatbots, Agenten und Workflows.",
-    "subtitle": "XCLER ist eine KI-Automatisierungsagentur fuer KI-Chatbots, RAG-Agenten und Workflow-Automatisierung. Wir bauen KI-Call-Agenten sowie Make.com- und n8n-Automatisierungen fuer B2B-Teams in Deutschland, DACH, den Niederlanden und Belgien — inklusive Berlin, Muenchen, Hamburg, Frankfurt, Koeln, Amsterdam, Rotterdam und Bruessel — sowie remote fuer US-Kunden in Kalifornien, Florida und Chicago. Wenn Automatisierung eine Produktflaeche braucht, liefern wir auch Next.js-Webentwicklung und Shopify-Commerce.",
-    "headlineTop": "KI-Automatisierungsagentur fuer Chatbots, Agenten und Workflows.",
+    "title": "KI-Automatisierungsagentur für Chatbots, Agenten und Workflows.",
+    "subtitle": "XCLER ist eine KI-Automatisierungsagentur für KI-Chatbots, RAG-Agenten und Workflow-Automatisierung. Wir bauen KI-Call-Agenten sowie Make.com- und n8n-Automatisierungen für B2B-Teams in Deutschland, DACH, den Niederlanden und Belgien — inklusive Berlin, München, Hamburg, Frankfurt, Köln, Amsterdam, Rotterdam und Brüssel — sowie remote für US-Kunden in Kalifornien, Florida und Chicago. Wenn Automatisierung eine Produktfläche braucht, liefern wir auch Next.js-Webentwicklung und Shopify-Commerce.",
+    "headlineTop": "KI-Automatisierungsagentur für Chatbots, Agenten und Workflows.",
     "headlineBottom": "",
-    "supportLine": "KI-Chatbots, RAG-Agenten und n8n-/Make.com-Workflows, die Leads qualifizieren und Ops-Arbeit reduzieren — gebaut fuer Teams in Deutschland, DACH und darueber hinaus.",
+    "supportLine": "KI-Chatbots, RAG-Agenten und n8n-/Make.com-Workflows, die Leads qualifizieren und Ops-Arbeit reduzieren — gebaut für Teams in Deutschland, DACH und darüber hinaus.",
     "cta": "Mit XCLER automatisieren",
     "availabilityBadge": "JETZT FUER NEUE PROJEKTE VERFUEGBAR",
     "lineOne": "Wir automatisieren",
     "lineTwoPrefix": "mit",
     "lineTwoEmphasis": "KI-Systemen",
     "lineTwoSuffix": "die liefern.",
-    "description": "XCLER liefert zuerst KI-Automatisierung — Chatbots, Agenten, RAG, Make.com und n8n — und danach Web, Apps und Commerce, wenn Ihr Produkt eine Flaeche braucht. Gebaut fuer DACH und Remote-US-Teams.",
+    "description": "XCLER liefert zuerst KI-Automatisierung — Chatbots, Agenten, RAG, Make.com und n8n — und danach Web, Apps und Commerce, wenn Ihr Produkt eine Fläche braucht. Gebaut für DACH und Remote-US-Teams.",
     "primaryCta": "Automatisierungs-Discovery starten",
     "secondaryCta": "Projekte ansehen",
     "scrollLabel": "Scrollen",
@@ -146,11 +152,11 @@
     "eyebrow": "Was wir anbieten",
     "headingLine1": "Leistungen, die wir",
     "headingLine2": "mit klarem Business-Impact liefern.",
-    "ledBy": "Verantwortet von",
+    "ledBy": "Zuständiger Bereich",
     "learnMore": "Details",
     "service1": {
       "title": "Webentwicklung-Agentur Deutschland",
-      "description": "Performante Next.js-Sites und Plattformen mit starken Core Web Vitals und SEO — Ihre Webentwicklung-Agentur in Berlin und DACH."
+      "description": "Performante Next.js-Sites und Plattformen mit starken Core Web Vitals und SEO — Ihre Webentwicklung-Agentur für Deutschland und DACH."
     },
     "service2": {
       "title": "Custom SaaS & App-Entwicklung",
@@ -166,16 +172,16 @@
     },
     "service5": {
       "title": "KI-Automatisierungsagentur",
-      "description": "KI Automatisierung mit RAG-Chatbots, KI-Agenten und n8n-/Make-Workflows — Ihre KI-Automatisierungsagentur in Deutschland."
+      "description": "KI Automatisierung mit RAG-Chatbots, KI-Agenten und n8n-/Make-Workflows — Ihre KI-Automatisierungsagentur für Deutschland."
     }
   },
   "HomeSeo": {
     "eyebrow": "Zuerst KI-Automatisierungsagentur",
-    "intro": "XCLER ist eine KI-Automatisierungsagentur fuer KI-Chatbots, RAG-Agenten und Workflow-Automatisierung. Wir bauen KI-Call-Agenten sowie Make.com- und n8n-Automatisierungen fuer B2B-Teams in Deutschland, DACH, den Niederlanden und Belgien — inklusive Berlin, Muenchen, Hamburg, Frankfurt, Koeln, Amsterdam, Rotterdam und Bruessel — sowie remote fuer US-Kunden in Kalifornien, Florida und Chicago. Wenn Automatisierung eine Produktflaeche braucht, liefern wir auch Next.js-Webentwicklung sowie Shopify- und WordPress-Commerce.",
+    "intro": "XCLER ist eine KI-Automatisierungsagentur für KI-Chatbots, RAG-Agenten und Workflow-Automatisierung. Wir bauen KI-Call-Agenten sowie Make.com- und n8n-Automatisierungen für B2B-Teams in Deutschland, DACH, den Niederlanden und Belgien — inklusive Berlin, München, Hamburg, Frankfurt, Köln, Amsterdam, Rotterdam und Brüssel — sowie remote für US-Kunden in Kalifornien, Florida und Chicago. Wenn Automatisierung eine Produktfläche braucht, liefern wir auch Next.js-Webentwicklung sowie Shopify- und WordPress-Commerce.",
     "pillars": {
       "ai": {
         "title": "KI-Automatisierungsagentur",
-        "body": "KI Automatisierung mit Chatbots, Agenten und Workflows — Ihre KI-Automatisierungsagentur fuer Deutschland, DACH und remote US.",
+        "body": "KI Automatisierung mit Chatbots, Agenten und Workflows — Ihre KI-Automatisierungsagentur für Deutschland, DACH und remote US.",
         "href": "/services/ai-automation",
         "cta": "KI-Automatisierung entdecken"
       },
@@ -193,19 +199,19 @@
       },
       "next": {
         "title": "Webentwicklung-Agentur Deutschland",
-        "body": "Performante Webentwicklung-Agentur-Lieferung, die Ihre KI- und Automatisierungssysteme mit starken Core Web Vitals sichtbar macht — inklusive Fokus Berlin.",
+        "body": "Performante Webentwicklung-Agentur-Lieferung, die Ihre KI- und Automatisierungssysteme mit starken Core Web Vitals sichtbar macht — für B2B-Teams in ganz DACH.",
         "href": "/services/web-development",
         "cta": "Webentwicklung entdecken"
       }
     },
-    "citablePassage": "XCLER ist eine KI-Automatisierungsagentur mit Fokus auf Chatbots, RAG-Agenten und Workflow-Automatisierung und ergaenzt Webentwicklung sowie Commerce, wenn eine Produktflaeche noetig ist. Wir bauen RAG-Systeme mit Evaluation Harnesses, verbinden Make.com- und n8n-Szenarien mit CRM und Ops-Tools und halten Human-Escalation fuer sensible Faelle. Unser Primaermarkt ist Deutschland und die DACH-Region aus Berlin, Muenchen, Hamburg, Frankfurt und Koeln, und wir liefern remote fuer Amsterdam, Rotterdam, Utrecht, Bruessel, Kalifornien, Florida und Chicago, ohne lokale Storefronts zu erfinden.",
+    "citablePassage": "XCLER ist eine KI-Automatisierungsagentur mit Fokus auf Chatbots, RAG-Agenten und Workflow-Automatisierung und ergänzt Webentwicklung sowie Commerce, wenn eine Produktfläche nötig ist. Wir bauen RAG-Systeme mit Evaluation Harnesses, verbinden Make.com- und n8n-Szenarien mit CRM und Ops-Tools und halten Human-Escalation für sensible Fälle. Unser Primärmarkt ist Deutschland und die DACH-Region mit Berlin, München, Hamburg, Frankfurt und Köln. Wir arbeiten von Lahore (Pakistan) aus und liefern remote, auch für Amsterdam, Rotterdam, Utrecht, Brüssel, Kalifornien, Florida und Chicago, ohne lokale Büros zu erfinden.",
     "answerHeading": "Was liefert eine KI-Automatisierungsagentur wie XCLER?",
     "listTitle": "Automatisierung zuerst",
     "listItems": [
-      "KI-Automatisierungsagentur fuer KI Automatisierung in Deutschland",
+      "KI-Automatisierungsagentur für KI Automatisierung in Deutschland",
       "KI-Chatbot-Agentur mit RAG, Agenten und Evaluation",
-      "n8n-Agentur und Make.com-Agentur fuer Workflow-Automatisierung",
-      "Webentwicklung-Agentur Berlin, wenn Automatisierung eine Flaeche braucht",
+      "n8n-Agentur und Make.com-Agentur für Workflow-Automatisierung",
+      "Webentwicklung für DACH, wenn Automatisierung eine Fläche braucht",
       "Shopify-Agentur Deutschland und WordPress-Agentur Deutschland"
     ]
   },
@@ -286,40 +292,19 @@
       }
     }
   },
-  "Team": {
-    "eyebrow": "Das Team",
-    "headingLine1": "Kleines Team.",
-    "headingLine2": "Große Wirkung.",
-    "intro": "Sie arbeiten direkt mit den Spezialisten, die Ihr Produkt entwickeln. Keine Umwege, keine Kommunikationsverluste, klare Verantwortung.",
-    "member1": {
-      "role": "Gründer & KI-Automation Engineer",
-      "expertise": "Prozessautomatisierung • KI-Agenten • RAG-Systeme.",
-      "bio": "Entwickelt Automationssysteme, die manuelle Abläufe reduzieren und die operative Geschwindigkeit skalierbar erhöhen."
-    },
-    "member2": {
-      "role": "Full-Stack Engineer",
-      "expertise": "Web- & App-Entwicklung • API-Architektur",
-      "bio": "Entwickelt performante Web- und App-Produkte mit wartbarer Architektur und produktionsreifer Qualität."
-    },
-    "member3": {
-      "role": "CMS & Frontend Engineer",
-      "expertise": "WordPress • Shopify • E-Commerce",
-      "bio": "Realisiert conversion-starke CMS- und Commerce-Erlebnisse mit klarer Struktur und nachhaltiger Wartbarkeit."
-    }
-  },
   "Testimonials": {
     "eyebrow": "Kundenstimmen",
     "headingLine1": "Verlassen Sie sich nicht nur",
     "headingLine2": "auf unser Wort.",
     "dotLabel": "Kundenstimme",
     "review1": {
-      "quote": "Die Plattform wurde zwei Wochen vor Termin live geschaltet. Bereits im ersten Monat stieg unser Umsatz um 40%. Die Umsetzung war präzise und absolut verlässlich.",
+      "quote": "Die Plattform wurde zwei Wochen vor Termin live geschaltet, und der Checkout läuft seit dem Launch reibungslos. Die Umsetzung war präzise und verlässlich.",
       "name": "Ahmed K.",
       "companyRole": "Gründer, E-Commerce-Unternehmen",
       "industry": "Einzelhandel"
     },
     "review2": {
-      "quote": "Die Automatisierung hat über 25 Stunden manuelle Arbeit pro Woche eliminiert. Prozesse, die vorher drei Personen gebunden haben, laufen jetzt stabil und effizient.",
+      "quote": "Die Automatisierung nimmt unserem Team jede Woche Stunden wiederkehrender Handarbeit ab. Prozesse, die früher ständig Aufmerksamkeit brauchten, laufen jetzt stabil.",
       "name": "Dr. Sarah M.",
       "companyRole": "Operations Director, Gesundheitsklinik",
       "industry": "Gesundheitswesen"
@@ -331,7 +316,7 @@
       "industry": "Food & Beverage"
     },
     "review4": {
-      "quote": "Professionell, schnell und strategisch klar. Die neue Website hat unsere Anfragen für Einschreibungen im ersten Zyklus um 60% erhöht.",
+      "quote": "Professionell, schnell und strategisch klar. Die neue Website hat uns im ersten Aufnahmezyklus spürbar mehr Anfragen für Einschreibungen gebracht.",
       "name": "Fatima N.",
       "companyRole": "Leitung, Early Learning Academy",
       "industry": "Bildung"
@@ -346,27 +331,27 @@
     "contactSuffix": "In der Regel antworten wir sehr schnell.",
     "faq1": {
       "question": "Was liefert eine KI-Automatisierungsagentur wie XCLER?",
-      "answer": "Wir liefern KI-Chatbots, RAG-Agenten und autonome Assistenten fuer Support und Sales — plus n8n- und Make.com-Workflow-Automatisierung. XCLER baut Produktionssysteme mit Guardrails, Evaluation und Human-Handoff."
+      "answer": "Wir liefern KI-Chatbots, RAG-Agenten und autonome Assistenten für Support und Sales — plus n8n- und Make.com-Workflow-Automatisierung. XCLER baut Produktionssysteme mit Guardrails, Evaluation und Human-Handoff."
     },
     "faq2": {
       "question": "Seid ihr eine n8n-Agentur und Make.com-Agentur?",
-      "answer": "Ja. Als n8n-Agentur und Make.com-Agentur bauen wir CRM-Sync, Lead-Routing und Ops-Workflows mit Retries und Alerting fuer Deutschland, DACH und remote US-Teams."
+      "answer": "Ja. Als n8n-Agentur und Make.com-Agentur bauen wir CRM-Sync, Lead-Routing und Ops-Workflows mit Retries und Alerting für Deutschland, DACH und remote US-Teams."
     },
     "faq3": {
       "question": "Wo arbeitet XCLER geografisch?",
-      "answer": "Wir sitzen in Berlin und betreuen primaer Deutschland und die DACH-Region. Zusaetzlich liefern wir Remote-Projekte fuer Kunden in Kalifornien, Florida und Chicago — ohne erfundene lokale Filialadressen."
+      "answer": "Wir arbeiten von Lahore (Pakistan) aus und betreuen primär Deutschland und die DACH-Region – remote und zu mitteleuropäischen Geschäftszeiten. Zusätzlich liefern wir Remote-Projekte für Kunden in Kalifornien, Florida und Chicago — ohne erfundene lokale Filialadressen."
     },
     "faq4": {
       "question": "Welchen Web- und App-Stack nutzt ihr?",
-      "answer": "Wir nutzen primaer Next.js, React, TypeScript und moderne APIs fuer Web- und SaaS-Produkte sowie Shopify und WordPress, wenn Commerce-Anforderungen zu diesen Plattformen passen."
+      "answer": "Wir nutzen primär Next.js, React, TypeScript und moderne APIs für Web- und SaaS-Produkte sowie Shopify und WordPress, wenn Commerce-Anforderungen zu diesen Plattformen passen."
     },
     "faq5": {
-      "question": "Wie schnell koennen wir mit XCLER starten?",
+      "question": "Wie schnell können wir mit XCLER starten?",
       "answer": "In der Regel starten wir Discovery innerhalb weniger Werktage nach Scope-Abstimmung. Sie erhalten einen klaren Plan, Meilensteine und ein verantwortliches Engineering-Team."
     },
     "faq6": {
       "question": "Wie greifen KI-Agenten und Workflow-Automatisierung ineinander?",
-      "answer": "Wir verbinden KI-Agenten mit Ihrer Automatisierungsschicht: Chatbots qualifizieren Leads, n8n oder Make leitet die Arbeit in CRM, Slack oder Ops-Queues. Genau diese Kombination ist eine Staerke von XCLER fuer B2B-Operations."
+      "answer": "Wir verbinden KI-Agenten mit Ihrer Automatisierungsschicht: Chatbots qualifizieren Leads, n8n oder Make leitet die Arbeit in CRM, Slack oder Ops-Queues. Genau diese Kombination ist eine Stärke von XCLER für B2B-Operations."
     }
   },
   "CTA": {
@@ -377,7 +362,7 @@
     "button": "Nachricht senden ->",
     "buttonLoading": "Wird gesendet...",
     "locationLabel": "Standort",
-    "locationValue": "Für Deutschland und die EU"
+    "locationValue": "Lahore, Pakistan · remote für DACH, EU und USA"
   },
   "ContactForm": {
     "successTitle": "Anfrage erfolgreich gesendet",
@@ -418,21 +403,21 @@
     "eyebrow": "Rechtliches",
     "title": "Impressum",
     "intro": "[HIER KURZE EINLEITUNG ZUM IMPRESSUM EINFUEGEN].",
-    "providerTitle": "Angaben gemaess § 5 TMG",
+    "providerTitle": "Angaben gemäß § 5 TMG",
     "providerBody": "[HIER VOLLSTAENDIGE ANBIETERKENNZEICHNUNG EINFUEGEN].",
     "contactTitle": "Kontakt",
     "contactBody": "[HIER KONTAKTDATEN EINFUEGEN]",
     "registerTitle": "Registereintrag / USt-IdNr.",
     "registerBody": "[HIER HANDELSREGISTER, REGISTERNUMMER UND UST-ID EINFUEGEN].",
-    "responsibleTitle": "Verantwortlich fuer den Inhalt",
+    "responsibleTitle": "Verantwortlich für den Inhalt",
     "responsibleBody": "[HIER VERANTWORTLICHE PERSON GEM. § 18 ABS. 2 MStV EINFUEGEN].",
     "disputeTitle": "Streitbeilegung",
     "disputeBody": "[HIER HINWEISE ZUR EU-OS-PLATTFORM UND VERBRAUCHERSTREITBEILEGUNG EINFUEGEN]."
   },
   "AGB": {
-    "metaTitle": "AGB | XCLER",
+    "metaTitle": "AGB",
     "eyebrow": "Rechtliches",
-    "title": "Allgemeine Geschaeftsbedingungen",
+    "title": "Allgemeine Geschäftsbedingungen",
     "intro": "[HIER EINLEITUNG ZU DEN AGB EINFUEGEN]",
     "scopeTitle": "1. Geltungsbereich",
     "scopeBody": "[HIER GELTUNGSBEREICH EINFUEGEN]",
@@ -440,7 +425,7 @@
     "servicesBody": "[HIER LEISTUNGSUMFANG EINFUEGEN]",
     "contractTitle": "3. Vertragsschluss und Laufzeit",
     "contractBody": "[HIER REGELUNGEN ZU VERTRAGSSCHLUSS UND LAUFZEIT EINFUEGEN].",
-    "paymentTitle": "4. Verguetung und Zahlungsbedingungen",
+    "paymentTitle": "4. Vergütung und Zahlungsbedingungen",
     "paymentBody": "[HIER ZAHLUNGSBEDINGUNGEN EINFUEGEN]",
     "liabilityTitle": "5. Haftung",
     "liabilityBody": "[HIER HAFTUNGSREGELUNGEN EINFUEGEN]",
@@ -448,7 +433,7 @@
     "finalBody": "[HIER SCHLUSSBESTIMMUNGEN EINFUEGEN]"
   },
   "Cookies": {
-    "metaTitle": "Cookie-Richtlinie | XCLER",
+    "metaTitle": "Cookie-Richtlinie",
     "eyebrow": "Datenschutz",
     "title": "Cookie-Richtlinie",
     "intro": "[HIER EINLEITUNG ZUR COOKIE-RICHTLINIE EINFUEGEN].",
@@ -464,20 +449,122 @@
     "updatesBody": "[HIER HINWEIS ZU AENDERUNGEN DER COOKIE-RICHTLINIE EINFUEGEN]."
   },
   "AboutPage": {
-    "metaTitle": "Ueber XCLER — KI-Automatisierungsagentur Deutschland | Berlin",
-    "metaDescription": "XCLER ist eine KI-Automatisierungsagentur aus Berlin fuer KI-Chatbots, n8n, Make.com und Webentwicklung. Erfahren Sie, wie wir DACH und remote US bedienen.",
-    "eyebrow": "Über Uns",
-    "heroTitleLine1": "KI-Automatisierungsagentur",
-    "heroTitleLine2": "mit Berliner Engineering-Klarheit.",
-    "mission": "Unsere Mission: Ambitionierten B2B-Teams in Deutschland operative Komplexitaet nehmen. Als KI-Automatisierungsagentur verbinden wir Chatbots, RAG-Agenten, n8n-/Make.com-Workflows und Webentwicklung, damit Prozesse robuster, schneller und skalierbar werden."
+    "metaTitle": "Über XCLER – KI- und Software-Engineering",
+    "metaDescription": "Über XCLER: wie wir arbeiten, unsere drei Praxisbereiche (KI & Automatisierung, Product Engineering, Commerce & CMS) und die Märkte, die wir remote betreuen.",
+    "eyebrow": "Über XCLER",
+    "heroTitleLine1": "KI- und Software-Engineering",
+    "heroTitleLine2": "für Unternehmen, die skalieren.",
+    "mission": "XCLER hilft ambitionierten B2B-Unternehmen, operative Reibung zu beseitigen. Wir verbinden KI-Chatbots, RAG-Agenten sowie n8n- und Make.com-Workflows mit schnellen Webplattformen und E-Commerce-Systemen, damit Prozesse schneller, zuverlässiger und skalierbar werden.",
+    "ctaPrimary": "Projekt starten",
+    "ctaSecondary": "Projekte ansehen",
+    "factsHeading": "XCLER auf einen Blick",
+    "facts": [
+      {
+        "label": "Fokus",
+        "value": "KI-Automatisierung, Chatbots & Agenten"
+      },
+      {
+        "label": "Märkte",
+        "value": "Deutschland, DACH, Benelux & USA"
+      },
+      {
+        "label": "Sprachen",
+        "value": "Deutsch & Englisch"
+      },
+      {
+        "label": "Zusammenarbeit",
+        "value": "Remote, MEZ-Arbeitszeiten"
+      },
+      {
+        "label": "Modelle",
+        "value": "Projekte, Retainer & dedizierte Teams"
+      },
+      {
+        "label": "Compliance",
+        "value": "DSGVO-konform by Design"
+      }
+    ],
+    "missionHeading": "Warum Unternehmen XCLER wählen",
+    "missionPoints": [
+      {
+        "title": "Automatisierung zuerst, nicht Technik um ihrer selbst willen",
+        "description": "Wir starten beim Prozess und beim Business Case. Jeder Chatbot, Agent oder Workflow ist an messbare Zeitersparnis, schnellere Reaktion oder mehr Umsatz gekoppelt."
+      },
+      {
+        "title": "Ein Partner von der KI bis zur Oberfläche",
+        "description": "KI-Systeme stehen selten allein. Weil wir auch Webplattformen, Apps und Shops entwickeln, entstehen Automatisierung und Kundenoberfläche aus einem Guss."
+      },
+      {
+        "title": "Gebaut für europäische Anforderungen",
+        "description": "Datenschutz, EU-Hosting und saubere Dokumentation sind von Tag eins Teil der Architektur und kein Nachgedanke kurz vor dem Go-live."
+      }
+    ],
+    "valuesEyebrow": "Prinzipien",
+    "valuesHeading": "So arbeiten wir",
+    "values": [
+      {
+        "title": "Klarheit",
+        "description": "Direkte, realistische Kommunikation. Dauert ein Projekt vier Wochen, sagen wir vier Wochen und nicht zwei, um den Auftrag zu gewinnen."
+      },
+      {
+        "title": "Geschäftsfokus",
+        "description": "Ihre Ziele bestimmen jede technische Entscheidung. Wir bauen nicht, was im Trend liegt, sondern was Ergebnisse liefert."
+      },
+      {
+        "title": "Erfahrene, schlanke Teams",
+        "description": "Schlanke Teams aus erfahrenen Engineers bedeuten weniger Übergaben, schnellere Lieferung und klare Verantwortung."
+      },
+      {
+        "title": "Langfristige Partnerschaft",
+        "description": "Mit dem Launch endet unsere Arbeit nicht. Wir überwachen, optimieren und erweitern, was wir bauen, während Ihr Unternehmen wächst."
+      }
+    ],
+    "industriesHeading": "Branchen, für die wir entwickeln",
+    "industriesIntro": "Unsere Automatisierungs- und Engineering-Muster lassen sich branchenübergreifend einsetzen. Mit diesen Teams arbeiten wir am häufigsten.",
+    "industries": [
+      "E-Commerce & Handel",
+      "SaaS & Technologie",
+      "Professionelle Dienstleistungen",
+      "Immobilien",
+      "Logistik & Operations",
+      "Bildung & Weiterbildung",
+      "Gesundheit & Wellness",
+      "Agenturen & Marketing"
+    ],
+    "faqHeading": "Häufige Fragen zu XCLER",
+    "faq": [
+      {
+        "question": "Was macht XCLER?",
+        "answer": "XCLER ist eine Agentur für KI-Automatisierung und Softwareentwicklung. Wir entwickeln KI-Chatbots, RAG-Assistenten, KI-Agenten und Workflow-Automatisierungen mit n8n und Make.com sowie die Next.js-Websites, Apps und Shopify- oder WordPress-Shops, mit denen diese Systeme verbunden sind."
+      },
+      {
+        "question": "In welchen Regionen arbeitet XCLER?",
+        "answer": "Unser Hauptmarkt ist Deutschland und die DACH-Region. Außerdem arbeiten wir mit Unternehmen in den Niederlanden, Belgien und den USA. Alle Projekte werden remote auf Deutsch oder Englisch umgesetzt."
+      },
+      {
+        "question": "Wie startet ein Projekt mit XCLER?",
+        "answer": "Jedes Projekt beginnt mit einem kostenlosen Erstgespräch. Wir analysieren Ihren Prozess, definieren ein messbares Ziel und senden Ihnen vor Projektbeginn ein Festpreis-Angebot mit Zeitplan."
+      },
+      {
+        "question": "Arbeitet XCLER DSGVO-konform?",
+        "answer": "Ja. Wir planen Systeme mit Datenminimierung, EU-Hosting-Optionen und Auftragsverarbeitungsverträgen und dokumentieren Datenflüsse, damit Ihre Rechts- und IT-Abteilung sie prüfen kann."
+      },
+      {
+        "question": "Kann XCLER mit unserem internen Team zusammenarbeiten?",
+        "answer": "Ja. Wir ergänzen regelmäßig interne Teams, übernehmen klar abgegrenzte Arbeitspakete oder übergeben Projekte nach dem Go-live mit Dokumentation und Schulung."
+      }
+    ],
+    "ctaHeading": "Bereit, Ihren nächsten Prozess zu automatisieren?",
+    "ctaDescription": "Erzählen Sie uns, was Ihr Team ausbremst. Wir melden uns innerhalb eines Werktags mit einem klaren nächsten Schritt.",
+    "ctaButton": "Erstgespräch buchen"
   },
   "ContactPage": {
-    "metaTitle": "Kontakt — KI-Automatisierungsagentur & n8n/Make Projekt starten | XCLER",
-    "metaDescription": "Kontaktieren Sie XCLER als KI-Automatisierungsagentur fuer Chatbots, n8n, Make.com oder Webentwicklung-Agentur-Projekte in Deutschland, DACH und remote US.",
+    "metaTitle": "Kontakt – Projekt anfragen",
+    "metaDescription": "Projekt anfragen: Beschreiben Sie Ihren Prozess oder Ihr Vorhaben, ob Chatbot, n8n- oder Make.com-Workflow, Website oder Shop. Antwort meist innerhalb von 24 Stunden.",
     "eyebrow": "Kontakt",
     "headingLine1": "Starten Sie Ihr",
     "headingLine2": "KI- oder Automatisierungsprojekt.",
-    "intro": "Beschreiben Sie Engpaesse in Support, Sales oder Ops. Als KI-Automatisierungsagentur und n8n-/Make.com-Partner antworten wir mit einem klaren Fahrplan — meist innerhalb von 24 Stunden.",
+    "intro": "Beschreiben Sie Engpässe in Support, Sales oder Ops. Als KI-Automatisierungsagentur und n8n-/Make.com-Partner antworten wir mit einem klaren Fahrplan — meist innerhalb von 24 Stunden.",
     "emailLabel": "E-Mail",
     "phoneLabel": "Telefon",
     "hoursLabel": "Geschäftszeiten",
@@ -485,13 +572,13 @@
     "responseTime": "Wir antworten an Werktagen innerhalb von 24 Stunden."
   },
   "BlogPage": {
-    "metaTitle": "Blog — KI-Automatisierung, n8n, Make.com & Webentwicklung | XCLER",
-    "metaDescription": "Praxiswissen zu KI-Automatisierung, KI-Chatbots, n8n, Make.com und Webentwicklung-Agentur-Themen fuer B2B-Teams in Deutschland und DACH.",
-    "title": "KI-Automatisierung und Web — klar erklaert.",
+    "metaTitle": "Blog – KI-Automatisierung, n8n, Make.com & Web",
+    "metaDescription": "Praxiswissen zu KI-Automatisierung, KI-Chatbots, n8n, Make.com und Webentwicklung für B2B-Teams in Deutschland, Österreich und der Schweiz.",
+    "title": "KI-Automatisierung und Web — klar erklärt.",
     "eyebrow": "Unser Blog",
     "headingLine1": "KI-Automatisierung",
     "headingLine2": "und Webentwicklung — praxisnah.",
-    "description": "Einblicke zu KI-Chatbots, RAG-Agenten, Workflow-Automatisierung mit n8n und Make.com sowie Webentwicklung-Agentur-Entscheidungen fuer ambitionierte B2B-Teams.",
+    "description": "Einblicke zu KI-Chatbots, RAG-Agenten, Workflow-Automatisierung mit n8n und Make.com sowie Webentwicklung-Agentur-Entscheidungen für ambitionierte B2B-Teams.",
     "emptyState": "Es wurden noch keine Artikel veröffentlicht. Der erste Beitrag folgt in Kürze.",
     "backToBlog": "Zurück zum Blog",
     "readArticle": "Artikel lesen",
@@ -499,14 +586,14 @@
     "imageFallback": "Keine Vorschau"
   },
   "ServicesPage": {
-    "metaTitle": "Leistungen — KI-Automatisierungsagentur, n8n, Make.com, Web | XCLER",
-    "metaDescription": "KI-Chatbot-Agentur, n8n- und Make.com-Agentur, Webentwicklung-Agentur Deutschland sowie Shopify und WordPress. XCLER-Leistungen fuer DACH und remote US.",
+    "metaTitle": "Leistungen – KI, Automatisierung, Web & Shopify",
+    "metaDescription": "KI-Chatbots, n8n- und Make.com-Automatisierung, Web- und App-Entwicklung, Shopify und WordPress: die Leistungen von XCLER für Deutschland und DACH.",
     "eyebrow": "Unsere Leistungen",
-    "headingLine1": "KI-Automatisierungsagentur zuerst.",
+    "headingLine1": "KI und Automatisierung zuerst.",
     "headingLine2": "Web und Commerce bei Bedarf.",
-    "description": "Beauftragen Sie XCLER als KI-Automatisierungsagentur fuer KI Automatisierung, Chatbots, n8n und Make.com — plus Webentwicklung-Agentur und Commerce, wenn das Produkt eine Flaeche braucht.",
+    "description": "Beauftragen Sie XCLER als KI-Automatisierungsagentur für KI Automatisierung, Chatbots, n8n und Make.com — plus Webentwicklung-Agentur und Commerce, wenn das Produkt eine Fläche braucht.",
     "technologiesLabel": "Technologien",
-    "ledBy": "Verantwortet von",
+    "ledBy": "Umgesetzt vom",
     "ctaPrefix": "Sie sind unsicher, welche Leistung zu Ihren Zielen passt?",
     "ctaLink": "Schreiben Sie uns auf WhatsApp",
     "ctaSuffix": "und wir definieren in wenigen Minuten gemeinsam den richtigen Weg.",
@@ -514,7 +601,7 @@
       {
         "number": "01",
         "title": "KI-Automatisierungsagentur",
-        "description": "KI Automatisierung end-to-end: Chatbots, Agenten und Workflows. Ihre KI-Automatisierungsagentur fuer Deutschland und DACH.",
+        "description": "KI Automatisierung end-to-end: Chatbots, Agenten und Workflows. Ihre KI-Automatisierungsagentur für Deutschland und DACH.",
         "tech": [
           "KI Automatisierung",
           "RAG",
@@ -523,12 +610,12 @@
           "Make.com"
         ],
         "href": "/services/ai-automation",
-        "lead": "Musharraf Aziz"
+        "lead": "Bereich KI & Automatisierung"
       },
       {
         "number": "02",
         "title": "KI-Chatbot-Agentur",
-        "description": "RAG-Chatbots, KI-Agenten und KI-Call-Assistenten fuer Support und Sales — Ihre KI-Chatbot-Agentur in Deutschland.",
+        "description": "RAG-Chatbots, KI-Agenten und KI-Call-Assistenten für Support und Sales — Ihre KI-Chatbot-Agentur für Deutschland.",
         "tech": [
           "RAG",
           "LLMs",
@@ -537,7 +624,7 @@
           "Vector DBs"
         ],
         "href": "/services/ai-chatbots-agents",
-        "lead": "Musharraf Aziz"
+        "lead": "Bereich KI & Automatisierung"
       },
       {
         "number": "03",
@@ -551,12 +638,12 @@
           "APIs"
         ],
         "href": "/services/workflow-automation",
-        "lead": "Musharraf Aziz"
+        "lead": "Bereich KI & Automatisierung"
       },
       {
         "number": "04",
         "title": "Webentwicklung-Agentur Deutschland",
-        "description": "Next.js-Webplattformen mit SEO und Conversion — Webentwicklung-Agentur Berlin und DACH.",
+        "description": "Next.js-Webplattformen mit SEO und Conversion — Webentwicklung für Deutschland und DACH.",
         "tech": [
           "Next.js",
           "React",
@@ -565,12 +652,12 @@
           "CWV"
         ],
         "href": "/services/web-development",
-        "lead": "Abeel Mehr"
+        "lead": "Bereich Produktentwicklung"
       },
       {
         "number": "05",
         "title": "Shopify- & WordPress-Agentur",
-        "description": "Shopify-Agentur Deutschland und WordPress-Agentur Deutschland fuer conversion-starken Commerce und CMS.",
+        "description": "Shopify-Agentur Deutschland und WordPress-Agentur Deutschland für conversion-starken Commerce und CMS.",
         "tech": [
           "Shopify",
           "WordPress",
@@ -579,13 +666,13 @@
           "SEO"
         ],
         "href": "/services/wordpress-shopify",
-        "lead": "Mehru Seemab"
+        "lead": "Bereich E-Commerce & CMS"
       }
     ]
   },
   "WorkPage": {
-    "metaTitle": "Projekte — KI-Automatisierung, n8n, Make.com & Web | XCLER",
-    "metaDescription": "Ausgewaehlte XCLER-Projekte: KI-Systeme, Workflow-Automatisierung mit n8n/Make und Webentwicklung mit messbarer Business-Wirkung fuer DACH-Teams.",
+    "metaTitle": "Projekte – Fallstudien zu KI, Automatisierung & Web",
+    "metaDescription": "Ausgewählte XCLER-Projekte: KI-Systeme, Workflow-Automatisierung mit n8n/Make und Webentwicklung mit messbarer Business-Wirkung für DACH-Teams.",
     "eyebrow": "Unsere Projekte",
     "headingLine1": "KI, Automation",
     "headingLine2": "und Web — ausgeliefert.",
@@ -651,26 +738,26 @@
     ]
   },
   "ServiceWebDevelopmentPage": {
-    "metaTitle": "Webentwicklung-Agentur Deutschland | Berlin Next.js & B2B-Web | XCLER",
-    "metaDescription": "Webentwicklung-Agentur Deutschland fuer individuelle Websites und Web-Apps. XCLER baut Next.js-Plattformen fuer B2B-Wachstum in Berlin, DACH und remote US.",
+    "metaTitle": "Webentwicklung-Agentur – Next.js-Websites für B2B",
+    "metaDescription": "Webentwicklung-Agentur Deutschland für individuelle Websites und Web-Apps. XCLER baut Next.js-Plattformen für B2B-Wachstum in DACH und den USA.",
     "backToServices": "Alle Leistungen",
     "serviceLabel": "Leistung / 01",
     "headingLine1": "Webentwicklung-",
     "headingLine2": "Agentur Deutschland.",
-    "intro": "Als Webentwicklung-Agentur in Deutschland bauen wir individuelle Websites und Webanwendungen, die schnell laden, ranken und konvertieren — besonders fuer Berlin und DACH-B2B-Teams.",
+    "intro": "Als Webentwicklung-Agentur für Deutschland bauen wir individuelle Websites und Webanwendungen, die schnell laden, ranken und konvertieren — besonders für B2B-Teams in DACH.",
     "hero": {
-      "h1": "Webentwicklung-Agentur Berlin & Deutschland fuer B2B-Wachstum",
-      "h2": "Next.js-Webplattformen, die Sichtbarkeit, Conversion und Betriebssicherheit als ein System verbinden — von Berlin durch DACH",
-      "paragraph": "Unsere Webentwicklung-Agentur-Lieferung ist kein Theme-Anstrich. Wir verbinden Next.js-Architektur, API-Datenfluesse, saubere Informationsarchitektur und messbare Conversion-Pfade, damit Marketing, Vertrieb und Operations auf derselben Plattform skalieren."
+      "h1": "Webentwicklung-Agentur für B2B-Wachstum in Deutschland & DACH",
+      "h2": "Next.js-Webplattformen, die Sichtbarkeit, Conversion und Betriebssicherheit als ein System verbinden — für Teams in ganz DACH",
+      "paragraph": "Unsere Webentwicklung-Agentur-Lieferung ist kein Theme-Anstrich. Wir verbinden Next.js-Architektur, API-Datenflüsse, saubere Informationsarchitektur und messbare Conversion-Pfade, damit Marketing, Vertrieb und Operations auf derselben Plattform skalieren."
     },
-    "seoIntro": "Viele Unternehmensseiten verlieren Reichweite nicht wegen fehlender Inhalte, sondern wegen technischer Inkonsistenz. Wenn Rendering, Navigation, interne Verlinkung, strukturierte Daten und Performance nicht abgestimmt sind, sinken Crawl-Effizienz, Sichtbarkeit und Lead-Qualitaet gleichzeitig. Wir setzen deshalb auf ein klares Architekturmodell: komponentenbasierte Frontends, stabile URL-Strategie, semantisches Markup, definierte Content-Typen und kontrollierte Deployment-Prozesse. So bleibt die Website auch bei wachsendem Content-Umfang und Kampagnendruck wartbar, schnell und ranking-stabil.\n\nFuer den deutschen B2B-Markt reicht es nicht, nur optisch modern zu sein. Entscheidend sind belastbare Ladezeiten, nachvollziehbare Analytics, klare Conversion-Fuehrung und ein CMS-Setup, das Teams ohne technische Friktion nutzen koennen. Wir entwerfen Webplattformen so, dass Core Web Vitals, technische SEO und Lead-Prozesse nicht konkurrieren, sondern sich gegenseitig verstaerken. Das Ergebnis ist eine Website, die nicht nur startet, sondern dauerhaft messbar performt.",
+    "seoIntro": "Viele Unternehmensseiten verlieren Reichweite nicht wegen fehlender Inhalte, sondern wegen technischer Inkonsistenz. Wenn Rendering, Navigation, interne Verlinkung, strukturierte Daten und Performance nicht abgestimmt sind, sinken Crawl-Effizienz, Sichtbarkeit und Lead-Qualität gleichzeitig. Wir setzen deshalb auf ein klares Architekturmodell: komponentenbasierte Frontends, stabile URL-Strategie, semantisches Markup, definierte Content-Typen und kontrollierte Deployment-Prozesse. So bleibt die Website auch bei wachsendem Content-Umfang und Kampagnendruck wartbar, schnell und ranking-stabil.\n\nFür den deutschen B2B-Markt reicht es nicht, nur optisch modern zu sein. Entscheidend sind belastbare Ladezeiten, nachvollziehbare Analytics, klare Conversion-Führung und ein CMS-Setup, das Teams ohne technische Friktion nutzen können. Wir entwerfen Webplattformen so, dass Core Web Vitals, technische SEO und Lead-Prozesse nicht konkurrieren, sondern sich gegenseitig verstärken. Das Ergebnis ist eine Website, die nicht nur startet, sondern dauerhaft messbar performt.",
     "coreFeatures": [
       {
         "title": "Next.js Architektur mit skalierbarer Komponentenlogik.",
         "description": "Wir entwickeln modulare Frontend-Systeme mit klaren Komponentenstandards, Route-Strategie und Rendering-Regeln. Dadurch bleiben Releases vorhersagbar, Inhalte konsistent und neue Landingpages schnell umsetzbar, ohne technische Schulden aufzubauen."
       },
       {
-        "title": "Technisches SEO fuer Informationsarchitektur und Crawl-Effizienz.",
+        "title": "Technisches SEO für Informationsarchitektur und Crawl-Effizienz.",
         "description": "Wir verankern SEO in der technischen Basis: URL-Hierarchie, interne Linkgraphen, strukturierte Daten, Indexierungslogik und kanonische Signale werden systematisch modelliert. Das verbessert Sichtbarkeit und reduziert Ranking-Verluste bei Relaunches oder Content-Skalierung."
       },
       {
@@ -679,7 +766,7 @@
       },
       {
         "title": "Conversion-Engineering mit klaren Lead-Pfaden.",
-        "description": "Wir strukturieren Seiten so, dass Nutzer schneller Entscheidungen treffen: saubere Informationshierarchie, vertrauensbildende Inhalte, klare CTAs und messbare Funnel-Events. Dadurch steigt die Qualitaet eingehender Anfragen bei gleicher Traffic-Basis."
+        "description": "Wir strukturieren Seiten so, dass Nutzer schneller Entscheidungen treffen: saubere Informationshierarchie, vertrauensbildende Inhalte, klare CTAs und messbare Funnel-Events. Dadurch steigt die Qualität eingehender Anfragen bei gleicher Traffic-Basis."
       }
     ],
     "architectureHighlight": "Unsere Webplattformen folgen einem Betriebsmodell mit reproduzierbaren Releases, Monitoring und klaren Ownership-Grenzen. Jede technische Entscheidung wird gegen drei Ziele validiert: Sichtbarkeit, Ladeperformance und Conversion. Dadurch bleibt die Website auch bei wachsendem Traffic, mehr Integrationen und hohem Content-Druck stabil und steuerbar.",
@@ -689,24 +776,24 @@
         "answer": "Rankings steigen nachhaltig, wenn technische SEO, Informationsarchitektur und Performance gemeinsam optimiert werden. Wir verbessern Crawl-Effizienz, reduzieren Rendering-Probleme, strukturieren interne Verlinkung und verankern strukturierte Daten in den relevanten Seitentypen. Dadurch verstehen Suchsysteme Inhalte klarer und priorisieren hochwertige Seiten schneller."
       },
       {
-        "question": "Warum sind Core Web Vitals fuer B2B-Websites geschäftskritisch?",
-        "answer": "Core Web Vitals wirken direkt auf Sichtbarkeit, Nutzervertrauen und Conversion-Verhalten. Wenn Seiten langsam reagieren oder visuell instabil sind, steigen Abspruenge in fruehen Phasen der Buyer Journey. Wir behandeln Vitals als Architekturmetriken und verankern sie in Deployment- und QA-Prozessen, damit Verbesserungen nach dem Launch erhalten bleiben."
+        "question": "Warum sind Core Web Vitals für B2B-Websites geschäftskritisch?",
+        "answer": "Core Web Vitals wirken direkt auf Sichtbarkeit, Nutzervertrauen und Conversion-Verhalten. Wenn Seiten langsam reagieren oder visuell instabil sind, steigen Absprünge in frühen Phasen der Buyer Journey. Wir behandeln Vitals als Architekturmetriken und verankern sie in Deployment- und QA-Prozessen, damit Verbesserungen nach dem Launch erhalten bleiben."
       },
       {
-        "question": "Welche Rolle spielt Next.js bei Webentwicklung fuer Unternehmen?",
-        "answer": "Next.js ermoeglicht eine robuste Verbindung aus Performance, Flexibilitaet und SEO-Kontrolle. Mit gezielter Render-Strategie, Caching und API-Orchestrierung lassen sich Content-Seiten, Service-Landingpages und transaktionale Bereiche auf einer konsistenten Plattform betreiben. Das reduziert Komplexitaet und beschleunigt Markteinführungen."
+        "question": "Welche Rolle spielt Next.js bei Webentwicklung für Unternehmen?",
+        "answer": "Next.js ermöglicht eine robuste Verbindung aus Performance, Flexibilität und SEO-Kontrolle. Mit gezielter Render-Strategie, Caching und API-Orchestrierung lassen sich Content-Seiten, Service-Landingpages und transaktionale Bereiche auf einer konsistenten Plattform betreiben. Das reduziert Komplexität und beschleunigt Markteinführungen."
       },
       {
         "question": "Wie vermeiden wir SEO-Verluste bei einem Website-Relaunch?",
-        "answer": "SEO-Verluste werden durch strukturiertes Migrationsdesign minimiert: URL-Mapping, Redirect-Regeln, interne Linkkorrekturen, Canonical-Kontinuitaet und Search-Console-Validierung. Wir planen den Relaunch nicht nur visuell, sondern als kontrollierten Such- und Datenmigrationsprozess mit klaren Rollback-Optionen."
+        "answer": "SEO-Verluste werden durch strukturiertes Migrationsdesign minimiert: URL-Mapping, Redirect-Regeln, interne Linkkorrekturen, Canonical-Kontinuität und Search-Console-Validierung. Wir planen den Relaunch nicht nur visuell, sondern als kontrollierten Such- und Datenmigrationsprozess mit klaren Rollback-Optionen."
       },
       {
-        "question": "Kann unser Team Inhalte ohne Entwicklerabhaengigkeit pflegen?",
-        "answer": "Ja, wenn das CMS-Modell sauber entworfen ist. Wir definieren Felder, Komponenten und Freigabepfade so, dass Redaktionen Inhalte sicher aktualisieren koennen, ohne Layout oder SEO-Signale zu brechen. Dadurch sinken Bottlenecks zwischen Marketing und Engineering deutlich."
+        "question": "Kann unser Team Inhalte ohne Entwicklerabhängigkeit pflegen?",
+        "answer": "Ja, wenn das CMS-Modell sauber entworfen ist. Wir definieren Felder, Komponenten und Freigabepfade so, dass Redaktionen Inhalte sicher aktualisieren können, ohne Layout oder SEO-Signale zu brechen. Dadurch sinken Bottlenecks zwischen Marketing und Engineering deutlich."
       },
       {
-        "question": "Welche KPIs sollten wir fuer Webentwicklung priorisieren?",
-        "answer": "Priorisiert werden sollten qualifizierte Conversion-Rate, Sichtbarkeit auf Service-Keywords, Core Web Vitals, Indexierungsqualitaet und Funnel-Abbruchpunkte. Diese KPIs verbinden technische Qualitaet mit Geschaeftswirkung und machen Optimierung transparent ueber Teams hinweg."
+        "question": "Welche KPIs sollten wir für Webentwicklung priorisieren?",
+        "answer": "Priorisiert werden sollten qualifizierte Conversion-Rate, Sichtbarkeit auf Service-Keywords, Core Web Vitals, Indexierungsqualität und Funnel-Abbruchpunkte. Diese KPIs verbinden technische Qualität mit Geschäftswirkung und machen Optimierung transparent über Teams hinweg."
       }
     ],
     "technologiesTitle": "Technologien, die wir einsetzen",
@@ -750,54 +837,54 @@
     "headingLine2": "Entwicklung.",
     "intro": "Von der Idee bis zum Launch entwickeln wir Mobile- und Web-Apps mit sauberer Architektur, produktionsreifer Qualität und klarer Produktstrategie.",
     "hero": {
-      "h1": "App Entwicklung Deutschland fuer skalierbare digitale Produkte",
+      "h1": "App Entwicklung Deutschland für skalierbare digitale Produkte",
       "h2": "Wir entwickeln Mobile- und Web-Apps, die Produktstrategie, technische Robustheit und messbare Nutzerwirkung in einem System vereinen",
-      "paragraph": "App-Projekte scheitern selten an Features, sondern an fehlender Architekturdisziplin. Wir setzen auf klare Domain-Modelle, API-First Integrationen, observierbare Release-Prozesse und ein UI-System, das Wachstum ohne Rebuilds ermoeglicht."
+      "paragraph": "App-Projekte scheitern selten an Features, sondern an fehlender Architekturdisziplin. Wir setzen auf klare Domain-Modelle, API-First Integrationen, observierbare Release-Prozesse und ein UI-System, das Wachstum ohne Rebuilds ermöglicht."
     },
-    "seoIntro": "Eine erfolgreiche App beginnt mit klarer Systemgrenze zwischen Produktlogik, Datenflüssen und Auslieferung. Viele Teams starten mit Screens und backlog-getriebenen Features, ohne die technische Lastverteilung fuer Skalierung zu modellieren. Das fuehrt spaeter zu instabilen Releases, hoher Fehlerrate und langen Time-to-Fix-Zyklen. Wir arbeiten deshalb mit einem Architekturpfad, der Events, APIs, Nutzerrollen, Offline-Strategie, Monitoring und Security frueh festlegt.\n\nIm DACH-B2B-Umfeld sind Verlaesslichkeit, Datenschutz und Integrationsfaehigkeit entscheidend. Wir implementieren Apps so, dass CRM-, ERP- und Analytics-Schnittstellen kontrolliert zusammenarbeiten und Produktkennzahlen in Echtzeit sichtbar werden. Dadurch erhalten Teams eine belastbare Grundlage fuer Iteration, statt technische Engpaesse in jeder Release-Phase neu zu verhandeln.",
+    "seoIntro": "Eine erfolgreiche App beginnt mit klarer Systemgrenze zwischen Produktlogik, Datenflüssen und Auslieferung. Viele Teams starten mit Screens und backlog-getriebenen Features, ohne die technische Lastverteilung für Skalierung zu modellieren. Das führt später zu instabilen Releases, hoher Fehlerrate und langen Time-to-Fix-Zyklen. Wir arbeiten deshalb mit einem Architekturpfad, der Events, APIs, Nutzerrollen, Offline-Strategie, Monitoring und Security früh festlegt.\n\nIm DACH-B2B-Umfeld sind Verlässlichkeit, Datenschutz und Integrationsfähigkeit entscheidend. Wir implementieren Apps so, dass CRM-, ERP- und Analytics-Schnittstellen kontrolliert zusammenarbeiten und Produktkennzahlen in Echtzeit sichtbar werden. Dadurch erhalten Teams eine belastbare Grundlage für Iteration, statt technische Engpässe in jeder Release-Phase neu zu verhandeln.",
     "coreFeatures": [
       {
-        "title": "Produktarchitektur fuer Mobile- und Web-App-Konsistenz.",
+        "title": "Produktarchitektur für Mobile- und Web-App-Konsistenz.",
         "description": "Wir modellieren Kernprozesse, Rollen und Datenobjekte so, dass App-Logik zwischen Plattformen konsistent bleibt. Das reduziert Regressionsrisiken und vereinfacht die Weiterentwicklung von MVP zu skalierbarem Produkt."
       },
       {
-        "title": "API-First Entwicklung fuer Integrationen und Erweiterbarkeit.",
-        "description": "Unsere App-Backends basieren auf klar versionierten API-Vertraegen, validierten Payloads und sauberem Fehlerhandling. So lassen sich externe Systeme, Partnerdienste und interne Tools ohne fragile Sonderwege anbinden."
+        "title": "API-First Entwicklung für Integrationen und Erweiterbarkeit.",
+        "description": "Unsere App-Backends basieren auf klar versionierten API-Verträgen, validierten Payloads und sauberem Fehlerhandling. So lassen sich externe Systeme, Partnerdienste und interne Tools ohne fragile Sonderwege anbinden."
       },
       {
         "title": "Release-Governance mit QA, Monitoring und Rollback.",
-        "description": "Wir setzen auf CI/CD, automatisierte Tests, Observability und definierte Rollback-Strategien. Dadurch bleiben Deployments kontrollierbar und kritische Fehler werden frueh erkannt, bevor sie Nutzer oder Umsatz beeinflussen."
+        "description": "Wir setzen auf CI/CD, automatisierte Tests, Observability und definierte Rollback-Strategien. Dadurch bleiben Deployments kontrollierbar und kritische Fehler werden früh erkannt, bevor sie Nutzer oder Umsatz beeinflussen."
       },
       {
         "title": "Conversion- und Retention-orientiertes UX Engineering.",
-        "description": "Wir gestalten App-Flows entlang konkreter Produktziele wie Aktivierung, Wiederkehr und Abschluss. Entscheidungsrelevante Interaktionen werden messbar gemacht, damit Teams Features anhand echter Produktwirkung priorisieren koennen."
+        "description": "Wir gestalten App-Flows entlang konkreter Produktziele wie Aktivierung, Wiederkehr und Abschluss. Entscheidungsrelevante Interaktionen werden messbar gemacht, damit Teams Features anhand echter Produktwirkung priorisieren können."
       }
     ],
-    "architectureHighlight": "Unsere App-Entwicklung verbindet Produktstrategie mit technischer Ausfuehrung auf CTO-Niveau: klare API-Grenzen, stabiler Delivery-Stack, observierbare Laufzeit und strukturierte Sicherheitsmechanismen. So entsteht ein Produkt, das nicht nur launcht, sondern langfristig wartbar skaliert.",
+    "architectureHighlight": "Unsere App-Entwicklung verbindet Produktstrategie mit technischer Ausführung auf CTO-Niveau: klare API-Grenzen, stabiler Delivery-Stack, observierbare Laufzeit und strukturierte Sicherheitsmechanismen. So entsteht ein Produkt, das nicht nur launcht, sondern langfristig wartbar skaliert.",
     "aeoFaq": [
       {
-        "question": "Welche App-Architektur ist fuer B2B-Unternehmen in Deutschland sinnvoll?",
-        "answer": "Sinnvoll ist eine Architektur mit klarer Trennung von Domänenlogik, API-Schicht und Frontend-Auslieferung. Dadurch bleiben Integrationen stabil, Features schneller lieferbar und Sicherheitsanforderungen kontrollierbar. Wir waehlen Stack und Delivery-Modell immer anhand von Produktzielen und Betriebskontext."
+        "question": "Welche App-Architektur ist für B2B-Unternehmen in Deutschland sinnvoll?",
+        "answer": "Sinnvoll ist eine Architektur mit klarer Trennung von Domänenlogik, API-Schicht und Frontend-Auslieferung. Dadurch bleiben Integrationen stabil, Features schneller lieferbar und Sicherheitsanforderungen kontrollierbar. Wir wählen Stack und Delivery-Modell immer anhand von Produktzielen und Betriebskontext."
       },
       {
-        "question": "Wie schnell kann ein MVP fuer eine App live gehen?",
-        "answer": "Ein MVP kann in wenigen Wochen live gehen, wenn Scope, Erfolgskriterien und Schnittstellen frueh definiert sind. Entscheidend ist, dass MVP nicht als Prototyp ohne technische Basis verstanden wird, sondern als fokussierte Produktversion mit skalierbarer Architektur."
+        "question": "Wie schnell kann ein MVP für eine App live gehen?",
+        "answer": "Ein MVP kann in wenigen Wochen live gehen, wenn Scope, Erfolgskriterien und Schnittstellen früh definiert sind. Entscheidend ist, dass MVP nicht als Prototyp ohne technische Basis verstanden wird, sondern als fokussierte Produktversion mit skalierbarer Architektur."
       },
       {
         "question": "Was unterscheidet gute App-Entwicklung von reiner Umsetzung?",
-        "answer": "Gute App-Entwicklung verbindet Engineering, Produktstrategie und Betriebsmodell. Es geht nicht nur um Features, sondern um Datenqualitaet, Zuverlaessigkeit, Security, Monitoring und klare Iterationsfaehigkeit. Nur so wird aus einem Launch ein belastbares Produkt."
+        "answer": "Gute App-Entwicklung verbindet Engineering, Produktstrategie und Betriebsmodell. Es geht nicht nur um Features, sondern um Datenqualität, Zuverlässigkeit, Security, Monitoring und klare Iterationsfähigkeit. Nur so wird aus einem Launch ein belastbares Produkt."
       },
       {
         "question": "Wie integrieren wir bestehende Systeme wie CRM oder ERP in eine App?",
-        "answer": "Integrationen funktionieren stabil, wenn API-Vertraege, Fehlerpfade und Datenmapping systematisch definiert sind. Wir bauen eine Integrationsschicht mit Validierung, Retry-Mechanismen und Monitoring, damit externe Ausfaelle nicht die gesamte App-Logik destabilisieren."
+        "answer": "Integrationen funktionieren stabil, wenn API-Verträge, Fehlerpfade und Datenmapping systematisch definiert sind. Wir bauen eine Integrationsschicht mit Validierung, Retry-Mechanismen und Monitoring, damit externe Ausfälle nicht die gesamte App-Logik destabilisieren."
       },
       {
-        "question": "Welche KPIs sind fuer App-Erfolg relevant?",
-        "answer": "Relevante KPIs sind Aktivierungsrate, Task-Completion, Retention, Crash-Free Sessions, API-Latenz und Conversion entlang kritischer Nutzerpfade. Diese Kennzahlen zeigen sowohl Produktwirkung als auch technische Qualitaet und helfen bei priorisierter Weiterentwicklung."
+        "question": "Welche KPIs sind für App-Erfolg relevant?",
+        "answer": "Relevante KPIs sind Aktivierungsrate, Task-Completion, Retention, Crash-Free Sessions, API-Latenz und Conversion entlang kritischer Nutzerpfade. Diese Kennzahlen zeigen sowohl Produktwirkung als auch technische Qualität und helfen bei priorisierter Weiterentwicklung."
       },
       {
-        "question": "Wie sichern wir App-Qualitaet nach dem Launch?",
-        "answer": "Qualitaet nach Launch entsteht durch kontinuierliches Monitoring, Regressionstests, Release-Gates und klar definierte Incident-Prozesse. Wir etablieren dafuer ein Betriebsmodell mit Alerting, Versionierung und planbaren Optimierungszyklen statt reaktiver Fehlerbehebung."
+        "question": "Wie sichern wir App-Qualität nach dem Launch?",
+        "answer": "Qualität nach Launch entsteht durch kontinuierliches Monitoring, Regressionstests, Release-Gates und klar definierte Incident-Prozesse. Wir etablieren dafür ein Betriebsmodell mit Alerting, Versionierung und planbaren Optimierungszyklen statt reaktiver Fehlerbehebung."
       }
     ],
     "ctaHeading": "Sie haben eine App-Idee?",
@@ -824,27 +911,27 @@
   },
   "ServiceWordpressShopifyPage": {
     "metaTitle": "WordPress- und Shopify-Agentur Deutschland | Plattformstrategie | XCLER",
-    "metaDescription": "Wann WordPress, wann Shopify? Technische Hub-Seite fuer B2B in Deutschland: Architektur, Performance, Sicherheit und Skalierung.",
+    "metaDescription": "Wann WordPress, wann Shopify? Technische Hub-Seite für B2B in Deutschland: Architektur, Performance, Sicherheit und Skalierung.",
     "backToServices": "Alle Leistungen",
     "serviceLabel": "Leistung / 03",
     "headingLine1": "WordPress &",
     "headingLine2": "Shopify.",
-    "intro": "Als technische WordPress-und-Shopify-Agentur fuer den B2B-Markt in Deutschland und DACH entwickeln wir keine isolierten Webseiten, sondern skalierbare CMS- und Commerce-Systeme mit klarer Business-Logik, sauberer Datenfuehrung und messbarer Wirkung. Unser Team startet mit Architektur: Datenmodell, Content-Struktur, Integrationslandschaft, Rollenrechte, Deployment, Backup-Strategie und Monitoring werden vor dem Build definiert. So vermeiden wir typische Replatforming-Kosten nach dem Launch und schaffen eine stabile Basis fuer langfristiges Wachstum. Wenn Ihr Wachstum ueber organische Leadgewinnung, komplexe Service-Seiten und redaktionelle Skalierung laeuft, bauen wir WordPress-Loesungen mit hoher Performance und SEO-Informationsarchitektur auf Enterprise-Niveau. Wenn Umsatz direkt ueber transaktionale Prozesse entsteht, realisieren wir Shopify-Systeme mit robustem Checkout, stabilen Zahlungsanbieter-Integrationen und planbarer Betriebsstabilitaet. Jede Entscheidung wird anhand von Lastprofil, Teamprozessen, Compliance-Anforderungen und Erweiterbarkeit bewertet. Das Ergebnis: eine Plattform, die heute schnell live geht und morgen bei mehr Traffic, mehr Produkten, mehr Sprachen, mehr Integrationen und steigenden Sicherheitsanforderungen kontrolliert skaliert und stabil betrieben werden kann und dabei redaktionelle, technische und operative Komplexitaet beherrscht.",
-    "seoIntro": "Als technische WordPress-und-Shopify-Agentur fuer den B2B-Markt in Deutschland und DACH entwickeln wir keine isolierten Webseiten, sondern skalierbare CMS- und Commerce-Systeme mit klarer Business-Logik, sauberer Datenfuehrung und messbarer Wirkung. Unser Team startet mit Architektur: Datenmodell, Content-Struktur, Integrationslandschaft, Rollenrechte, Deployment, Backup-Strategie und Monitoring werden vor dem Build definiert. So vermeiden wir typische Replatforming-Kosten nach dem Launch und schaffen eine stabile Basis fuer langfristiges Wachstum. Wenn Ihr Wachstum ueber organische Leadgewinnung, komplexe Service-Seiten und redaktionelle Skalierung laeuft, bauen wir WordPress-Loesungen mit hoher Performance und SEO-Informationsarchitektur auf Enterprise-Niveau. Wenn Umsatz direkt ueber transaktionale Prozesse entsteht, realisieren wir Shopify-Systeme mit robustem Checkout, stabilen Zahlungsanbieter-Integrationen und planbarer Betriebsstabilitaet. Jede Entscheidung wird anhand von Lastprofil, Teamprozessen, Compliance-Anforderungen und Erweiterbarkeit bewertet. Das Ergebnis: eine Plattform, die heute schnell live geht und morgen bei mehr Traffic, mehr Produkten, mehr Sprachen, mehr Integrationen und steigenden Sicherheitsanforderungen kontrolliert skaliert und stabil betrieben werden kann und dabei redaktionelle, technische und operative Komplexitaet beherrscht.",
+    "intro": "Als technische WordPress-und-Shopify-Agentur für den B2B-Markt in Deutschland und DACH entwickeln wir keine isolierten Webseiten, sondern skalierbare CMS- und Commerce-Systeme mit klarer Business-Logik, sauberer Datenführung und messbarer Wirkung. Unser Team startet mit Architektur: Datenmodell, Content-Struktur, Integrationslandschaft, Rollenrechte, Deployment, Backup-Strategie und Monitoring werden vor dem Build definiert. So vermeiden wir typische Replatforming-Kosten nach dem Launch und schaffen eine stabile Basis für langfristiges Wachstum. Wenn Ihr Wachstum über organische Leadgewinnung, komplexe Service-Seiten und redaktionelle Skalierung läuft, bauen wir WordPress-Lösungen mit hoher Performance und SEO-Informationsarchitektur auf Enterprise-Niveau. Wenn Umsatz direkt über transaktionale Prozesse entsteht, realisieren wir Shopify-Systeme mit robustem Checkout, stabilen Zahlungsanbieter-Integrationen und planbarer Betriebsstabilität. Jede Entscheidung wird anhand von Lastprofil, Teamprozessen, Compliance-Anforderungen und Erweiterbarkeit bewertet. Das Ergebnis: eine Plattform, die heute schnell live geht und morgen bei mehr Traffic, mehr Produkten, mehr Sprachen, mehr Integrationen und steigenden Sicherheitsanforderungen kontrolliert skaliert und stabil betrieben werden kann und dabei redaktionelle, technische und operative Komplexität beherrscht.",
+    "seoIntro": "Als technische WordPress-und-Shopify-Agentur für den B2B-Markt in Deutschland und DACH entwickeln wir keine isolierten Webseiten, sondern skalierbare CMS- und Commerce-Systeme mit klarer Business-Logik, sauberer Datenführung und messbarer Wirkung. Unser Team startet mit Architektur: Datenmodell, Content-Struktur, Integrationslandschaft, Rollenrechte, Deployment, Backup-Strategie und Monitoring werden vor dem Build definiert. So vermeiden wir typische Replatforming-Kosten nach dem Launch und schaffen eine stabile Basis für langfristiges Wachstum. Wenn Ihr Wachstum über organische Leadgewinnung, komplexe Service-Seiten und redaktionelle Skalierung läuft, bauen wir WordPress-Lösungen mit hoher Performance und SEO-Informationsarchitektur auf Enterprise-Niveau. Wenn Umsatz direkt über transaktionale Prozesse entsteht, realisieren wir Shopify-Systeme mit robustem Checkout, stabilen Zahlungsanbieter-Integrationen und planbarer Betriebsstabilität. Jede Entscheidung wird anhand von Lastprofil, Teamprozessen, Compliance-Anforderungen und Erweiterbarkeit bewertet. Das Ergebnis: eine Plattform, die heute schnell live geht und morgen bei mehr Traffic, mehr Produkten, mehr Sprachen, mehr Integrationen und steigenden Sicherheitsanforderungen kontrolliert skaliert und stabil betrieben werden kann und dabei redaktionelle, technische und operative Komplexität beherrscht.",
     "platformComparison": [
       {
         "platform": "WordPress",
-        "title": "WordPress fuer B2B Lead-Generierung und Content-Skalierung.",
-        "whenToChoose": "Waehlen Sie WordPress, wenn Ihr Wachstum stark ueber organische Sichtbarkeit, Thought-Leadership-Inhalte und komplexe Informationsarchitektur laeuft.",
-        "details": "WordPress ist ideal fuer Unternehmen mit hohem Content-Output, vielen Service-Landingpages, mehrsprachigen SEO-Strategien und individuellen Lead-Funnels. Mit sauberer Taxonomie, klaren Redaktions-Workflows und technischer Performance-Optimierung bleibt Ihre Plattform auch bei steigendem Traffic stabil.",
+        "title": "WordPress für B2B Lead-Generierung und Content-Skalierung.",
+        "whenToChoose": "Wählen Sie WordPress, wenn Ihr Wachstum stark über organische Sichtbarkeit, Thought-Leadership-Inhalte und komplexe Informationsarchitektur läuft.",
+        "details": "WordPress ist ideal für Unternehmen mit hohem Content-Output, vielen Service-Landingpages, mehrsprachigen SEO-Strategien und individuellen Lead-Funnels. Mit sauberer Taxonomie, klaren Redaktions-Workflows und technischer Performance-Optimierung bleibt Ihre Plattform auch bei steigendem Traffic stabil.",
         "ctaText": "Zum WordPress-Expertenpfad",
         "href": "/services/wordpress-development-germany"
       },
       {
         "platform": "Shopify",
-        "title": "Shopify fuer robuste Commerce-Operationen und schnelle Skalierung.",
-        "whenToChoose": "Waehlen Sie Shopify, wenn Ihr Fokus auf verlässlichem E-Commerce, operativer Effizienz und schneller Marktbearbeitung liegt.",
-        "details": "Shopify eignet sich besonders fuer B2B-Marken mit wachsendem Produktkatalog, hoher Checkout-Relevanz und Bedarf an stabilen Integrationen fuer Zahlungsanbieter, Versand, ERP und CRM. Standardisierte Kernprozesse reduzieren Betriebsrisiken und beschleunigen Releases.",
+        "title": "Shopify für robuste Commerce-Operationen und schnelle Skalierung.",
+        "whenToChoose": "Wählen Sie Shopify, wenn Ihr Fokus auf verlässlichem E-Commerce, operativer Effizienz und schneller Marktbearbeitung liegt.",
+        "details": "Shopify eignet sich besonders für B2B-Marken mit wachsendem Produktkatalog, hoher Checkout-Relevanz und Bedarf an stabilen Integrationen für Zahlungsanbieter, Versand, ERP und CRM. Standardisierte Kernprozesse reduzieren Betriebsrisiken und beschleunigen Releases.",
         "ctaText": "Zum Shopify-Expertenpfad",
         "href": "/services/shopify-development-germany"
       }
@@ -856,46 +943,46 @@
       },
       {
         "title": "Security by Design",
-        "description": "Wir integrieren Sicherheitsmechanismen frueh in die Systemarchitektur: Rollen- und Rechtekonzepte, Plugin- und App-Governance, Härtung kritischer Endpunkte, Monitoring und saubere Update-Prozesse."
+        "description": "Wir integrieren Sicherheitsmechanismen früh in die Systemarchitektur: Rollen- und Rechtekonzepte, Plugin- und App-Governance, Härtung kritischer Endpunkte, Monitoring und saubere Update-Prozesse."
       },
       {
-        "title": "Skalierbare Infrastruktur fuer B2B-Wachstum.",
-        "description": "Unsere Loesungen sind auf Lastspitzen, Teamwachstum und neue Integrationen vorbereitet. Deployment, Observability und technische Standards werden so definiert, dass Erweiterungen planbar bleiben statt technische Schulden zu erzeugen."
+        "title": "Skalierbare Infrastruktur für B2B-Wachstum.",
+        "description": "Unsere Lösungen sind auf Lastspitzen, Teamwachstum und neue Integrationen vorbereitet. Deployment, Observability und technische Standards werden so definiert, dass Erweiterungen planbar bleiben statt technische Schulden zu erzeugen."
       }
     ],
     "faq": [
       {
-        "question": "Sollte ich WordPress oder Shopify fuer mein B2B Unternehmen waehlen?",
-        "answer": "WordPress ist meist die bessere Wahl fuer contentgetriebenes B2B-Marketing, Shopify fuer transaktionsgetriebenen Commerce. Entscheidend sind Ihre Prioritaeten bei SEO-Tiefe, Produktlogik, Checkout-Komplexitaet und Integrationsbedarf. Wir bewerten diese Faktoren systematisch und leiten daraus eine belastbare Plattformentscheidung ab."
+        "question": "Sollte ich WordPress oder Shopify für mein B2B Unternehmen wählen?",
+        "answer": "WordPress ist meist die bessere Wahl für contentgetriebenes B2B-Marketing, Shopify für transaktionsgetriebenen Commerce. Entscheidend sind Ihre Prioritäten bei SEO-Tiefe, Produktlogik, Checkout-Komplexität und Integrationsbedarf. Wir bewerten diese Faktoren systematisch und leiten daraus eine belastbare Plattformentscheidung ab."
       },
       {
-        "question": "Ist WordPress fuer hohe Besucherzahlen und viele Landingpages geeignet?",
-        "answer": "Ja, WordPress ist bei korrekter Architektur sehr gut fuer hohe Reichweite und umfangreiche Landingpage-Strukturen geeignet. Mit sauberem Caching, optimierten Datenbankabfragen, klarer Informationsarchitektur und technischer SEO-Basis bleibt die Plattform auch bei starkem Traffic performant."
+        "question": "Ist WordPress für hohe Besucherzahlen und viele Landingpages geeignet?",
+        "answer": "Ja, WordPress ist bei korrekter Architektur sehr gut für hohe Reichweite und umfangreiche Landingpage-Strukturen geeignet. Mit sauberem Caching, optimierten Datenbankabfragen, klarer Informationsarchitektur und technischer SEO-Basis bleibt die Plattform auch bei starkem Traffic performant."
       },
       {
-        "question": "Warum ist Shopify oft staerker fuer E-Commerce-Prozesse?",
-        "answer": "Shopify ist oft staerker, weil zentrale Commerce-Funktionen stabil standardisiert und operativ effizient bereitstehen. Checkout, Zahlungsanbieter, App-Oekosystem und Backoffice-Prozesse sind auf Skalierung ausgelegt, wodurch Teams schneller umsetzen und Risiken im Tagesbetrieb reduzieren."
+        "question": "Warum ist Shopify oft stärker für E-Commerce-Prozesse?",
+        "answer": "Shopify ist oft stärker, weil zentrale Commerce-Funktionen stabil standardisiert und operativ effizient bereitstehen. Checkout, Zahlungsanbieter, App-Ökosystem und Backoffice-Prozesse sind auf Skalierung ausgelegt, wodurch Teams schneller umsetzen und Risiken im Tagesbetrieb reduzieren."
       },
       {
-        "question": "Kann ich spaeter von WordPress zu Shopify oder umgekehrt migrieren?",
-        "answer": "Ja, ein Plattformwechsel ist moeglich, wenn Daten, URLs und Prozesse strukturiert geplant werden. Wir definieren vorab Migrationsmapping, Redirect-Strategien, Tracking-Kontinuitaet und Rollout-Phasen, damit SEO-Signale, Conversion-Pfade und operative Stabilitaet erhalten bleiben."
+        "question": "Kann ich später von WordPress zu Shopify oder umgekehrt migrieren?",
+        "answer": "Ja, ein Plattformwechsel ist möglich, wenn Daten, URLs und Prozesse strukturiert geplant werden. Wir definieren vorab Migrationsmapping, Redirect-Strategien, Tracking-Kontinuität und Rollout-Phasen, damit SEO-Signale, Conversion-Pfade und operative Stabilität erhalten bleiben."
       },
       {
         "question": "Wie schnell kann eine neue WordPress- oder Shopify-Plattform live gehen?",
-        "answer": "Ein erster produktiver Launch ist meist in wenigen Wochen moeglich, wenn Scope und Prioritaeten klar definiert sind. Der Zeitrahmen haengt von Integrationen, Content-Menge, Design-Tiefe und Datenmigration ab; wir liefern dazu frueh eine realistische technische Roadmap."
+        "answer": "Ein erster produktiver Launch ist meist in wenigen Wochen möglich, wenn Scope und Prioritäten klar definiert sind. Der Zeitrahmen hängt von Integrationen, Content-Menge, Design-Tiefe und Datenmigration ab; wir liefern dazu früh eine realistische technische Roadmap."
       }
     ],
-    "ctaHeading": "Sie benoetigen eine belastbare WordPress- oder Shopify-Architektur?",
+    "ctaHeading": "Sie benötigen eine belastbare WordPress- oder Shopify-Architektur?",
     "ctaDescription": "Senden Sie uns Ihr Zielbild. Wir liefern eine klare Plattformempfehlung inklusive technischer Umsetzungsstrategie.",
-    "ctaButton": "Architekturgespraech starten ->",
+    "ctaButton": "Architekturgespräch starten ->",
     "capabilities": [
       {
         "title": "Plattformanalyse",
-        "desc": "Bewertung von Geschaeftsmodell, Content-Last, Commerce-Prozessen und Integrationsrisiken vor der Umsetzung."
+        "desc": "Bewertung von Geschäftsmodell, Content-Last, Commerce-Prozessen und Integrationsrisiken vor der Umsetzung."
       },
       {
         "title": "Systemdesign",
-        "desc": "Architekturentscheidungen fuer Performance, Sicherheit und Wartbarkeit auf Basis messbarer Anforderungen."
+        "desc": "Architekturentscheidungen für Performance, Sicherheit und Wartbarkeit auf Basis messbarer Anforderungen."
       },
       {
         "title": "Integrationen",
@@ -903,18 +990,18 @@
       },
       {
         "title": "Skalierungsplanung",
-        "desc": "Roadmap fuer Lastspitzen, Teamwachstum und Feature-Erweiterungen ohne instabile Replatforming-Zyklen."
+        "desc": "Roadmap für Lastspitzen, Teamwachstum und Feature-Erweiterungen ohne instabile Replatforming-Zyklen."
       }
     ]
   },
   "ServicesHub": {
-    "metaTitle": "Shopify- & WordPress-Agentur Deutschland | E-Commerce & CMS | XCLER",
-    "metaDescription": "Shopify-Agentur Deutschland und WordPress-Agentur Deutschland fuer B2B-Commerce. XCLER baut conversion-starke Storefronts, die an KI- und Workflow-Automatisierung anbinden.",
+    "metaTitle": "Shopify- & WordPress-Agentur Deutschland",
+    "metaDescription": "Shopify- und WordPress-Agentur für B2B-Commerce in Deutschland. XCLER baut conversion-starke Shops, angebunden an KI- und Workflow-Automatisierung.",
     "backToServices": "Alle Leistungen",
     "serviceLabel": "Leistungs-Hub / 03",
     "headingLine1": "Shopify- & WordPress-",
     "headingLine2": "Agentur Deutschland.",
-    "intro": "Als Shopify-Agentur Deutschland und WordPress-Agentur Deutschland bauen wir Commerce- und CMS-Loesungen und helfen Ihnen, die richtige Plattform fuer Wachstum, Operations und Conversion zu waehlen — besonders wenn Automatisierung einen Storefront braucht.",
+    "intro": "Als Shopify-Agentur Deutschland und WordPress-Agentur Deutschland bauen wir Commerce- und CMS-Lösungen und helfen Ihnen, die richtige Plattform für Wachstum, Operations und Conversion zu wählen — besonders wenn Automatisierung einen Storefront braucht.",
     "spokes": [
       {
         "title": "WordPress Entwicklung",
@@ -950,30 +1037,30 @@
     "ctaHeading": "Unsicher, welcher Pfad der richtige ist?",
     "ctaDescription": "Teilen Sie uns Ihren Status quo und Ihre Ziele mit. Wir empfehlen den passenden Weg mit klarer Umsetzung.",
     "ctaButton": "Projekt starten ->",
-    "seoIntro": "Als Shopify-Agentur Deutschland und WordPress-Agentur Deutschland helfen wir Ihnen, die richtige Plattform fuer Conversion, Content und Operations zu waehlen. WordPress und WooCommerce passen, wenn redaktionelle Kontrolle und SEO-Informationsarchitektur prioritaer sind. Shopify passt, wenn Checkout-Stabilitaet, Payment-Routing und skalierbare Commerce-Ops im Vordergrund stehen. Beide Pfade lassen sich an KI-Chatbots und n8n-/Make.com-Workflows anbinden.",
+    "seoIntro": "Als Shopify-Agentur Deutschland und WordPress-Agentur Deutschland helfen wir Ihnen, die richtige Plattform für Conversion, Content und Operations zu wählen. WordPress und WooCommerce passen, wenn redaktionelle Kontrolle und SEO-Informationsarchitektur prioritär sind. Shopify passt, wenn Checkout-Stabilität, Payment-Routing und skalierbare Commerce-Ops im Vordergrund stehen. Beide Pfade lassen sich an KI-Chatbots und n8n-/Make.com-Workflows anbinden.",
     "aeoFaq": [
       {
         "question": "Wann ist Shopify, wann WordPress die bessere Wahl?",
-        "answer": "Shopify, wenn Umsatz ueber Checkout und Fulfillment laeuft. WordPress/WooCommerce, wenn Content, Service-Seiten und SEO-Struktur dominieren. XCLER bewertet beides gegen Ihr Betriebsmodell."
+        "answer": "Shopify, wenn Umsatz über Checkout und Fulfillment läuft. WordPress/WooCommerce, wenn Content, Service-Seiten und SEO-Struktur dominieren. XCLER bewertet beides gegen Ihr Betriebsmodell."
       },
       {
-        "question": "Koennt ihr Shopify und WordPress an Automatisierung anbinden?",
-        "answer": "Ja. Wir verbinden Storefronts mit n8n, Make.com und KI-Chatbots fuer Lead-Routing, Support und Ops-Handoffs — mit klarer Ownership und Monitoring."
+        "question": "Könnt ihr Shopify und WordPress an Automatisierung anbinden?",
+        "answer": "Ja. Wir verbinden Storefronts mit n8n, Make.com und KI-Chatbots für Lead-Routing, Support und Ops-Handoffs — mit klarer Ownership und Monitoring."
       },
       {
         "question": "Arbeitet ihr als Shopify- und WordPress-Agentur deutschlandweit?",
-        "answer": "Ja. Primärmarkt ist Deutschland und DACH mit Basis Berlin. Wir liefern remote fuer Teams in ganz DACH und ausgewaehlten US-Maerkten."
+        "answer": "Ja. Primärmarkt ist Deutschland und DACH; wir arbeiten von Lahore (Pakistan) aus. Wir liefern remote für Teams in ganz DACH und ausgewählten US-Märkten."
       }
     ]
   },
   "ServiceWordpressDevelopmentPage": {
-    "metaTitle": "WordPress-Agentur Deutschland | Custom WordPress & WooCommerce | XCLER",
-    "metaDescription": "WordPress-Agentur Deutschland fuer individuelles WordPress, WooCommerce und SEO-fertige CMS-Builds. XCLER liefert performante WordPress-Entwicklung fuer DACH-Teams.",
+    "metaTitle": "WordPress-Agentur Deutschland: WP & WooCommerce",
+    "metaDescription": "WordPress-Agentur Deutschland für individuelles WordPress, WooCommerce und SEO-starke CMS-Projekte. Performante WordPress-Entwicklung für DACH-Teams.",
     "backToHub": "Zurück zum E-Commerce & CMS Hub",
     "serviceLabel": "Leistung / WordPress",
     "headingLine1": "WordPress-Agentur",
     "headingLine2": "Deutschland.",
-    "intro": "Als WordPress-Agentur in Deutschland entwickeln wir individuelle WordPress-Systeme, die schnell, sicher, SEO-faehig und fuer Ihr Team langfristig wartbar sind.",
+    "intro": "Als WordPress-Agentur für Deutschland entwickeln wir individuelle WordPress-Systeme, die schnell, sicher, SEO-fähig und für Ihr Team langfristig wartbar sind.",
     "capabilities": [
       {
         "title": "Custom WordPress Builds",
@@ -997,13 +1084,13 @@
     "ctaButton": "Projekt starten ->"
   },
   "ServiceShopifyDevelopmentPage": {
-    "metaTitle": "Shopify-Agentur Deutschland | Conversion-starke Shopify-Entwicklung | XCLER",
-    "metaDescription": "Shopify-Agentur Deutschland fuer conversion-orientierte Shopify-Entwicklung, Storefront-Customization und skalierbaren E-Commerce — angebunden an Ihren Automations-Stack.",
+    "metaTitle": "Shopify-Agentur Deutschland: Shops, die verkaufen",
+    "metaDescription": "Shopify-Agentur Deutschland für conversion-starke Shopify-Entwicklung, individuelle Themes und skalierbaren E-Commerce, angebunden an Ihre Automatisierung.",
     "backToHub": "Zurück zum E-Commerce & CMS Hub",
     "serviceLabel": "Leistung / Shopify",
     "headingLine1": "Shopify-Agentur",
     "headingLine2": "Deutschland.",
-    "intro": "Als Shopify-Agentur in Deutschland liefern wir conversion-orientierte Shopify-Entwicklung, Storefront-Customization und skalierbare E-Commerce-Umsetzung fuer ambitionierte Marken.",
+    "intro": "Als Shopify-Agentur für Deutschland liefern wir conversion-orientierte Shopify-Entwicklung, Storefront-Customization und skalierbare E-Commerce-Umsetzung für ambitionierte Marken.",
     "capabilities": [
       {
         "title": "Custom Storefronts",
@@ -1029,133 +1116,133 @@
   "ServiceShopifyPage": {
     "hero": {
       "h1": "Shopify Agentur & Entwicklung in Deutschland",
-      "h2": "Wir entwickeln skalierbare Shopify-Systeme fuer den deutschen B2B-Markt, in denen Architektur, Automatisierung und Conversion als integriertes Gesamtsystem funktionieren",
-      "paragraph": "Wir positionieren uns nicht als klassische Webdesign-Agentur, sondern als technischer Architekturpartner fuer Unternehmen, die ein belastbares digitales Vertriebssystem aufbauen wollen. Ihr Shop ist bei uns kein Frontend-Projekt, sondern ein operatives Kernsystem mit klaren Datenmodellen, reproduzierbaren Prozessen und messbarer Performance. Von der API-Strategie ueber Checkout-Logik bis zur kanaluebergreifenden Aussteuerung verbinden wir Conversion-Ziele mit technischer Stabilitaet. Das Ergebnis ist eine Shopify-Plattform, die in Lastspitzen performant bleibt, Integrationen kontrolliert verarbeitet und Ihr Wachstum ohne operative Reibungsverluste begleitet."
+      "h2": "Wir entwickeln skalierbare Shopify-Systeme für den deutschen B2B-Markt, in denen Architektur, Automatisierung und Conversion als integriertes Gesamtsystem funktionieren",
+      "paragraph": "Wir positionieren uns nicht als klassische Webdesign-Agentur, sondern als technischer Architekturpartner für Unternehmen, die ein belastbares digitales Vertriebssystem aufbauen wollen. Ihr Shop ist bei uns kein Frontend-Projekt, sondern ein operatives Kernsystem mit klaren Datenmodellen, reproduzierbaren Prozessen und messbarer Performance. Von der API-Strategie über Checkout-Logik bis zur kanalübergreifenden Aussteuerung verbinden wir Conversion-Ziele mit technischer Stabilität. Das Ergebnis ist eine Shopify-Plattform, die in Lastspitzen performant bleibt, Integrationen kontrolliert verarbeitet und Ihr Wachstum ohne operative Reibungsverluste begleitet."
     },
-    "seoIntro": "Der Wechsel von einem Theme-basierten Shopify-Store zu einem belastbaren Headless-System beginnt nicht im Frontend, sondern in der Domaenenarchitektur. Ein Template-Store optimiert primaer die Darstellung, ein skalierbares E-Commerce Geschaeftsmodell optimiert dagegen Wertschoepfung, Datenqualitaet und operative Durchlaufzeit. Deshalb modellieren wir zuerst Produktdomaenen, Preislogik, Kundensegmente, Vertragsbedingungen, Bestandszustaende, Fulfillment-Ereignisse und steuerrelevante Belegketten als explizite Systemgrenzen. Shopify bleibt als Commerce-Core fuer Katalog, Checkout und Order-Lifecycle erhalten, waehrend die Experience-Schicht in Next.js mit komponentenbasierter UI, Edge-Caching und API-orientierter Orchestrierung umgesetzt wird. Damit entkoppeln wir Release-Zyklen von Marketing und Transaktion, reduzieren Time-to-Change fuer Kampagnen und sichern gleichzeitig deterministische Checkout-Pfade. Das Resultat ist keine kosmetische Modernisierung, sondern ein kontrollierter Architekturwechsel von Theme-Logik zu einem fachlich sauberen, versionierbaren und horizontal erweiterbaren Betriebsmodell.\n\nIm zweiten Schritt wird die Betriebslogik automatisiert, damit Wachstum nicht durch manuelle Workarounds limitiert wird. Wir etablieren dafuer eine ereignisgetriebene Integrationsschicht mit Webhooks, idempotenten Workflows und klaren Recovery-Strategien. Produktdaten aus PIM oder ERP werden ueber validierte Pipelines synchronisiert, Variantenregeln und Preisstaffeln werden regelbasiert ausgerollt, und Ausnahmen laufen in observierbare Dead-Letter-Pfade statt in stille Datenfehler. Mit n8n oder Make orchestrieren wir Freigaben, Datenanreicherung, Fraud-Signale, Versandrouting, Rechnungsprozesse und CRM-Synchronisation entlang definierter SLA-Ziele. KI-Agenten uebernehmen Klassifikation von Anfragen, Priorisierung von Tickets und Vorstrukturierung von Serviceantworten, jedoch immer innerhalb von Guardrails, Rollenrechten und Audit-Logs. Dadurch sinken Betriebskosten pro Bestellung, Medianzeiten in Support und Backoffice werden verkuerzt, und Entscheidungen basieren auf konsistenten Echtzeitindikatoren statt auf fragmentierten Exporten. Ein vollstaendig automatisiertes E-Commerce Geschaeftsmodell entsteht erst dann, wenn jede kritische Prozessstufe beobachtbar, reproduzierbar und fehlertolerant ist.\n\nFuer den DACH-Markt ist diese Tiefe keine Kuer, sondern Voraussetzung, weil Kunden, Einkaufsteams und Finance-Abteilungen hohe Anforderungen an Nachvollziehbarkeit, Vertragskonformitaet und Prozessstabilitaet stellen. Rechtssichere Steuerlogik, revisionsfaehige Belege, klare Consent-Flows, DSGVO-konforme Datenhaltung und belastbare B2B-Rollenmodelle muessen als Architekturentscheidungen implementiert werden, nicht als nachtraegliche App-Sammlung. Gleichzeitig bietet das Berliner und DACH Tech-Oekosystem einen strategischen Vorteil: kurze Wege zu spezialisierten ERP-Partnern, Payment-Providern, Logistiknetzwerken und erfahrenen Engineering-Teams, die komplexe Integrationen in kurzer Iterationszeit produktiv machen. Wir nutzen dieses Umfeld, um Integrationsrisiken frueh zu testen, Lastprofile realistisch zu simulieren und Governance-Standards fuer Security, Deployment und Incident-Management auf Enterprise-Niveau zu verankern. So wird aus einem anfaenglich generischen Store eine technisch fuehrende Commerce-Plattform, die im DACH-Raum verlaesslich skaliert, international erweiterbar bleibt und Umsatzwachstum ohne operative Instabilitaet ermoeglicht.",
+    "seoIntro": "Der Wechsel von einem Theme-basierten Shopify-Store zu einem belastbaren Headless-System beginnt nicht im Frontend, sondern in der Domänenarchitektur. Ein Template-Store optimiert primär die Darstellung, ein skalierbares E-Commerce Geschäftsmodell optimiert dagegen Wertschöpfung, Datenqualität und operative Durchlaufzeit. Deshalb modellieren wir zuerst Produktdomänen, Preislogik, Kundensegmente, Vertragsbedingungen, Bestandszustände, Fulfillment-Ereignisse und steuerrelevante Belegketten als explizite Systemgrenzen. Shopify bleibt als Commerce-Core für Katalog, Checkout und Order-Lifecycle erhalten, während die Experience-Schicht in Next.js mit komponentenbasierter UI, Edge-Caching und API-orientierter Orchestrierung umgesetzt wird. Damit entkoppeln wir Release-Zyklen von Marketing und Transaktion, reduzieren Time-to-Change für Kampagnen und sichern gleichzeitig deterministische Checkout-Pfade. Das Resultat ist keine kosmetische Modernisierung, sondern ein kontrollierter Architekturwechsel von Theme-Logik zu einem fachlich sauberen, versionierbaren und horizontal erweiterbaren Betriebsmodell.\n\nIm zweiten Schritt wird die Betriebslogik automatisiert, damit Wachstum nicht durch manuelle Workarounds limitiert wird. Wir etablieren dafür eine ereignisgetriebene Integrationsschicht mit Webhooks, idempotenten Workflows und klaren Recovery-Strategien. Produktdaten aus PIM oder ERP werden über validierte Pipelines synchronisiert, Variantenregeln und Preisstaffeln werden regelbasiert ausgerollt, und Ausnahmen laufen in observierbare Dead-Letter-Pfade statt in stille Datenfehler. Mit n8n oder Make orchestrieren wir Freigaben, Datenanreicherung, Fraud-Signale, Versandrouting, Rechnungsprozesse und CRM-Synchronisation entlang definierter SLA-Ziele. KI-Agenten übernehmen Klassifikation von Anfragen, Priorisierung von Tickets und Vorstrukturierung von Serviceantworten, jedoch immer innerhalb von Guardrails, Rollenrechten und Audit-Logs. Dadurch sinken Betriebskosten pro Bestellung, Medianzeiten in Support und Backoffice werden verkürzt, und Entscheidungen basieren auf konsistenten Echtzeitindikatoren statt auf fragmentierten Exporten. Ein vollständig automatisiertes E-Commerce Geschäftsmodell entsteht erst dann, wenn jede kritische Prozessstufe beobachtbar, reproduzierbar und fehlertolerant ist.\n\nFür den DACH-Markt ist diese Tiefe keine Kür, sondern Voraussetzung, weil Kunden, Einkaufsteams und Finance-Abteilungen hohe Anforderungen an Nachvollziehbarkeit, Vertragskonformität und Prozessstabilität stellen. Rechtssichere Steuerlogik, revisionsfähige Belege, klare Consent-Flows, DSGVO-konforme Datenhaltung und belastbare B2B-Rollenmodelle müssen als Architekturentscheidungen implementiert werden, nicht als nachträgliche App-Sammlung. Gleichzeitig bietet das Berliner und DACH Tech-Ökosystem einen strategischen Vorteil: kurze Wege zu spezialisierten ERP-Partnern, Payment-Providern, Logistiknetzwerken und erfahrenen Engineering-Teams, die komplexe Integrationen in kurzer Iterationszeit produktiv machen. Wir nutzen dieses Umfeld, um Integrationsrisiken früh zu testen, Lastprofile realistisch zu simulieren und Governance-Standards für Security, Deployment und Incident-Management auf Enterprise-Niveau zu verankern. So wird aus einem anfänglich generischen Store eine technisch führende Commerce-Plattform, die im DACH-Raum verlässlich skaliert, international erweiterbar bleibt und Umsatzwachstum ohne operative Instabilität ermöglicht.",
     "coreFeatures": [
       {
-        "title": "Headless Commerce mit Shopify und Next.js fuer maximale Geschwindigkeit und Skalierbarkeit.",
-        "description": "Headless Commerce implementieren wir als strikt getrennte Systemarchitektur mit Shopify als transaktionalem Core und Next.js als Delivery-Layer fuer alle kundenorientierten Interaktionen. Technisch bedeutet das: Storefront API fuer produktnahe Queries, Admin API fuer kontrollierte Mutation, serverseitige Caching-Strategien mit Revalidation Tags, Edge Rendering fuer latenzkritische Landingpages und eine versionierte Komponentenbibliothek fuer konsistente UI-Semantik. Wir modellieren Katalogstruktur, Collection-Logik, Preisdimensionen und B2B-Account-Zustaende als explizite Domain-Modelle statt als Theme-Workarounds, wodurch Releases reproduzierbar und testbar werden. Parallel etablieren wir Observability mit Request Tracing, Error Budgets und synthetischen Checkout-Tests, damit Lastspitzen nicht erst im Umsatzkanal sichtbar werden. Dieses Setup reduziert Coupling zwischen Marketing-Iteration und Checkout-Stabilitaet, erlaubt parallele Teams fuer Content und Commerce und erhoeht die Betriebssicherheit, weil Frontend-Deployments keine unkontrollierten Seiteneffekte auf Warenkorb, Checkout oder Order-Events ausloesen. Das Ergebnis ist ein skalierbares Betriebsmodell mit messbarer Performance, niedriger Change-Friction und klaren Verantwortungsgrenzen auf API-, Frontend- und Infrastruktur-Ebene."
+        "title": "Headless Commerce mit Shopify und Next.js für maximale Geschwindigkeit und Skalierbarkeit.",
+        "description": "Headless Commerce implementieren wir als strikt getrennte Systemarchitektur mit Shopify als transaktionalem Core und Next.js als Delivery-Layer für alle kundenorientierten Interaktionen. Technisch bedeutet das: Storefront API für produktnahe Queries, Admin API für kontrollierte Mutation, serverseitige Caching-Strategien mit Revalidation Tags, Edge Rendering für latenzkritische Landingpages und eine versionierte Komponentenbibliothek für konsistente UI-Semantik. Wir modellieren Katalogstruktur, Collection-Logik, Preisdimensionen und B2B-Account-Zustände als explizite Domain-Modelle statt als Theme-Workarounds, wodurch Releases reproduzierbar und testbar werden. Parallel etablieren wir Observability mit Request Tracing, Error Budgets und synthetischen Checkout-Tests, damit Lastspitzen nicht erst im Umsatzkanal sichtbar werden. Dieses Setup reduziert Coupling zwischen Marketing-Iteration und Checkout-Stabilität, erlaubt parallele Teams für Content und Commerce und erhöht die Betriebssicherheit, weil Frontend-Deployments keine unkontrollierten Seiteneffekte auf Warenkorb, Checkout oder Order-Events auslösen. Das Ergebnis ist ein skalierbares Betriebsmodell mit messbarer Performance, niedriger Change-Friction und klaren Verantwortungsgrenzen auf API-, Frontend- und Infrastruktur-Ebene."
       },
       {
-        "title": "Rechtssicheres DACH-Setup mit Fokus auf Steuern und Rechnungen, DSGVO und Betriebsstabilitaet.",
-        "description": "Ein rechtssicheres DACH-Setup implementieren wir als Compliance-by-Design und nicht als nachtraegliche Konfiguration. Fuer Steuern & Rechnungen definieren wir pro Markt eine regelbasierte Tax-Engine: Deutschland und Oesterreich mit USt-Logik nach Kundentyp und Leistungsort, Schweiz mit MWST- und Import-Szenarien inklusive zollrelevanter Klassifikation. Wir integrieren USt-IdNr.-Pruefung ueber VIES fuer innergemeinschaftliche B2B-Lieferungen, Reverse-Charge-Regeln fuer grenzueberschreitende Faelle, OSS-relevante Kennzeichnung bei B2C-Konstellationen und saubere Trennung steuerfreier versus steuerpflichtiger Positionen. Auf Belegebene erzeugen wir revisionsfaehige Rechnungen mit fortlaufender Nummernlogik, Pflichtangaben, Korrektur-Workflows fuer Gutschriften und Stornos sowie strukturierte Exporte fuer DATEV, ERP und Audit-Trails. Fuer oeffentliche Auftraggeber beruecksichtigen wir bei Bedarf XRechnung- und ZUGFeRD-kompatible Datenpfade. Gleichzeitig setzen wir DSGVO-Controls mit Zweckbindung, Consent-State-Propagation, rollenbasierten Zugriffen und Loesch- sowie Aufbewahrungsfristen technisch durch. In Summe entsteht eine belastbare Compliance-Architektur, die steuerliche Korrektheit, pruefungssichere Dokumentation und operative Stabilitaet in einem durchgaengigen Prozess vereint, anstatt Risiken in manuelle Nacharbeiten auszulagern."
+        "title": "Rechtssicheres DACH-Setup mit Fokus auf Steuern und Rechnungen, DSGVO und Betriebsstabilität.",
+        "description": "Ein rechtssicheres DACH-Setup implementieren wir als Compliance-by-Design und nicht als nachträgliche Konfiguration. Für Steuern & Rechnungen definieren wir pro Markt eine regelbasierte Tax-Engine: Deutschland und Österreich mit USt-Logik nach Kundentyp und Leistungsort, Schweiz mit MWST- und Import-Szenarien inklusive zollrelevanter Klassifikation. Wir integrieren USt-IdNr.-Prüfung über VIES für innergemeinschaftliche B2B-Lieferungen, Reverse-Charge-Regeln für grenzüberschreitende Fälle, OSS-relevante Kennzeichnung bei B2C-Konstellationen und saubere Trennung steuerfreier versus steuerpflichtiger Positionen. Auf Belegebene erzeugen wir revisionsfähige Rechnungen mit fortlaufender Nummernlogik, Pflichtangaben, Korrektur-Workflows für Gutschriften und Stornos sowie strukturierte Exporte für DATEV, ERP und Audit-Trails. Für öffentliche Auftraggeber berücksichtigen wir bei Bedarf XRechnung- und ZUGFeRD-kompatible Datenpfade. Gleichzeitig setzen wir DSGVO-Controls mit Zweckbindung, Consent-State-Propagation, rollenbasierten Zugriffen und Lösch- sowie Aufbewahrungsfristen technisch durch. In Summe entsteht eine belastbare Compliance-Architektur, die steuerliche Korrektheit, prüfungssichere Dokumentation und operative Stabilität in einem durchgängigen Prozess vereint, anstatt Risiken in manuelle Nacharbeiten auszulagern."
       },
       {
-        "title": "Conversion-optimierte Zahlungsanbieter und Versandoptionen fuer den deutschen B2B-Einkaufsprozess.",
-        "description": "Zahlungsanbieter konfigurieren wir als dynamisches Routing-System mit klaren Conversion-Zielen statt als statische Checkbox-Liste im Checkout. Fuer den DACH-Raum priorisieren wir lokale Zahlungsanbieter und vertraute Verfahren wie Rechnungskauf, SEPA-Lastschrift, Sofort- und Klarna-Varianten, PayPal sowie landesspezifische Optionen, sofern Zielgruppe und Risikoprofil dies rechtfertigen. Die Ausspielung erfolgt regelbasiert nach Warenkorbwert, Kundensegment, Bonitaetsindikatoren, Device-Kontext und Marktregion, sodass der wahrscheinlich erfolgreichste Zahlungsweg mit minimaler Friktion zuerst erscheint. Technisch koppeln wir Zahlungsentscheidungen an Fraud-Signale, Retry-Strategien und idempotente Payment-Events, damit Fehlversuche nicht zu Doppelbuchungen oder inkonsistenten Order-States fuehren. Parallel optimieren wir die Checkout-Metriken ueber kontrollierte Experimente auf Formularreihenfolge, Eingabevalidierung, Klartext-Gebuehrenkommunikation und Vertrauenssignale. Das Zusammenspiel aus lokalem Zahlungsmix, intelligenter Reihenfolge, schneller Autorisierung und sauberem Error-Handling senkt Abbruchquoten in kritischen Kaufmomenten deutlich. So wird der Checkout von einem Risikoabschnitt zu einem performanten Conversion-Kanal mit stabiler Erfolgsquote, besserer Zahlungseingangsqualitaet und weniger operativen Eskalationen im Finance- und Support-Team."
+        "title": "Conversion-optimierte Zahlungsanbieter und Versandoptionen für den deutschen B2B-Einkaufsprozess.",
+        "description": "Zahlungsanbieter konfigurieren wir als dynamisches Routing-System mit klaren Conversion-Zielen statt als statische Checkbox-Liste im Checkout. Für den DACH-Raum priorisieren wir lokale Zahlungsanbieter und vertraute Verfahren wie Rechnungskauf, SEPA-Lastschrift, Sofort- und Klarna-Varianten, PayPal sowie landesspezifische Optionen, sofern Zielgruppe und Risikoprofil dies rechtfertigen. Die Ausspielung erfolgt regelbasiert nach Warenkorbwert, Kundensegment, Bonitätsindikatoren, Device-Kontext und Marktregion, sodass der wahrscheinlich erfolgreichste Zahlungsweg mit minimaler Friktion zuerst erscheint. Technisch koppeln wir Zahlungsentscheidungen an Fraud-Signale, Retry-Strategien und idempotente Payment-Events, damit Fehlversuche nicht zu Doppelbuchungen oder inkonsistenten Order-States führen. Parallel optimieren wir die Checkout-Metriken über kontrollierte Experimente auf Formularreihenfolge, Eingabevalidierung, Klartext-Gebührenkommunikation und Vertrauenssignale. Das Zusammenspiel aus lokalem Zahlungsmix, intelligenter Reihenfolge, schneller Autorisierung und sauberem Error-Handling senkt Abbruchquoten in kritischen Kaufmomenten deutlich. So wird der Checkout von einem Risikoabschnitt zu einem performanten Conversion-Kanal mit stabiler Erfolgsquote, besserer Zahlungseingangsqualität und weniger operativen Eskalationen im Finance- und Support-Team."
       },
       {
-        "title": "Automatisierte Produktverwaltung ueber API, n8n und Make.com fuer hohe operative Effizienz.",
-        "description": "Automatisierte Produktverwaltung setzen wir als API-zentrierte Prozesskette um, in der Stammdaten, Preise, Verfuegbarkeiten, Medien und kanalbezogene Attribute kontrolliert zwischen ERP, PIM und Shopify synchronisiert werden. Jede Pipeline arbeitet mit Schema-Validierung, idempotenten Schreiboperationen und Konfliktregeln, damit konkurrierende Updates keine stillen Datenfehler erzeugen. Fuer Variantenlogik, B2B-Preisstaffeln und regionale Sortimentssteuerung etablieren wir versionierte Rulesets, die in n8n oder Make orchestriert und in Audit-Logs nachvollziehbar dokumentiert werden. Zusaetzlich integrieren wir custom Versandoptionen ueber API, sodass Versandmethoden nicht pauschal, sondern kontextsensitiv nach Lagerstandort, Liefergebiet, SLA, Gefahrgutmerkmalen, Paketdimensionen und Kundenvertrag ausgesteuert werden. Das Versandrouting wird dabei mit Produktdaten und Checkout-Status verknuepft, um unzulaessige Versandkombinationen technisch auszuschliessen und gleichzeitig realistische Lieferzeiten auszuspielen. Durch diese Architektur sinken manuelle Pflegeaufwaende, Time-to-Market fuer neue Produkte verkuerzt sich, und operative Teams gewinnen Planbarkeit, weil Ausnahmen explizit behandelt werden statt in Ad-hoc-Korrekturen zu enden. Das Ergebnis ist eine robuste Integrationsschicht mit hoher Datenqualitaet und deutlich besserer Skalierbarkeit im Tagesbetrieb."
+        "title": "Automatisierte Produktverwaltung über API, n8n und Make.com für hohe operative Effizienz.",
+        "description": "Automatisierte Produktverwaltung setzen wir als API-zentrierte Prozesskette um, in der Stammdaten, Preise, Verfügbarkeiten, Medien und kanalbezogene Attribute kontrolliert zwischen ERP, PIM und Shopify synchronisiert werden. Jede Pipeline arbeitet mit Schema-Validierung, idempotenten Schreiboperationen und Konfliktregeln, damit konkurrierende Updates keine stillen Datenfehler erzeugen. Für Variantenlogik, B2B-Preisstaffeln und regionale Sortimentssteuerung etablieren wir versionierte Rulesets, die in n8n oder Make orchestriert und in Audit-Logs nachvollziehbar dokumentiert werden. Zusätzlich integrieren wir custom Versandoptionen über API, sodass Versandmethoden nicht pauschal, sondern kontextsensitiv nach Lagerstandort, Liefergebiet, SLA, Gefahrgutmerkmalen, Paketdimensionen und Kundenvertrag ausgesteuert werden. Das Versandrouting wird dabei mit Produktdaten und Checkout-Status verknüpft, um unzulässige Versandkombinationen technisch auszuschliessen und gleichzeitig realistische Lieferzeiten auszuspielen. Durch diese Architektur sinken manuelle Pflegeaufwände, Time-to-Market für neue Produkte verkürzt sich, und operative Teams gewinnen Planbarkeit, weil Ausnahmen explizit behandelt werden statt in Ad-hoc-Korrekturen zu enden. Das Ergebnis ist eine robuste Integrationsschicht mit hoher Datenqualität und deutlich besserer Skalierbarkeit im Tagesbetrieb."
       }
     ],
-    "automationArchitecture": "Unsere Automation-Architektur verbindet Shopify mit KI-Agenten, um B2B-Prozesse entlang von Vertrieb, Service und Operations intelligent zu steuern. Ausgangspunkt ist eine API-basierte Ereignisschicht, in der Bestellungen, Lagerbewegungen, Kundenanfragen, Zahlungsstatus und Lieferinformationen in nahezu Echtzeit verarbeitet werden. Ueber n8n und Make.com orchestrieren wir diese Signale in definierte Entscheidungsrouten: KI-Agenten priorisieren Support-Tickets, klassifizieren Intent, schlagen Antworten vor, erkennen Eskalationsbedarf und uebergeben bei Bedarf mit vollstaendigem Kontext an Ihr Team.",
+    "automationArchitecture": "Unsere Automation-Architektur verbindet Shopify mit KI-Agenten, um B2B-Prozesse entlang von Vertrieb, Service und Operations intelligent zu steuern. Ausgangspunkt ist eine API-basierte Ereignisschicht, in der Bestellungen, Lagerbewegungen, Kundenanfragen, Zahlungsstatus und Lieferinformationen in nahezu Echtzeit verarbeitet werden. Über n8n und Make.com orchestrieren wir diese Signale in definierte Entscheidungsrouten: KI-Agenten priorisieren Support-Tickets, klassifizieren Intent, schlagen Antworten vor, erkennen Eskalationsbedarf und übergeben bei Bedarf mit vollständigem Kontext an Ihr Team.",
     "aeoFaq": [
       {
         "question": "Wie machen wir den Shop DSGVO-konform?",
-        "answer": "Ja, ein Shopify-Shop kann DSGVO-konform betrieben werden, wenn Datenschutz als technische Kernarchitektur umgesetzt wird und nicht als Banner-Add-on. Der entscheidende Schritt ist eine vollstaendige Datenflusskartierung von Tracking, Checkout, CRM, Support und Automationen inklusive Zweckbindung pro Datenfeld. Danach werden Consent-Signale zentral versioniert und in jede Ausleitung propagiert, damit Events ohne Einwilligung weder an Analytics noch an Marketing-Endpunkte gelangen. Rollenbasierte Zugriffe, Protokollierung administrativer Aktionen und klare Aufbewahrungs- sowie Loeschroutinen fuer personenbezogene Daten muessen im Betriebssystem verankert sein. Zusaetzlich braucht es Auftragsverarbeitungsvertraege, regionenspezifische Hosting-Pruefung und eine reproduzierbare Incident-Response fuer Auskunfts- oder Loeschanfragen. Technisch belastbare DSGVO entsteht erst, wenn Governance, API-Fluesse und operative Runbooks konsistent zusammenspielen."
+        "answer": "Ja, ein Shopify-Shop kann DSGVO-konform betrieben werden, wenn Datenschutz als technische Kernarchitektur umgesetzt wird und nicht als Banner-Add-on. Der entscheidende Schritt ist eine vollständige Datenflusskartierung von Tracking, Checkout, CRM, Support und Automationen inklusive Zweckbindung pro Datenfeld. Danach werden Consent-Signale zentral versioniert und in jede Ausleitung propagiert, damit Events ohne Einwilligung weder an Analytics noch an Marketing-Endpunkte gelangen. Rollenbasierte Zugriffe, Protokollierung administrativer Aktionen und klare Aufbewahrungs- sowie Löschroutinen für personenbezogene Daten müssen im Betriebssystem verankert sein. Zusätzlich braucht es Auftragsverarbeitungsverträge, regionenspezifische Hosting-Prüfung und eine reproduzierbare Incident-Response für Auskunfts- oder Löschanfragen. Technisch belastbare DSGVO entsteht erst, wenn Governance, API-Flüsse und operative Runbooks konsistent zusammenspielen."
       },
       {
         "question": "Wie integrieren wir deutsche Zahlungsanbieter?",
-        "answer": "Ja, deutsche Zahlungsanbieter lassen sich sauber integrieren, wenn die Anbindung als regelbasiertes Payment-Orchestrierungsmodell geplant wird statt als statische Liste im Checkout. Zuerst definieren wir die Zielsegmente nach B2B und B2C, Warenkorbwert, Risikoprofil und Region, dann wird je Segment ein priorisierter Methoden-Mix aus lokal akzeptierten Verfahren implementiert. Die technische Integration umfasst idempotente Payment-Events, klare Statusuebergaenge zwischen Autorisierung, Capture und Refund sowie ein robustes Error-Handling mit Retry-Strategien. Entscheidend fuer Stabilitaet ist die Synchronisation von Zahlungsstatus und Order-Lifecycle, damit keine Doppelbuchungen, verlorenen Captures oder inkonsistenten Belege entstehen. Fuer Conversion steuern wir die Reihenfolge der Zahlungsarten dynamisch, reduzieren Formularfriktion und messen jeden Schritt mit Funnel-Metriken, um Ausfaelle provider- und segmentgenau zu optimieren."
+        "answer": "Ja, deutsche Zahlungsanbieter lassen sich sauber integrieren, wenn die Anbindung als regelbasiertes Payment-Orchestrierungsmodell geplant wird statt als statische Liste im Checkout. Zuerst definieren wir die Zielsegmente nach B2B und B2C, Warenkorbwert, Risikoprofil und Region, dann wird je Segment ein priorisierter Methoden-Mix aus lokal akzeptierten Verfahren implementiert. Die technische Integration umfasst idempotente Payment-Events, klare Statusübergänge zwischen Autorisierung, Capture und Refund sowie ein robustes Error-Handling mit Retry-Strategien. Entscheidend für Stabilität ist die Synchronisation von Zahlungsstatus und Order-Lifecycle, damit keine Doppelbuchungen, verlorenen Captures oder inkonsistenten Belege entstehen. Für Conversion steuern wir die Reihenfolge der Zahlungsarten dynamisch, reduzieren Formularfriktion und messen jeden Schritt mit Funnel-Metriken, um Ausfälle provider- und segmentgenau zu optimieren."
       },
       {
-        "question": "Warum scheitern Standard-Templates im B2B-E-Commerce so haeufig?",
-        "answer": "Standard-Templates scheitern im B2B-E-Commerce vor allem deshalb, weil sie Oberflaechenlogik liefern, aber keine belastbare Abbildung der Geschaeftsprozesse. B2B benoetigt segmentierte Preisstaffeln, Rollenrechte, Freigabeprozesse, kundenspezifische Kataloge und vertragliche Zahlungsbedingungen, die in Theme-Strukturen nur unzureichend modelliert werden. Sobald ERP, CRM, PIM und Finance integriert werden, entstehen ohne klare Domaenengrenzen Datensilos, Race Conditions und manuelle Korrekturen. Zudem fehlen in vielen Template-Setups observierbare Integrationspfade, wodurch Fehler erst nach Umsatzverlust sichtbar werden. Technisch tragfaehig wird ein B2B-Shop erst mit API-zentrierter Architektur, versionierten Regeln fuer Preise und Verfuegbarkeit, testbaren Checkout-Pfaden und einem klaren Operating Model fuer Incident-Handling, Release-Governance und Datenqualitaet ueber alle Systeme hinweg."
+        "question": "Warum scheitern Standard-Templates im B2B-E-Commerce so häufig?",
+        "answer": "Standard-Templates scheitern im B2B-E-Commerce vor allem deshalb, weil sie Oberflächenlogik liefern, aber keine belastbare Abbildung der Geschäftsprozesse. B2B benötigt segmentierte Preisstaffeln, Rollenrechte, Freigabeprozesse, kundenspezifische Kataloge und vertragliche Zahlungsbedingungen, die in Theme-Strukturen nur unzureichend modelliert werden. Sobald ERP, CRM, PIM und Finance integriert werden, entstehen ohne klare Domänengrenzen Datensilos, Race Conditions und manuelle Korrekturen. Zudem fehlen in vielen Template-Setups observierbare Integrationspfade, wodurch Fehler erst nach Umsatzverlust sichtbar werden. Technisch tragfähig wird ein B2B-Shop erst mit API-zentrierter Architektur, versionierten Regeln für Preise und Verfügbarkeit, testbaren Checkout-Pfaden und einem klaren Operating Model für Incident-Handling, Release-Governance und Datenqualität über alle Systeme hinweg."
       },
       {
-        "question": "Wie skalieren wir B2B-Wholesale auf Shopify ohne operative Ueberlastung?",
-        "answer": "Ja, B2B-Wholesale auf Shopify skaliert ohne operative Ueberlastung, wenn Prozesse von Anfang an als automatisierbare Systemketten modelliert werden. Der Kern ist eine segmentierte Account-Architektur mit kundenspezifischen Konditionen, Bestellgrenzen, Zahlungszielen und Freigabeebenen, die nicht manuell in Einzelfaellen gepflegt werden. Produkt- und Preisdaten muessen ueber API-Pipelines aus ERP und PIM synchronisiert werden, inklusive Validierung, Konfliktregeln und sauberer Fehlerbehandlung. Im Order-Flow werden Genehmigungen, Reorders, Versandrouting und Rechnungslogik durch Workflows orchestriert, sodass Operations nur bei definierten Ausnahmen eingreifen. Parallel braucht es SLA-basierte Monitoring-Dashboards fuer Durchlaufzeiten, Fehlerraten und Integrationsstatus. Mit diesem Setup wachsen Volumen und Kundenzahl, ohne dass das Team proportional mehr manuelle Abstimmung, Nacharbeit oder Eskalation im Tagesbetrieb leisten muss."
+        "question": "Wie skalieren wir B2B-Wholesale auf Shopify ohne operative Überlastung?",
+        "answer": "Ja, B2B-Wholesale auf Shopify skaliert ohne operative Überlastung, wenn Prozesse von Anfang an als automatisierbare Systemketten modelliert werden. Der Kern ist eine segmentierte Account-Architektur mit kundenspezifischen Konditionen, Bestellgrenzen, Zahlungszielen und Freigabeebenen, die nicht manuell in Einzelfällen gepflegt werden. Produkt- und Preisdaten müssen über API-Pipelines aus ERP und PIM synchronisiert werden, inklusive Validierung, Konfliktregeln und sauberer Fehlerbehandlung. Im Order-Flow werden Genehmigungen, Reorders, Versandrouting und Rechnungslogik durch Workflows orchestriert, sodass Operations nur bei definierten Ausnahmen eingreifen. Parallel braucht es SLA-basierte Monitoring-Dashboards für Durchlaufzeiten, Fehlerraten und Integrationsstatus. Mit diesem Setup wachsen Volumen und Kundenzahl, ohne dass das Team proportional mehr manuelle Abstimmung, Nacharbeit oder Eskalation im Tagesbetrieb leisten muss."
       },
       {
-        "question": "Welche Rolle spielen Steuern und Rechnungen fuer Skalierung im DACH-Markt?",
-        "answer": "Steuern und Rechnungen sind im DACH-Markt ein primaerer Skalierungsfaktor, weil sie direkt ueber Compliance-Risiko, Cashflow-Qualitaet und Prozesskosten entscheiden. Technisch bedeutet das, dass Steuerlogik nicht im Nachgang korrigiert werden darf, sondern bereits im Checkout- und Order-Modell deterministisch abgebildet sein muss. Dazu gehoeren USt-IdNr.-Pruefung, Reverse-Charge-Szenarien, korrekte Steuersaetze nach Leistungsort, klare Trennung steuerpflichtiger Positionen und reproduzierbare Berechnung bei Teilretouren oder Gutschriften. Auf Rechnungsseite braucht es revisionsfaehige Nummernkreise, Pflichtangaben, Korrekturketten und integrationssichere Exporte fuer Buchhaltung und ERP. Wenn diese Bausteine fehlen, steigen manuelle Nacharbeiten, Pruefungsrisiken und Debitorenlaufzeiten. Sauber implementierte Steuer- und Belegprozesse stabilisieren dagegen den Betrieb, beschleunigen Zahlungsfluesse und schaffen die Grundlage fuer skalierbares Wachstum im regulierten DACH-Umfeld."
+        "question": "Welche Rolle spielen Steuern und Rechnungen für Skalierung im DACH-Markt?",
+        "answer": "Steuern und Rechnungen sind im DACH-Markt ein primärer Skalierungsfaktor, weil sie direkt über Compliance-Risiko, Cashflow-Qualität und Prozesskosten entscheiden. Technisch bedeutet das, dass Steuerlogik nicht im Nachgang korrigiert werden darf, sondern bereits im Checkout- und Order-Modell deterministisch abgebildet sein muss. Dazu gehören USt-IdNr.-Prüfung, Reverse-Charge-Szenarien, korrekte Steuersätze nach Leistungsort, klare Trennung steuerpflichtiger Positionen und reproduzierbare Berechnung bei Teilretouren oder Gutschriften. Auf Rechnungsseite braucht es revisionsfähige Nummernkreise, Pflichtangaben, Korrekturketten und integrationssichere Exporte für Buchhaltung und ERP. Wenn diese Bausteine fehlen, steigen manuelle Nacharbeiten, Prüfungsrisiken und Debitorenlaufzeiten. Sauber implementierte Steuer- und Belegprozesse stabilisieren dagegen den Betrieb, beschleunigen Zahlungsflüsse und schaffen die Grundlage für skalierbares Wachstum im regulierten DACH-Umfeld."
       },
       {
         "question": "Wie verbessern wir Conversion und Kundenerlebnis durch Versandoptionen und Produktverwaltung?",
-        "answer": "Ja, Conversion und Kundenerlebnis verbessern sich messbar, wenn Versandoptionen und Produktverwaltung als ein gemeinsames Entscheidungsmodell betrieben werden. Produktdaten muessen vollstaendig, konsistent und in Echtzeit synchronisiert sein, damit Verfuegbarkeit, Lieferzeit und Variantenlogik im Checkout korrekt erscheinen. Auf Versandseite definieren wir regelbasierte Optionen nach Region, Warenkorbprofil, Lagerstandort, SLA und Kostenstruktur, sodass Kunden nur technisch machbare und wirtschaftlich sinnvolle Wege sehen. Das reduziert Unsicherheit und Abbrueche in spaeten Kaufphasen. Gleichzeitig werden Versandversprechen mit Fulfillment-Systemen gekoppelt, damit Statusmeldungen, Teillieferungen und Tracking konsistent bleiben. Fuer die Optimierung messen wir Lieferzeit-Wahrnehmung, Versandkosten-Sensitivitaet und Abbruchpunkte pro Segment und iterieren Regeln datenbasiert. So entsteht ein stabiler Prozess, der Vertrauen aufbaut, Supportlast senkt und die Abschlussrate im Checkout nachhaltig steigert."
+        "answer": "Ja, Conversion und Kundenerlebnis verbessern sich messbar, wenn Versandoptionen und Produktverwaltung als ein gemeinsames Entscheidungsmodell betrieben werden. Produktdaten müssen vollständig, konsistent und in Echtzeit synchronisiert sein, damit Verfügbarkeit, Lieferzeit und Variantenlogik im Checkout korrekt erscheinen. Auf Versandseite definieren wir regelbasierte Optionen nach Region, Warenkorbprofil, Lagerstandort, SLA und Kostenstruktur, sodass Kunden nur technisch machbare und wirtschaftlich sinnvolle Wege sehen. Das reduziert Unsicherheit und Abbrüche in späten Kaufphasen. Gleichzeitig werden Versandversprechen mit Fulfillment-Systemen gekoppelt, damit Statusmeldungen, Teillieferungen und Tracking konsistent bleiben. Für die Optimierung messen wir Lieferzeit-Wahrnehmung, Versandkosten-Sensitivität und Abbruchpunkte pro Segment und iterieren Regeln datenbasiert. So entsteht ein stabiler Prozess, der Vertrauen aufbaut, Supportlast senkt und die Abschlussrate im Checkout nachhaltig steigert."
       }
     ]
   },
   "ServiceWordpressPage": {
     "hero": {
       "h1": "Enterprise WordPress Entwicklung & Agentur Deutschland",
-      "h2": "Wir entwickeln fuer B2B-Unternehmen in Berlin, DACH und ganz Deutschland leistungsstarke WordPress-Plattformen, die Marketing-Wachstum, technische Stabilitaet und operative Skalierung als ein einheitliches System verbinden",
-      "paragraph": "Wenn Ihr aktuelles CMS durch Plugins, Page Builder und Legacy-Theme-Logik langsam, unvorhersehbar und teuer im Betrieb geworden ist, braucht es keine kosmetische Korrektur, sondern eine neue Architektur. Wir arbeiten wie ein Engineering-Partner auf CTO-Niveau und wie ein Growth-Partner fuer Marketing Directors: klare Datenmodelle, reproduzierbare Releases, messbare Core Web Vitals und belastbare Integrationen in CRM, Analytics und Automatisierung. Unser Fokus liegt auf struktureller Performance statt kurzfristiger Tricks."
+      "h2": "Wir entwickeln für B2B-Unternehmen in DACH und ganz Deutschland leistungsstarke WordPress-Plattformen, die Marketing-Wachstum, technische Stabilität und operative Skalierung als ein einheitliches System verbinden",
+      "paragraph": "Wenn Ihr aktuelles CMS durch Plugins, Page Builder und Legacy-Theme-Logik langsam, unvorhersehbar und teuer im Betrieb geworden ist, braucht es keine kosmetische Korrektur, sondern eine neue Architektur. Wir arbeiten wie ein Engineering-Partner auf CTO-Niveau und wie ein Growth-Partner für Marketing Directors: klare Datenmodelle, reproduzierbare Releases, messbare Core Web Vitals und belastbare Integrationen in CRM, Analytics und Automatisierung. Unser Fokus liegt auf struktureller Performance statt kurzfristiger Tricks."
     },
     "seoIntro": {
-      "paragraph1": "B2B-Wachstum in Deutschland scheitert selten an fehlenden Ideen, sondern meist an technischem Unterbau, der nicht fuer Skalierung konzipiert wurde. Viele Unternehmensseiten basieren auf komplexen Page Buildern, ueberladenen Theme-Stacks und unkontrollierten Plugin-Landschaften. Das Ergebnis sind steigende Ladezeiten, fragile Deployments, widerspruechliche Datenfluesse und sinkende Conversion-Raten trotz steigender Media-Investments. Wir setzen deshalb auf eine klare Systemarchitektur mit strikten Komponentenregeln, API-orientierter Integrationslogik und einem Hosting-Modell, das auf Verfuegbarkeit und Performance unter Last optimiert ist. Genau hier wird Enterprise WordPress Hosting zum strategischen Hebel.",
-      "paragraph2": "Fuer Marketing Directors bedeutet diese Architektur mehr Reichweite pro Budgeteinheit, weil Schnelle Ladezeiten WordPress direkt auf Sichtbarkeit, Engagement und Leadqualitaet einzahlen. Fuer CTOs bedeutet sie geringeres Betriebsrisiko, klarere Ownership und weniger technische Schulden in der Weiterentwicklung. Wir vermeiden bewusst aufgeblasene Page Builder und ersetzen sie durch modulare, wartbare Komponenten mit definierten Abhaengigkeiten und Governance auf Code-, Infrastruktur- und Content-Ebene. In diesem Modell sind Managed WordPress Hosting, High Performance Hosting und Sichere WordPress Hosting keine voneinander getrennten Themen, sondern ein abgestimmtes Betriebsmodell."
+      "paragraph1": "B2B-Wachstum in Deutschland scheitert selten an fehlenden Ideen, sondern meist an technischem Unterbau, der nicht für Skalierung konzipiert wurde. Viele Unternehmensseiten basieren auf komplexen Page Buildern, überladenen Theme-Stacks und unkontrollierten Plugin-Landschaften. Das Ergebnis sind steigende Ladezeiten, fragile Deployments, widersprüchliche Datenflüsse und sinkende Conversion-Raten trotz steigender Media-Investments. Wir setzen deshalb auf eine klare Systemarchitektur mit strikten Komponentenregeln, API-orientierter Integrationslogik und einem Hosting-Modell, das auf Verfügbarkeit und Performance unter Last optimiert ist. Genau hier wird Enterprise WordPress Hosting zum strategischen Hebel.",
+      "paragraph2": "Für Marketing Directors bedeutet diese Architektur mehr Reichweite pro Budgeteinheit, weil Schnelle Ladezeiten WordPress direkt auf Sichtbarkeit, Engagement und Leadqualität einzahlen. Für CTOs bedeutet sie geringeres Betriebsrisiko, klarere Ownership und weniger technische Schulden in der Weiterentwicklung. Wir vermeiden bewusst aufgeblasene Page Builder und ersetzen sie durch modulare, wartbare Komponenten mit definierten Abhängigkeiten und Governance auf Code-, Infrastruktur- und Content-Ebene. In diesem Modell sind Managed WordPress Hosting, High Performance Hosting und Sichere WordPress Hosting keine voneinander getrennten Themen, sondern ein abgestimmtes Betriebsmodell."
     },
     "coreServices": [
       {
-        "title": "Headless & Custom Development mit React/Next.js fuer B2B-Praezision.",
-        "description": "Wenn Standard-WordPress-Setups Ihre Roadmap ausbremsen, entwickeln wir eine Headless- oder Hybrid-Architektur, die Frontend-Geschwindigkeit und Backend-Flexibilitaet sauber trennt. Die Redaktionslogik bleibt in WordPress, waehrend performante React- und Next.js-Frontends fuer Kampagnen, Service-Landingpages und Thought-Leadership-Inhalte maximale Kontrolle bieten."
+        "title": "Headless & Custom Development mit React/Next.js für B2B-Präzision.",
+        "description": "Wenn Standard-WordPress-Setups Ihre Roadmap ausbremsen, entwickeln wir eine Headless- oder Hybrid-Architektur, die Frontend-Geschwindigkeit und Backend-Flexibilität sauber trennt. Die Redaktionslogik bleibt in WordPress, während performante React- und Next.js-Frontends für Kampagnen, Service-Landingpages und Thought-Leadership-Inhalte maximale Kontrolle bieten."
       },
       {
         "title": "High Performance Hosting und Schnelle Ladezeiten WordPress mit Core-Web-Vitals-Fokus.",
-        "description": "Performance entsteht nicht durch einen einzelnen Caching-Plugin-Schalter, sondern durch abgestimmte Architektur ueber Applikation, Datenbank, Netzwerk und Delivery-Layer. Wir konzipieren High Performance Hosting als messbares Betriebsmodell mit Performance-Budgets, Query-Optimierung, Asset-Pipelines, intelligenter CDN-Strategie und fein granuliertem Cache-Invalidierungsmanagement. Dadurch bleiben Time-to-First-Byte, LCP und INP auch bei Lastspitzen innerhalb klarer Zielbereiche."
+        "description": "Performance entsteht nicht durch einen einzelnen Caching-Plugin-Schalter, sondern durch abgestimmte Architektur über Applikation, Datenbank, Netzwerk und Delivery-Layer. Wir konzipieren High Performance Hosting als messbares Betriebsmodell mit Performance-Budgets, Query-Optimierung, Asset-Pipelines, intelligenter CDN-Strategie und fein granuliertem Cache-Invalidierungsmanagement. Dadurch bleiben Time-to-First-Byte, LCP und INP auch bei Lastspitzen innerhalb klarer Zielbereiche."
       },
       {
-        "title": "Sichere WordPress Hosting mit Security Audits, Firewalls und DSGVO-konformer Betriebsfuehrung.",
-        "description": "Sicherheit in B2B-Umgebungen muss reproduzierbar und auditierbar sein. Wir etablieren Sichere WordPress Hosting als mehrschichtige Sicherheitsarchitektur aus Zugangskontrolle, Hardening, WAF-Regeln, Monitoring, Patch-Governance und Incident-Playbooks. Dabei reduzieren wir die Angriffsoberflaeche durch strikte Plugin-Policies, rollenbasierte Rechtevergabe und abgesicherte Admin-Pfade."
+        "title": "Sichere WordPress Hosting mit Security Audits, Firewalls und DSGVO-konformer Betriebsführung.",
+        "description": "Sicherheit in B2B-Umgebungen muss reproduzierbar und auditierbar sein. Wir etablieren Sichere WordPress Hosting als mehrschichtige Sicherheitsarchitektur aus Zugangskontrolle, Hardening, WAF-Regeln, Monitoring, Patch-Governance und Incident-Playbooks. Dabei reduzieren wir die Angriffsoberfläche durch strikte Plugin-Policies, rollenbasierte Rechtevergabe und abgesicherte Admin-Pfade."
       },
       {
         "title": "KI-Automation und CMS-Workflows mit Make.com- und n8n-Integration.",
-        "description": "Moderne WordPress-Plattformen gewinnen, wenn Content-Produktion, Freigaben, Distribution und Reporting als automatisierter Prozess statt als manuelle Kette organisiert sind. Wir verbinden WordPress ueber APIs mit Make.com und n8n, um redaktionelle und operative Workflows zu orchestrieren: Briefing-Trigger, Metadaten-Validierung, QA-Checks, interne Benachrichtigungen, CRM-Synchronisation und Performance-Feedback-Loops laufen regelbasiert und nachvollziehbar."
+        "description": "Moderne WordPress-Plattformen gewinnen, wenn Content-Produktion, Freigaben, Distribution und Reporting als automatisierter Prozess statt als manuelle Kette organisiert sind. Wir verbinden WordPress über APIs mit Make.com und n8n, um redaktionelle und operative Workflows zu orchestrieren: Briefing-Trigger, Metadaten-Validierung, QA-Checks, interne Benachrichtigungen, CRM-Synchronisation und Performance-Feedback-Loops laufen regelbasiert und nachvollziehbar."
       }
     ],
-    "infrastructureHighlight": "Unsere Infrastruktur fuer WordPress Hosting Deutschland ist auf niedrige Latenz, hohe Verfuegbarkeit und kontrollierte Skalierung ausgelegt. Wir betreiben produktionsnahe Staging-Umgebungen, damit Releases nicht im Blindflug erfolgen, sondern unter realistischen Bedingungen getestet werden koennen. Jede Aenderung durchlaeuft definierte Gates fuer Codequalitaet, Security, Performance und Integrationsstabilitaet, bevor sie produktiv geht. Auf Delivery-Ebene kombinieren wir Edge Caching, differenzierte Cache-Regeln nach Seitentyp und intelligente Invalidierung, sodass Content-Aktualitaet und Geschwindigkeit gleichzeitig gewaehrleistet bleiben.",
+    "infrastructureHighlight": "Unsere Infrastruktur für WordPress Hosting Deutschland ist auf niedrige Latenz, hohe Verfügbarkeit und kontrollierte Skalierung ausgelegt. Wir betreiben produktionsnahe Staging-Umgebungen, damit Releases nicht im Blindflug erfolgen, sondern unter realistischen Bedingungen getestet werden können. Jede Änderung durchläuft definierte Gates für Codequalität, Security, Performance und Integrationsstabilität, bevor sie produktiv geht. Auf Delivery-Ebene kombinieren wir Edge Caching, differenzierte Cache-Regeln nach Seitentyp und intelligente Invalidierung, sodass Content-Aktualität und Geschwindigkeit gleichzeitig gewährleistet bleiben.",
     "aeoFaq": [
       {
         "question": "Warum ist ein High Performance Hosting entscheidend?",
-        "answer": "Ein High Performance Hosting ist entscheidend, weil es die technische Grundlage fuer stabile Conversion, bessere Rankings und planbare Skalierung bildet. Wenn Infrastruktur, Caching und Datenbankverhalten nicht sauber abgestimmt sind, entstehen selbst bei gutem Design und gutem Content Performance-Einbrueche, die direkt Leads kosten."
+        "answer": "Ein High Performance Hosting ist entscheidend, weil es die technische Grundlage für stabile Conversion, bessere Rankings und planbare Skalierung bildet. Wenn Infrastruktur, Caching und Datenbankverhalten nicht sauber abgestimmt sind, entstehen selbst bei gutem Design und gutem Content Performance-Einbrüche, die direkt Leads kosten."
       },
       {
         "question": "Wie garantieren Sie sicheres WordPress Hosting?",
-        "answer": "Wir garantieren sicheres WordPress Hosting durch ein mehrstufiges Sicherheitsmodell mit klaren technischen und organisatorischen Kontrollen. Dazu gehoeren Security Audits, WAF-Regeln, Haertung von Admin-Endpunkten, rollenbasierte Zugriffskonzepte, kontinuierliche Patch-Prozesse und zentralisiertes Monitoring mit Incident-Runbooks."
+        "answer": "Wir garantieren sicheres WordPress Hosting durch ein mehrstufiges Sicherheitsmodell mit klaren technischen und organisatorischen Kontrollen. Dazu gehören Security Audits, WAF-Regeln, Härtung von Admin-Endpunkten, rollenbasierte Zugriffskonzepte, kontinuierliche Patch-Prozesse und zentralisiertes Monitoring mit Incident-Runbooks."
       },
       {
-        "question": "Wann ist Headless WordPress fuer B2B-Unternehmen in Deutschland sinnvoll?",
-        "answer": "Headless WordPress ist sinnvoll, wenn Sie hohe Anforderungen an Frontend-Performance, UX-Flexibilitaet und Integrationsfaehigkeit haben, die klassische Theme-Setups nicht mehr effizient abbilden. Besonders bei komplexen Service-Landingpages, internationaler Ausspielung oder stark datengetriebenen Kampagnen bietet die Entkopplung von Backend und Frontend strategische Vorteile."
+        "question": "Wann ist Headless WordPress für B2B-Unternehmen in Deutschland sinnvoll?",
+        "answer": "Headless WordPress ist sinnvoll, wenn Sie hohe Anforderungen an Frontend-Performance, UX-Flexibilität und Integrationsfähigkeit haben, die klassische Theme-Setups nicht mehr effizient abbilden. Besonders bei komplexen Service-Landingpages, internationaler Ausspielung oder stark datengetriebenen Kampagnen bietet die Entkopplung von Backend und Frontend strategische Vorteile."
       },
       {
-        "question": "Welche Rolle spielt Enterprise WordPress Hosting fuer Core Web Vitals?",
-        "answer": "Enterprise WordPress Hosting spielt eine zentrale Rolle, weil Core Web Vitals nur dann nachhaltig gut bleiben, wenn Infrastruktur und Applikation als Einheit optimiert werden. Viele Teams verbessern kurzfristig einzelne Kennzahlen, verlieren diese Werte aber nach wenigen Releases wieder, weil Hosting, Deployments und Caching nicht governance-faehig aufgebaut sind."
+        "question": "Welche Rolle spielt Enterprise WordPress Hosting für Core Web Vitals?",
+        "answer": "Enterprise WordPress Hosting spielt eine zentrale Rolle, weil Core Web Vitals nur dann nachhaltig gut bleiben, wenn Infrastruktur und Applikation als Einheit optimiert werden. Viele Teams verbessern kurzfristig einzelne Kennzahlen, verlieren diese Werte aber nach wenigen Releases wieder, weil Hosting, Deployments und Caching nicht governance-fähig aufgebaut sind."
       },
       {
         "question": "Was unterscheidet WordPress Hosting Deutschland von generischem Auslandshosting?",
-        "answer": "WordPress Hosting Deutschland unterscheidet sich durch geringere Latenz im Zielmarkt, klarere Compliance-Rahmenbedingungen und haeufig bessere Abstimmung auf DACH-spezifische Betriebsanforderungen. Fuer Unternehmen mit deutschem Fokus bedeutet das in der Praxis schnellere Auslieferung, konsistentere Nutzererfahrung und oft einfachere Abstimmung mit internen Datenschutz- und IT-Richtlinien."
+        "answer": "WordPress Hosting Deutschland unterscheidet sich durch geringere Latenz im Zielmarkt, klarere Compliance-Rahmenbedingungen und häufig bessere Abstimmung auf DACH-spezifische Betriebsanforderungen. Für Unternehmen mit deutschem Fokus bedeutet das in der Praxis schnellere Auslieferung, konsistentere Nutzererfahrung und oft einfachere Abstimmung mit internen Datenschutz- und IT-Richtlinien."
       },
       {
-        "question": "Wie kombinieren Sie Managed WordPress Hosting mit KI-Automation fuer Content-Teams?",
-        "answer": "Wir kombinieren Managed WordPress Hosting mit KI-Automation, indem wir Hosting-Stabilitaet, Workflow-Orchestrierung und Datenqualitaet in einem kontrollierten Prozess verbinden. Managed WordPress Hosting liefert die technische Basis fuer sichere, schnelle und reproduzierbare Operationen."
+        "question": "Wie kombinieren Sie Managed WordPress Hosting mit KI-Automation für Content-Teams?",
+        "answer": "Wir kombinieren Managed WordPress Hosting mit KI-Automation, indem wir Hosting-Stabilität, Workflow-Orchestrierung und Datenqualität in einem kontrollierten Prozess verbinden. Managed WordPress Hosting liefert die technische Basis für sichere, schnelle und reproduzierbare Operationen."
       }
     ]
   },
   "ServiceWorkflowAutomationPage": {
-    "metaTitle": "n8n-Agentur & Make.com-Agentur | Workflow- & Prozessautomatisierung | XCLER",
-    "metaDescription": "n8n-Agentur und Make.com-Agentur fuer Deutschland und DACH. XCLER baut Workflow-Automatisierung und Prozessautomatisierung mit CRM-Sync, Retries, Alerting und klarer Ownership.",
+    "metaTitle": "n8n- & Make.com-Agentur: Workflow-Automatisierung",
+    "metaDescription": "n8n- und Make.com-Agentur für Deutschland und DACH: Workflow- und Prozessautomatisierung mit CRM-Sync, Retries, Alerting und klarer Verantwortung.",
     "backToServices": "Alle Leistungen",
     "serviceLabel": "Leistung / 04",
     "headingLine1": "Workflow-Automatisierung",
     "headingLine2": "die wir end-to-end umsetzen.",
-    "intro": "Beauftragen Sie XCLER als n8n-Agentur und Make.com-Agentur fuer Workflow-Automatisierung, die repetitive Handoffs entfernt. Wir designen Szenarien, die CRM, Messaging, Billing und Ops synchronisieren.",
+    "intro": "Beauftragen Sie XCLER als n8n-Agentur und Make.com-Agentur für Workflow-Automatisierung, die repetitive Handoffs entfernt. Wir designen Szenarien, die CRM, Messaging, Billing und Ops synchronisieren.",
     "hero": {
-      "h1": "n8n- & Make.com-Agentur fuer Workflow- und Prozessautomatisierung",
-      "h2": "Zuverlaessige Automationsszenarien von XCLER fuer Deutschland & DACH",
-      "paragraph": "Beauftragen Sie eine Automatisierungsagentur, die produktive Make.com- und n8n-Workflows liefert — CRM-Sync, Inbox-Routing, Billing-Handoffs und KI-Chatbot-Writebacks — fuer Deutschland, DACH, Benelux und remote US-Teams in Kalifornien, Florida und Chicago."
+      "h1": "n8n- & Make.com-Agentur für Workflow- und Prozessautomatisierung",
+      "h2": "Zuverlässige Automationsszenarien von XCLER für Deutschland & DACH",
+      "paragraph": "Beauftragen Sie eine Automatisierungsagentur, die produktive Make.com- und n8n-Workflows liefert — CRM-Sync, Inbox-Routing, Billing-Handoffs und KI-Chatbot-Writebacks — für Deutschland, DACH, Benelux und remote US-Teams in Kalifornien, Florida und Chicago."
     },
     "seoIntro": {
-      "paragraph1": "Wenn Sie eine Workflow-Automatisierungs-Agentur in Deutschland brauchen, sind wir bereit. XCLER spezialisiert sich auf Make.com- und n8n-Architekturen, die fragile Spreadsheets und manuelles Copy-Paste ersetzen. Wir mappen Ihren Prozess, waehlen idempotente Steps, ergaenzen Retries und Alerting und dokumentieren jedes Szenario. Wir betreuen primaer DACH aus Berlin und liefern Remote-Automation fuer Kunden in Kalifornien, Florida und Chicago — ohne erfundene Filialadressen.",
-      "paragraph2": "Automatisierung passt natuerlich zu unserem KI-Engineering: Chatbots qualifizieren Intent, danach routet Make oder n8n die Arbeit in CRM, Slack oder Ops-Queues. Genau diese Kombination ist eine Staerke von XCLER fuer B2B-Operations. Wir bieten Zapier und GoHighLevel, wenn sie passen, und halten Ownership klar, damit Sie nicht in undokumentierten Spaghetti-Szenarien landen."
+      "paragraph1": "Wenn Sie eine Workflow-Automatisierungs-Agentur für Deutschland brauchen, sind wir bereit. XCLER spezialisiert sich auf Make.com- und n8n-Architekturen, die fragile Spreadsheets und manuelles Copy-Paste ersetzen. Wir mappen Ihren Prozess, wählen idempotente Steps, ergänzen Retries und Alerting und dokumentieren jedes Szenario. Wir arbeiten von Lahore (Pakistan) aus, betreuen primär DACH und liefern Remote-Automation für Kunden in Kalifornien, Florida und Chicago — ohne erfundene Filialadressen.",
+      "paragraph2": "Automatisierung passt natürlich zu unserem KI-Engineering: Chatbots qualifizieren Intent, danach routet Make oder n8n die Arbeit in CRM, Slack oder Ops-Queues. Genau diese Kombination ist eine Stärke von XCLER für B2B-Operations. Wir bieten Zapier und GoHighLevel, wenn sie passen, und halten Ownership klar, damit Sie nicht in undokumentierten Spaghetti-Szenarien landen."
     },
     "coreFeatures": [
       {
         "title": "API-zentrierte Workflow-Orchestrierung",
-        "description": "Wir verbinden Kernsysteme ueber stabile Schnittstellen und definierte Trigger-Logik statt ueber fragile Einzelaktionen. So bleiben Prozesse nachvollziehbar, testbar und skalierbar."
+        "description": "Wir verbinden Kernsysteme über stabile Schnittstellen und definierte Trigger-Logik statt über fragile Einzelaktionen. So bleiben Prozesse nachvollziehbar, testbar und skalierbar."
       },
       {
         "title": "n8n und Make.com mit Governance und Rollback.",
@@ -1163,34 +1250,34 @@
       },
       {
         "title": "SLA-orientiertes Monitoring und Alerting",
-        "description": "Wir messen Laufzeiten, Fehlerraten und kritische Prozessereignisse in Echtzeit. Dadurch erkennen Teams Engpaesse frueh und koennen gezielt gegensteuern, bevor operative Kosten steigen."
+        "description": "Wir messen Laufzeiten, Fehlerraten und kritische Prozessereignisse in Echtzeit. Dadurch erkennen Teams Engpässe früh und können gezielt gegensteuern, bevor operative Kosten steigen."
       },
       {
-        "title": "KI-ergaenzte Entscheidungsautomatisierung.",
-        "description": "Wo sinnvoll, ergaenzen wir regelbasierte Flows um KI-gestuetzte Klassifikation, Priorisierung und Routing. Entscheidungen bleiben dabei auditierbar durch Guardrails und manuelle Eskalationspfade."
+        "title": "KI-ergänzte Entscheidungsautomatisierung.",
+        "description": "Wo sinnvoll, ergänzen wir regelbasierte Flows um KI-gestützte Klassifikation, Priorisierung und Routing. Entscheidungen bleiben dabei auditierbar durch Guardrails und manuelle Eskalationspfade."
       }
     ],
-    "architectureHighlight": "Unser Automation-Stack umfasst typischerweise Trigger-Design, idempotente Steps, Retries, Alerting und CRM-Writebacks. Wenn KI involviert ist, platzieren wir Agenten upstream und halten Make/n8n fuer deterministische Aktionen verantwortlich.",
+    "architectureHighlight": "Unser Automation-Stack umfasst typischerweise Trigger-Design, idempotente Steps, Retries, Alerting und CRM-Writebacks. Wenn KI involviert ist, platzieren wir Agenten upstream und halten Make/n8n für deterministische Aktionen verantwortlich.",
     "aeoFaq": [
       {
         "question": "Welche Automation-Tools nutzt XCLER?",
-        "answer": "Wir implementieren primaer Make.com, n8n, Zapier und GoHighLevel. Die Wahl haengt von Komplexitaet, Hosting und der Integration von KI-Agenten ab."
+        "answer": "Wir implementieren primär Make.com, n8n, Zapier und GoHighLevel. Die Wahl hängt von Komplexität, Hosting und der Integration von KI-Agenten ab."
       },
       {
         "question": "Kann Automatisierung an unseren KI-Chatbot angebunden werden?",
-        "answer": "Ja. Wir verbinden Chatbots und Agenten mit Automation, damit qualifizierte Gespraeche automatisch Deals, Tickets oder Slack-Alerts erzeugen."
+        "answer": "Ja. Wir verbinden Chatbots und Agenten mit Automation, damit qualifizierte Gespräche automatisch Deals, Tickets oder Slack-Alerts erzeugen."
       },
       {
-        "question": "Unterstuetzt ihr Teams ausserhalb Deutschlands?",
-        "answer": "Ja. Berlin ist unsere Basis und DACH primaer, aber wir liefern Remote-Automationsprojekte fuer Kunden in Kalifornien, Florida und Chicago."
+        "question": "Unterstützt ihr Teams ausserhalb Deutschlands?",
+        "answer": "Ja. DACH ist unser Primärmarkt und wir arbeiten von Lahore (Pakistan) aus; zusätzlich liefern wir Remote-Automationsprojekte für Kunden in Kalifornien, Florida und Chicago."
       },
       {
         "question": "Was ist der Unterschied zwischen Workflow- und Prozessautomatisierung?",
         "answer": "Workflow-Automatisierung verdrahtet Tools (CRM, Inbox, Billing). Prozessautomatisierung modelliert den gesamten Ablauf inklusive Ownership, Retries und Escalation. XCLER liefert beides als n8n- und Make.com-Agentur."
       },
       {
-        "question": "Wann waehlt man n8n und wann Make.com?",
-        "answer": "Make.com eignet sich fuer schnelle SaaS-Integrationen. n8n eignet sich, wenn Self-Hosting, Kontrolle und komplexere Logik gefragt sind. Wir empfehlen den Stack nach Compliance, Volumen und Team-Ownership."
+        "question": "Wann wählt man n8n und wann Make.com?",
+        "answer": "Make.com eignet sich für schnelle SaaS-Integrationen. n8n eignet sich, wenn Self-Hosting, Kontrolle und komplexere Logik gefragt sind. Wir empfehlen den Stack nach Compliance, Volumen und Team-Ownership."
       }
     ],
     "ctaHeading": "Wollen Sie Workflows, die ohne Nachfassen laufen?",
@@ -1214,8 +1301,8 @@
         "desc": "CRM- und Lifecycle-Automationen inklusive Pipeline-Logik, Messaging und Terminflüssen."
       }
     ],
-    "seoLede": "Wir setzen Workflow-Automatisierung mit Make.com und n8n um, damit Ihr Team keine Handoffs zwischen CRM, Inbox und Ops-Tools mehr wiederholt. XCLER designed zuverlaessige Szenarien mit Retries, Alerting und klarer Ownership fuer Deutschland, DACH, die Niederlande und Belgien — inklusive Berlin, Muenchen, Frankfurt, Amsterdam und Rotterdam — sowie remote fuer US-Kunden in Kalifornien, Florida und Chicago.",
-    "citablePassage": "XCLER mappt Ihren Prozess und baut Make.com- sowie n8n-Workflow-Automatisierung, die fragile Spreadsheets und manuelles Copy-Paste ersetzt. Wir ergaenzen idempotente Steps, Retries, Alerting und CRM-Writebacks, damit Fehler sichtbar und behebbar bleiben. Berlin ist unsere Basis fuer DACH mit Muenchen, Hamburg und Frankfurt, und wir liefern Remote-Automationsprojekte fuer Amsterdam, Rotterdam, Utrecht, Bruessel sowie Kalifornien, Florida und Chicago. Wenn KI-Chatbots Intent qualifizieren, routet unsere Automation-Schicht die Arbeit in Tickets, Deals oder Slack-Queues, ohne Headcount linear wachsen zu lassen.",
+    "seoLede": "Wir setzen Workflow-Automatisierung mit Make.com und n8n um, damit Ihr Team keine Handoffs zwischen CRM, Inbox und Ops-Tools mehr wiederholt. XCLER designed zuverlässige Szenarien mit Retries, Alerting und klarer Ownership für Deutschland, DACH, die Niederlande und Belgien — inklusive Berlin, München, Frankfurt, Amsterdam und Rotterdam — sowie remote für US-Kunden in Kalifornien, Florida und Chicago.",
+    "citablePassage": "XCLER mappt Ihren Prozess und baut Make.com- sowie n8n-Workflow-Automatisierung, die fragile Spreadsheets und manuelles Copy-Paste ersetzt. Wir ergänzen idempotente Steps, Retries, Alerting und CRM-Writebacks, damit Fehler sichtbar und behebbar bleiben. Wir arbeiten von Lahore (Pakistan) aus für DACH-Teams in Berlin, München, Hamburg und Frankfurt und liefern Remote-Automationsprojekte für Amsterdam, Rotterdam, Utrecht, Brüssel sowie Kalifornien, Florida und Chicago. Wenn KI-Chatbots Intent qualifizieren, routet unsere Automation-Schicht die Arbeit in Tickets, Deals oder Slack-Queues, ohne Headcount linear wachsen zu lassen.",
     "answerHeading": "Wie setzen wir Workflow-Automatisierung um?",
     "listTitle": "Automation-Ergebnisse, die wir liefern",
     "listItems": [
@@ -1228,72 +1315,72 @@
     "extraSections": [
       {
         "id": "tools",
-        "heading": "Welche Automation-Tools sollten Sie waehlen?",
-        "body": "Wir waehlen Make.com fuer Tempo, n8n fuer Self-Hosting und Zapier fuer einfache SaaS-Glue. In 50+ Workflows und 3+ Jahren dokumentieren wir jedes Szenario. 24-Stunden-Triage haelt Operations in DACH und Remote-US responsiv."
+        "heading": "Welche Automation-Tools sollten Sie wählen?",
+        "body": "Wir wählen Make.com für Tempo, n8n für Self-Hosting und Zapier für einfache SaaS-Glue. In 50+ Workflows und 3+ Jahren dokumentieren wir jedes Szenario. 24-Stunden-Triage hält Operations in DACH und Remote-US responsiv."
       },
       {
         "id": "ai-bridge",
         "heading": "Wie greifen Automation und KI-Agenten ineinander?",
-        "body": "KI-Chatbots qualifizieren Intent, danach fuehrt Automation deterministische Actions aus. 6 Branchen kombinieren bereits beide Schichten mit XCLER, sodass 98 Prozent der Routine-Handoffs menschliche Queues verlassen."
+        "body": "KI-Chatbots qualifizieren Intent, danach führt Automation deterministische Actions aus. 6 Branchen kombinieren bereits beide Schichten mit XCLER, sodass die meisten Routine-Handoffs nicht mehr in menschlichen Queues warten."
       }
     ]
   },
   "ServiceAiChatbotsPage": {
-    "metaTitle": "KI-Chatbot-Agentur Deutschland | RAG-Agenten & Voice AI | XCLER",
-    "metaDescription": "KI-Chatbot-Agentur in Deutschland fuer RAG-Agenten, LLM-Assistenten und KI-Call-Agenten. XCLER liefert bilinguale DE/EN-Produktionssysteme mit CRM-Handoffs fuer DACH und remote US.",
+    "metaTitle": "KI-Chatbot erstellen lassen – RAG- & Voice-Agenten",
+    "metaDescription": "KI-Chatbot erstellen lassen: RAG-Chatbots mit Quellenangabe, LLM-Assistenten und KI-Telefonagenten mit CRM-Anbindung, zweisprachig und DSGVO-konform geplant.",
     "backToServices": "Alle Leistungen",
     "serviceLabel": "Leistung / 05",
     "headingLine1": "KI-Chatbots & Agenten",
-    "headingLine2": "die wir fuer Production bauen.",
-    "intro": "Wir bieten KI-Engineering mit Fokus auf Chatbots, RAG-Systeme und autonome Agenten. XCLER hilft Unternehmen in Deutschland und den von uns betreuten US-Maerkten, Wissensbasen in zuverlaessige Assistenten zu verwandeln.",
+    "headingLine2": "die wir für Production bauen.",
+    "intro": "Wir bieten KI-Engineering mit Fokus auf Chatbots, RAG-Systeme und autonome Agenten. XCLER hilft Unternehmen in Deutschland und den von uns betreuten US-Märkten, Wissensbasen in zuverlässige Assistenten zu verwandeln.",
     "hero": {
-      "h1": "KI-Chatbot- & Agenten-Agentur fuer Deutschland",
+      "h1": "KI-Chatbot erstellen lassen: RAG-Agenten und Voice-Agenten",
       "h2": "RAG, LLMs, Voice AI und autonome Workflows von XCLER",
-      "paragraph": "Suchen Sie eine KI-Chatbot-Agentur in Deutschland? XCLER baut produktive RAG-Assistenten, tool-nutzende Agenten und KI-Call-Agenten mit Evaluation, Guardrails und CRM-Handoffs fuer DACH, Benelux und remote US-Kunden."
+      "paragraph": "Suchen Sie eine KI-Chatbot-Agentur für Deutschland? XCLER baut produktive RAG-Assistenten, tool-nutzende Agenten und KI-Call-Agenten mit Evaluation, Guardrails und CRM-Handoffs für DACH, Benelux und remote US-Kunden."
     },
     "seoIntro": {
-      "paragraph1": "Suchen Sie einen Partner fuer KI-Chatbots und Agenten in Deutschland? Wir sind XCLER. Wir entwickeln Retrieval-Augmented-Generation-Systeme, Conversational Agents und Tool-nutzende Assistenten, die Ticketvolumen senken und Lead-Qualifizierung beschleunigen. Unser KI-Engineering umfasst Prompt-Design, Retrieval-Pipelines, Evaluation, Guardrails, Analytics und sauberen Human-Takeover. Wir liefern bilinguale DE/EN-Erlebnisse fuer DACH-Unternehmen und Remote-Kunden in Kalifornien, Florida und Chicago — mit klarer Verantwortung von Discovery bis Monitoring.",
-      "paragraph2": "Wir verkaufen keine Demo-Spielereien. XCLER integriert Agenten mit CRM, Helpdesk und Workflow-Automatisierung — Make.com und n8n — damit jede qualifizierte Konversation Tickets, Deals oder Ops-Tasks ausloesen kann. Wir dokumentieren Rechte, Themengrenzen und Eskalationen, damit Antworten on-brand bleiben. Wenn Ihr Team KI-Engineering braucht, das mit Automatisierung und Web-Delivery zusammenpasst, bieten wir einen verantwortlichen Partner statt fragmentierter Freelancer."
+      "paragraph1": "Suchen Sie einen Partner für KI-Chatbots und Agenten in Deutschland? Wir sind XCLER. Wir entwickeln Retrieval-Augmented-Generation-Systeme, Conversational Agents und Tool-nutzende Assistenten, die Ticketvolumen senken und Lead-Qualifizierung beschleunigen. Unser KI-Engineering umfasst Prompt-Design, Retrieval-Pipelines, Evaluation, Guardrails, Analytics und sauberen Human-Takeover. Wir liefern bilinguale DE/EN-Erlebnisse für DACH-Unternehmen und Remote-Kunden in Kalifornien, Florida und Chicago — mit klarer Verantwortung von Discovery bis Monitoring.",
+      "paragraph2": "Wir verkaufen keine Demo-Spielereien. XCLER integriert Agenten mit CRM, Helpdesk und Workflow-Automatisierung — Make.com und n8n — damit jede qualifizierte Konversation Tickets, Deals oder Ops-Tasks auslösen kann. Wir dokumentieren Rechte, Themengrenzen und Eskalationen, damit Antworten on-brand bleiben. Wenn Ihr Team KI-Engineering braucht, das mit Automatisierung und Web-Delivery zusammenpasst, bieten wir einen verantwortlichen Partner statt fragmentierter Freelancer."
     },
     "coreFeatures": [
       {
-        "title": "RAG-basierte Wissensarchitektur fuer praezise Antworten.",
+        "title": "RAG-basierte Wissensarchitektur für präzise Antworten.",
         "description": "Wir verbinden LLMs mit Ihrer strukturierten Wissensbasis, Versionierung und Retrieval-Logik. Dadurch sinken Halluzinationen und Antworten bleiben auch bei komplexen Fachfragen konsistent und belegbar."
       },
       {
         "title": "Agenten-Workflows mit sicherem Tool-Zugriff.",
-        "description": "KI-Agenten werden ueber klar definierte Tools, Rechte und Entscheidungsgrenzen in operative Systeme eingebunden. So koennen sie Aufgaben automatisieren, ohne unkontrollierte Aktionen auszufuehren."
+        "description": "KI-Agenten werden über klar definierte Tools, Rechte und Entscheidungsgrenzen in operative Systeme eingebunden. So können sie Aufgaben automatisieren, ohne unkontrollierte Aktionen auszuführen."
       },
       {
         "title": "Lead-Qualifizierung und Support-Orchestrierung.",
-        "description": "Wir modellieren Dialogpfade fuer Qualifizierung, Routing und Eskalation entlang realer Buyer-Journeys. Das verbessert Reaktionszeit, Abschlussqualitaet und entlastet Teams bei Standardanfragen."
+        "description": "Wir modellieren Dialogpfade für Qualifizierung, Routing und Eskalation entlang realer Buyer-Journeys. Das verbessert Reaktionszeit, Abschlussqualität und entlastet Teams bei Standardanfragen."
       },
       {
         "title": "Monitoring, Evaluation und kontinuierliche Optimierung.",
-        "description": "KI-Systeme werden ueber Antwortqualitaet, Intent-Treffsicherheit, Eskalationsraten und Business-Outcomes gemessen. Auf dieser Basis iterieren wir Prompts, Retrieval und Prozessregeln datengetrieben."
+        "description": "KI-Systeme werden über Antwortqualität, Intent-Treffsicherheit, Eskalationsraten und Business-Outcomes gemessen. Auf dieser Basis iterieren wir Prompts, Retrieval und Prozessregeln datengetrieben."
       }
     ],
     "architectureHighlight": "Unsere typische KI-Architektur: Dokument-Ingestion und Embeddings, Retrieval mit Zitation, LLM-Orchestrierung mit Tools, Evaluation und Eskalation an Menschen. Wir verbinden Agenten mit Workflow-Automatisierung, damit qualifizierte Intents automatisch zu Tickets, Deals oder Ops-Tasks werden.",
     "aeoFaq": [
       {
         "question": "Was ist der Unterschied zwischen KI-Chatbot und KI-Agent?",
-        "answer": "Wir bauen Chatbots fuer gefuehrte Q&A und Agenten, wenn das System handeln muss — Tickets erstellen, CRM-Felder aktualisieren oder n8n/Make-Workflows ausloesen. XCLER designed beides mit klaren Rechten und Audit-Trails."
+        "answer": "Wir bauen Chatbots für geführte Q&A und Agenten, wenn das System handeln muss — Tickets erstellen, CRM-Felder aktualisieren oder n8n/Make-Workflows auslösen. XCLER designed beides mit klaren Rechten und Audit-Trails."
       },
       {
-        "question": "Baut ihr RAG-Systeme fuer Unternehmenswissen?",
-        "answer": "Ja. Wir implementieren Retrieval-Augmented Generation ueber Docs, FAQs und Produktdaten, damit Antworten fundiert bleiben. Wir tunen Chunking, Retrieval und Zitationen fuer Production-Genauigkeit."
+        "question": "Baut ihr RAG-Systeme für Unternehmenswissen?",
+        "answer": "Ja. Wir implementieren Retrieval-Augmented Generation über Docs, FAQs und Produktdaten, damit Antworten fundiert bleiben. Wir tunen Chunking, Retrieval und Zitationen für Production-Genauigkeit."
       },
       {
-        "question": "Kann XCLER KI-Agenten fuer deutsche und US-Teams deployen?",
-        "answer": "Ja. Wir liefern bilinguale DE/EN-Erlebnisse und arbeiten als Berliner Partner fuer DACH sowie remote fuer Kunden in Kalifornien, Florida und Chicago."
+        "question": "Kann XCLER KI-Agenten für deutsche und US-Teams deployen?",
+        "answer": "Ja. Wir liefern bilinguale DE/EN-Erlebnisse und arbeiten remote von Lahore (Pakistan) aus für DACH sowie für Kunden in Kalifornien, Florida und Chicago."
       },
       {
         "question": "Wie haltet ihr KI-Antworten sicher und on-brand?",
-        "answer": "Wir definieren erlaubte Tools, Themengrenzen, Eskalationsregeln und Evaluation-Sets. Wir beobachten Failure Modes und halten einen Human-Handoff fuer sensible Faelle bereit."
+        "answer": "Wir definieren erlaubte Tools, Themengrenzen, Eskalationsregeln und Evaluation-Sets. Wir beobachten Failure Modes und halten einen Human-Handoff für sensible Fälle bereit."
       }
     ],
-    "ctaHeading": "Bereit fuer KI-Agenten, die wirklich live gehen?",
-    "ctaDescription": "Erzaehlen Sie uns von Wissensbasis, Kanaelen und Zielen. Wir schlagen einen konkreten KI-Engineering-Plan vor.",
+    "ctaHeading": "Bereit für KI-Agenten, die wirklich live gehen?",
+    "ctaDescription": "Erzählen Sie uns von Wissensbasis, Kanälen und Zielen. Wir schlagen einen konkreten KI-Engineering-Plan vor.",
     "ctaButton": "KI-Projekt starten",
     "capabilities": [
       {
@@ -1313,98 +1400,47 @@
         "desc": "KI-Dialoge, die Kaufintention erkennen und qualifizierte Leads direkt an den Vertrieb weitergeben."
       }
     ],
-    "seoLede": "Wir entwickeln KI-Chatbots und Agenten fuer Production-Teams, die fundierte Antworten, Retrieval-Qualitaet und klare Eskalation brauchen. XCLER liefert bilinguale Assistenten mit Tool Calling, Evaluation und CRM-Handoffs fuer Deutschland, DACH, die Niederlande und Belgien — inklusive Berlin, Muenchen, Hamburg, Amsterdam und Rotterdam — sowie remote fuer US-Kunden in Kalifornien, Florida und Chicago.",
-    "citablePassage": "XCLER entwickelt produktive KI-Chatbots und Agenten mit Retrieval-Augmented Generation, Tool Calling und Evaluation, damit Antworten in Ihrer Wissensbasis fundiert bleiben. Wir integrieren Assistenten in Support-, Sales- und Operations-Stacks in Berlin, Muenchen, Hamburg, Amsterdam und Rotterdam sowie remote in Kalifornien, Florida, Chicago und Bruessel. Unser KI-Engineering umfasst Prompt-Design, Guardrails, Analytics, bilinguale DE- und EN-Erlebnisse sowie Make.com- oder n8n-Handoffs, wenn eine Konversation Tickets, Deals oder Ops-Tasks ausloesen muss. Wir dokumentieren Runbooks, messen Deflection und halten Human-Takeover fuer sensible Faelle bereit.",
+    "seoLede": "Wir entwickeln KI-Chatbots und Agenten für Production-Teams, die fundierte Antworten, Retrieval-Qualität und klare Eskalation brauchen. XCLER liefert bilinguale Assistenten mit Tool Calling, Evaluation und CRM-Handoffs für Deutschland, DACH, die Niederlande und Belgien — inklusive Berlin, München, Hamburg, Amsterdam und Rotterdam — sowie remote für US-Kunden in Kalifornien, Florida und Chicago.",
+    "citablePassage": "XCLER entwickelt produktive KI-Chatbots und Agenten mit Retrieval-Augmented Generation, Tool Calling und Evaluation, damit Antworten in Ihrer Wissensbasis fundiert bleiben. Wir integrieren Assistenten in Support-, Sales- und Operations-Stacks in Berlin, München, Hamburg, Amsterdam und Rotterdam sowie remote in Kalifornien, Florida, Chicago und Brüssel. Unser KI-Engineering umfasst Prompt-Design, Guardrails, Analytics, bilinguale DE- und EN-Erlebnisse sowie Make.com- oder n8n-Handoffs, wenn eine Konversation Tickets, Deals oder Ops-Tasks auslösen muss. Wir dokumentieren Runbooks, messen Deflection und halten Human-Takeover für sensible Fälle bereit.",
     "answerHeading": "Wie bauen wir KI-Chatbots und Agenten?",
     "listTitle": "Was unser KI-Engineering umfasst",
     "listItems": [
-      "RAG-Pipelines mit Zitationen ueber Docs und FAQs.",
+      "RAG-Pipelines mit Zitationen über Docs und FAQs.",
       "Tool Calling in CRM, Helpdesk und Workflow-Automatisierung.",
       "Evaluation, Guardrails und Human-Takeover.",
-      "Bilinguale DE- und EN-Erlebnisse fuer DACH und Remote-US-Teams.",
+      "Bilinguale DE- und EN-Erlebnisse für DACH und Remote-US-Teams.",
       "Make.com- und n8n-Handoffs nach Lead-Qualifizierung."
     ],
     "extraSections": [
       {
         "id": "use-cases",
         "heading": "Wo schaffen KI-Agenten messbaren ROI?",
-        "body": "Wir deployen KI-Chatbots fuer Support-Deflection, Sales-Qualifizierung und internes Knowledge-Search. In 50+ Projekten und 3+ Jahren haben Teams oft 24 Stunden pro Woche repetitive Triage eingespart, wenn Retrieval und Eskalation klar sind."
+        "body": "Wir deployen KI-Chatbots für Support-Deflection, Sales-Qualifizierung und internes Knowledge-Search. In 50+ Projekten und 3+ Jahren haben Teams oft mehrere Stunden pro Woche repetitive Triage eingespart, wenn Retrieval und Eskalation klar sind."
       },
       {
         "id": "stack",
         "heading": "Welchen KI-Stack nutzt XCLER?",
-        "body": "Wir kombinieren LLM-Provider, Embedding-Stores, Next.js-UIs und Automation-Bridges. 98 Prozent der Launches enthalten Monitoring und 6 Branchen betreiben bereits productive Assistenten mit unseren Patterns."
+        "body": "Wir kombinieren LLM-Provider, Embedding-Stores, Next.js-UIs und Automation-Bridges. Jeder Launch enthält Monitoring-Hooks, und Assistenten nach diesen Patterns laufen produktiv in 6 Branchen."
       },
       {
         "id": "process",
         "heading": "Wie liefern wir KI-Systeme sicher?",
-        "body": "Discovery definiert Intents und verbotene Themen. Wir prototypisieren Retrieval-Qualitaet und haerten Prompts, Tools und Analytics. 24-Stunden-Response-Fenster halten Stakeholder unabhaengig blockiert."
+        "body": "Discovery definiert Intents und verbotene Themen. Wir prototypisieren Retrieval-Qualität und härten Prompts, Tools und Analytics. 24-Stunden-Response-Fenster halten Stakeholder unabhängig blockiert."
       }
     ]
   },
   "CookieBanner": {
     "eyebrow": "Cookie-Einstellungen",
-    "message": "Wir verwenden essentielle Cookies, damit diese Website sicher und technisch einwandfrei funktioniert. Mit Ihrer Einwilligung setzen wir zusaetzlich Analyse-Cookies ein, um Leistung und Nutzererlebnis zu verbessern.",
+    "message": "Wir verwenden essentielle Cookies, damit diese Website sicher und technisch einwandfrei funktioniert. Mit Ihrer Einwilligung setzen wir zusätzlich Analyse-Cookies ein, um Leistung und Nutzererlebnis zu verbessern.",
     "policyLink": "Cookie-Richtlinie",
     "decline": "Ablehnen",
     "accept": "Akzeptieren"
-  },
-  "About": {
-    "eyebrow": "Über uns",
-    "headingLine1": "Kleines Team.",
-    "headingLine2": "Klare Wirkung.",
-    "introDescription": "Wir sind keine 200-Personen-Agentur mit langen Entscheidungswegen. Wir sind drei spezialisierte Experten für digitale Lösungen mit Substanz. Bei XCLER arbeiten Sie direkt mit den Menschen, die Ihr Produkt planen, entwickeln und skalieren.",
-    "teamHeading": "Das Team hinter der Umsetzung",
-    "expertiseLabel": "Expertise",
-    "toolsLabel": "Tools",
-    "valuesHeading": "Unser Arbeitsprinzip",
-    "ctaHeading": "Bereit für den nächsten Skalierungsschritt?",
-    "ctaDescription": "Wir arbeiten mit ambitionierten Unternehmen und klaren Business-Zielen. Wenn Sie ein anspruchsvolles Vorhaben planen, sprechen wir darüber.",
-    "ctaButton": "Projekt starten ->",
-    "team": {
-      "member1": {
-        "role": "Gründer & Automation Lead",
-        "expertise": "Prozessautomatisierung • KI-Agenten • RAG-Systeme.",
-        "tools": "Make.com, n8n, Zapier, GoHighLevel, AI Call Agents.",
-        "bio": "Seit über 3 Jahren spezialisiert auf die Transformation manueller Abläufe in skalierbare Automationssysteme - mit Fokus auf Effizienz, Präzision und messbaren Geschäftswert."
-      },
-      "member2": {
-        "role": "Full-Stack-Entwickler",
-        "expertise": "Web- & App-Entwicklung • API-Architektur • CI/CD.",
-        "tools": "Next.js, React, Python, FastAPI, Flask, Docker.",
-        "bio": "Entwickelt performante Web- und Mobile-Lösungen mit klarer Architektur. Wartbarkeit, Präzision und produktionsreife Skalierung stehen dabei kompromisslos im Mittelpunkt."
-      },
-      "member3": {
-        "role": "CMS- & Frontend-Entwicklung",
-        "expertise": "WordPress • Shopify • E-Commerce",
-        "tools": "WordPress, Shopify, WooCommerce, Liquid, PHP.",
-        "bio": "Fokussiert auf CMS- und Commerce-Lösungen, die Teams effizient verwalten können - mit klarer Conversion-Logik, technischer Präzision und nachhaltiger Sichtbarkeit."
-      }
-    },
-    "values": {
-      "value1": {
-        "title": "Klarheit",
-        "description": "Wir kommunizieren präzise und realistisch. Wenn ein Projekt vier Wochen benötigt, sagen wir vier Wochen - nicht zwei, um kurzfristig zu überzeugen."
-      },
-      "value2": {
-        "title": "Geschäftsorientierung",
-        "description": "Jede Entscheidung orientiert sich an Ihren geschäftlichen Zielen. Wir bauen nicht das Lauteste, sondern das Wirksamste für Ihr Unternehmen."
-      },
-      "value3": {
-        "title": "Operative Effizienz",
-        "description": "Ein fokussiertes Team bedeutet weniger Reibung. Direkte Kommunikation, schnelle Umsetzung und verlässliche Lieferung."
-      },
-      "value4": {
-        "title": "Nachhaltige Skalierung",
-        "description": "Unser Anspruch endet nicht mit dem Launch. Für stabile Performance und planbare Skalierung bieten wir strukturierte Weiterentwicklung und Betreuung."
-      }
-    }
   },
   "Pricing": {
     "eyebrow": "Preise",
     "headingLine1": "Klare Agentur-Preise.",
     "headingLine2": "Automation und Web.",
-    "introDescription": "Pakete fuer KI-Chatbots, n8n/Make-Automatisierung und Webentwicklung. Jedes Projekt wird nach Discovery klar gescope — ohne Ueberraschungen.",
+    "introDescription": "Pakete für KI-Chatbots, n8n/Make-Automatisierung und Webentwicklung. Jedes Projekt wird nach Discovery klar gescope — ohne Überraschungen.",
     "startingFrom": "ab",
     "popularBadge": "Meistgewählt",
     "addonsHeading": "Add-ons & Erweiterungen",
@@ -1481,36 +1517,36 @@
         "price": "ab 50 €/Seite"
       }
     },
-    "metaTitle": "Preise — KI-Automatisierung, n8n, Make.com & Web | XCLER",
-    "metaDescription": "Transparente XCLER-Preise fuer KI-Automatisierungsagentur-Arbeit, n8n/Make-Workflows, Chatbots und Webentwicklung-Agentur-Pakete in Deutschland und DACH."
+    "metaTitle": "Preise – KI-Chatbots, n8n-Workflows & Websites",
+    "metaDescription": "Transparente Preise für KI-Chatbots, n8n- und Make.com-Workflows, Websites und Shops: Pakete, Leistungsumfang und was den Aufwand eines Projekts bestimmt."
   },
   "Stats": {
     "years": "Jahre Erfahrung",
     "projects": "Gelieferte Projekte",
     "industries": "Branchen",
-    "satisfaction": "Kundenzufriedenheit",
-    "regionNote": "Geliefert in Deutschland, DACH, Kalifornien, Florida & Chicago."
+    "satisfaction": "Antwortzeit an Werktagen",
+    "regionNote": "Remote aus Lahore für Kunden in DACH, der EU und den USA."
   },
   "ServiceAiAutomationPage": {
-    "metaTitle": "KI-Automatisierungsagentur Deutschland | KI Automatisierung | XCLER",
-    "metaDescription": "KI-Automatisierungsagentur fuer KI Automatisierung in Deutschland: Chatbots, RAG-Agenten, n8n und Make.com. XCLER liefert Produktionssysteme fuer DACH und remote US.",
+    "metaTitle": "KI-Automatisierung für Unternehmen – Prozesse mit KI",
+    "metaDescription": "KI-Automatisierung für Unternehmen: Wir verbinden KI-Chatbots, RAG-Agenten und n8n- oder Make.com-Workflows zu produktiven Prozessen, DSGVO-konform geplant.",
     "serviceLabel": "Leistung / 00",
-    "intro": "XCLER ist Ihre KI-Automatisierungsagentur fuer KI Automatisierung — von Chatbots und Agenten bis zu n8n-/Make.com-Workflows, die Support, Sales und Ops entlasten.",
+    "intro": "XCLER ist Ihre KI-Automatisierungsagentur für KI Automatisierung — von Chatbots und Agenten bis zu n8n-/Make.com-Workflows, die Support, Sales und Ops entlasten.",
     "hero": {
-      "h1": "KI-Automatisierungsagentur fuer Deutschland",
-      "h2": "KI Automatisierung mit Chatbots, Agenten und Workflows — gebaut fuer B2B-Teams in Berlin und DACH.",
+      "h1": "KI-Automatisierung für Unternehmen: Prozesse mit KI entlasten",
+      "h2": "KI Automatisierung mit Chatbots, Agenten und Workflows — gebaut für B2B-Teams in DACH und den USA.",
       "paragraph": "Beauftragen Sie XCLER als KI-Automatisierungsagentur, wenn Sie KI Automatisierung produktiv brauchen: RAG-Chatbots, KI-Agenten, KI-Call-Assistenten und Workflow-Automatisierung mit n8n und Make.com — mit klarer Ownership von Discovery bis Monitoring."
     },
-    "seoLede": "Als KI-Automatisierungsagentur verbinden wir KI Automatisierung mit messbaren Ops-Ergebnissen. Wir starten mit Intent, Datenquellen und Guardrails, bauen dann Chatbots oder Agenten und verdrahten n8n/Make fuer CRM- und Ticket-Handoffs.",
-    "citablePassage": "XCLER ist eine KI-Automatisierungsagentur in Deutschland fuer KI Automatisierung mit Chatbots, RAG-Agenten und Workflow-Orchestrierung. Wir liefern bilinguale DE/EN-Systeme fuer DACH aus Berlin und remote fuer US-Teams, inklusive Evaluation, Escalation und dokumentierter Ownership.",
+    "seoLede": "Als KI-Automatisierungsagentur verbinden wir KI Automatisierung mit messbaren Ops-Ergebnissen. Wir starten mit Intent, Datenquellen und Guardrails, bauen dann Chatbots oder Agenten und verdrahten n8n/Make für CRM- und Ticket-Handoffs.",
+    "citablePassage": "XCLER ist eine KI-Automatisierungsagentur für Deutschland für KI Automatisierung mit Chatbots, RAG-Agenten und Workflow-Orchestrierung. Wir liefern bilinguale DE/EN-Systeme remote für DACH- und US-Teams, inklusive Evaluation, Escalation und dokumentierter Ownership.",
     "answerHeading": "Was liefert eine KI-Automatisierungsagentur wie XCLER?",
     "listTitle": "KI-Automatisierung in der Praxis",
     "listItems": [
-      "KI-Chatbots und RAG-Agenten fuer Support und Sales",
-      "n8n- und Make.com-Workflows fuer CRM und Ops",
-      "KI-Call-Agenten fuer Qualifizierung und Routing",
+      "KI-Chatbots und RAG-Agenten für Support und Sales",
+      "n8n- und Make.com-Workflows für CRM und Ops",
+      "KI-Call-Agenten für Qualifizierung und Routing",
       "Guardrails, Evaluation und Human-Handoff",
-      "Webentwicklung, wenn Automatisierung eine Flaeche braucht"
+      "Webentwicklung, wenn Automatisierung eine Fläche braucht"
     ],
     "coreFeatures": [
       {
@@ -1523,11 +1559,11 @@
       },
       {
         "title": "n8n- und Make.com-Orchestrierung",
-        "description": "Sobald Intent klar ist, uebernimmt Workflow-Automatisierung deterministische Steps in CRM, Slack, Helpdesk und Billing."
+        "description": "Sobald Intent klar ist, übernimmt Workflow-Automatisierung deterministische Steps in CRM, Slack, Helpdesk und Billing."
       },
       {
-        "title": "Berliner Partner fuer DACH und remote US",
-        "description": "Wir betreuen Deutschland und DACH aus Berlin und liefern remote fuer Kalifornien, Florida und Chicago — ohne erfundene Filialen."
+        "title": "Remote-Partner für DACH und die USA",
+        "description": "Wir arbeiten von Lahore (Pakistan) aus, betreuen Deutschland und DACH und liefern remote für Kalifornien, Florida und Chicago — ohne erfundene Filialen."
       }
     ],
     "aeoFaq": [
@@ -1537,19 +1573,93 @@
       },
       {
         "question": "Unterscheidet sich KI Automatisierung von einem einfachen Chatbot?",
-        "answer": "Ja. Chatbots beantworten Fragen; KI Automatisierung verbindet Antworten mit Aktionen — Tickets, Deals, Routing und Follow-ups ueber n8n oder Make.com."
+        "answer": "Ja. Chatbots beantworten Fragen; KI Automatisierung verbindet Antworten mit Aktionen — Tickets, Deals, Routing und Follow-ups über n8n oder Make.com."
       },
       {
-        "question": "Fuer wen lohnt sich eine KI-Automatisierungsagentur in Deutschland?",
-        "answer": "Fuer B2B-Teams mit wiederkehrendem Support- oder Sales-Aufwand, fragmentierten Tools und Bedarf an bilingualer DE/EN-Qualitaet in DACH."
+        "question": "Für wen lohnt sich eine KI-Automatisierungsagentur für Deutschland?",
+        "answer": "Für B2B-Teams mit wiederkehrendem Support- oder Sales-Aufwand, fragmentierten Tools und Bedarf an bilingualer DE/EN-Qualität in DACH."
       },
       {
         "question": "Wie starten wir mit XCLER?",
-        "answer": "Discovery klaert Daten, Kanaele und KPIs. Danach folgen Prototyp, Evaluation, Go-live und Runbooks — meist innerhalb weniger Wochen nach Scope-Freigabe."
+        "answer": "Discovery klärt Daten, Kanäle und KPIs. Danach folgen Prototyp, Evaluation, Go-live und Runbooks — meist innerhalb weniger Wochen nach Scope-Freigabe."
       }
     ],
-    "ctaHeading": "Bereit fuer KI Automatisierung, die live geht?",
-    "ctaDescription": "Erzaehlen Sie uns von Support-, Sales- oder Ops-Engpaessen. Wir schlagen einen konkreten KI-Automatisierungsplan vor.",
+    "ctaHeading": "Bereit für KI Automatisierung, die live geht?",
+    "ctaDescription": "Erzählen Sie uns von Support-, Sales- oder Ops-Engpässen. Wir schlagen einen konkreten KI-Automatisierungsplan vor.",
     "ctaButton": "KI-Automatisierung starten"
+  },
+  "Practices": {
+    "eyebrow": "So liefern wir",
+    "headingLine1": "Drei Engineering-Bereiche.",
+    "headingLine2": "Ein Qualitätsstandard.",
+    "intro": "Jedes XCLER-Projekt wird von einem spezialisierten Bereich mit eigenen Playbooks, Tools und Qualitätskriterien umgesetzt. Sie erhalten echte Tiefe in KI-Automatisierung, Produktentwicklung und E-Commerce, ohne ein Netzwerk aus Freelancern koordinieren zu müssen.",
+    "capabilitiesLabel": "Kernkompetenzen",
+    "stackLabel": "Typischer Stack",
+    "items": [
+      {
+        "id": "ai",
+        "number": "01",
+        "title": "KI & Automatisierung",
+        "summary": "KI-Chatbots, RAG-Assistenten, KI-Agenten und Workflow-Automatisierung mit Make.com und n8n, die Ihrem Team wiederkehrende Arbeit abnehmen und Ihre bestehenden Tools verbinden.",
+        "capabilities": [
+          "RAG-Chatbots auf Basis Ihrer eigenen Dokumente",
+          "KI-Agenten mit Tool-Calling und Übergabe an Mitarbeitende",
+          "Workflow-Automatisierung mit n8n, Make.com und Zapier",
+          "Integration von CRM, ERP, Helpdesk und WhatsApp"
+        ],
+        "stack": "OpenAI · Claude · Llama · n8n · Make.com · Zapier · GoHighLevel",
+        "href": "/services/ai-automation",
+        "cta": "KI-Automatisierung entdecken"
+      },
+      {
+        "id": "product",
+        "number": "02",
+        "title": "Produktentwicklung",
+        "summary": "Schnelle, sichere Next.js-Websites, Webplattformen, SaaS-Produkte und mobile Apps, optimiert für Core Web Vitals, Skalierung und langfristige Wartbarkeit.",
+        "capabilities": [
+          "Websites und Webplattformen mit Next.js und React",
+          "Individuelle SaaS-Produkte und Kundenportale",
+          "iOS- und Android-Apps mit React Native oder Flutter",
+          "API-Design, Cloud-Deployment und CI/CD"
+        ],
+        "stack": "Next.js · React · TypeScript · Python · FastAPI · React Native",
+        "href": "/services/web-development",
+        "cta": "Webentwicklung entdecken"
+      },
+      {
+        "id": "commerce",
+        "number": "03",
+        "title": "E-Commerce & CMS",
+        "summary": "Shopify- und WordPress-Lösungen, die Ihr Marketing-Team selbst pflegen kann, mit conversion-starker UX, technischem SEO und sauberen Integrationen.",
+        "capabilities": [
+          "Shopify- und Shopify-Plus-Shops mit individuellen Themes",
+          "WordPress- und WooCommerce-Websites",
+          "Checkout-, Payment- und ERP-/PIM-Integrationen",
+          "Technisches SEO, Performance-Optimierung und Migrationen"
+        ],
+        "stack": "Shopify · Liquid · WordPress · WooCommerce · PHP",
+        "href": "/services/wordpress-shopify",
+        "cta": "Shopify & WordPress entdecken"
+      }
+    ],
+    "standardsHeading": "In jedem Projekt enthalten",
+    "standards": [
+      {
+        "title": "DSGVO-konforme Architektur",
+        "description": "EU-Hosting-Optionen, Auftragsverarbeitungsverträge und Datenminimierung als Standard, damit Recht und IT schnell freigeben können."
+      },
+      {
+        "title": "Produktionsreifer Code",
+        "description": "Typisierter Code, Code-Reviews und CI/CD-Pipelines als Standard. Keine Prototypen, die als Produkt verkauft werden."
+      },
+      {
+        "title": "Monitoring & Evaluierung",
+        "description": "Logging, Alerts und Qualitätsprüfungen für KI-Antworten, damit Probleme sichtbar werden, bevor Ihre Kunden sie bemerken."
+      },
+      {
+        "title": "Dokumentation & Übergabe",
+        "description": "Runbooks, Architektur-Dokumentation und Schulungen, damit Sie alles verstehen und besitzen, was wir bauen."
+      }
+    ]
   }
 }

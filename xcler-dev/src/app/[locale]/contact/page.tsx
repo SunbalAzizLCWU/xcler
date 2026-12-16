@@ -1,5 +1,6 @@
 import type { Metadata } from "next";
-import { getTranslations } from "next-intl/server";
+import { PageGuide } from "@/components/sections/PageGuide";
+import { getTranslations, setRequestLocale } from "next-intl/server";
 import { ContactForm } from "@/components/sections/ContactForm";
 import { buildPageMetadata } from "@/lib/seoMeta";
 
@@ -18,8 +19,8 @@ export async function generateMetadata({
     description: t("metaDescription"),
     keywords: [
       "contact XCLER",
-      "AI agency contact Germany",
-      "automation agency Berlin",
+      "AI agency contact",
+      "remote automation agency",
     ],
   });
 }
@@ -30,6 +31,7 @@ export default async function ContactPage({
   params: Promise<{ locale: string }>;
 }) {
   const { locale } = await params;
+  setRequestLocale(locale);
   const t = await getTranslations({ locale, namespace: "ContactPage" });
   const phoneNumber = "923154823517";
   const displayPhoneNumber = "+92 315 4823517";
@@ -98,6 +100,7 @@ export default async function ContactPage({
             <ContactForm />
           </div>
         </div>
+        <PageGuide page="contact" locale={locale} />
       </div>
     </section>
   );

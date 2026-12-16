@@ -1,7 +1,8 @@
 ﻿import type { Metadata } from "next";
 import Image from "next/image";
-import { getTranslations } from "next-intl/server";
+import { getTranslations, setRequestLocale } from "next-intl/server";
 import { Link } from "@/navigation";
+import { RegionLinks } from "@/components/geo/RegionLinks";
 import { AnimatedSection } from "@/components/ui/AnimatedSection";
 import { JsonLd } from "@/components/seo/JsonLd";
 import { SeoAnswerBlock } from "@/components/seo/SeoAnswerBlock";
@@ -43,6 +44,7 @@ export default async function AIChatbotsPage({
   params: Promise<{ locale: string }>;
 }) {
   const { locale } = await params;
+  setRequestLocale(locale);
   const resolvedLocale = locale === "en" ? "en" : "de";
   const t = await getTranslations({ locale, namespace: "ServiceAiChatbotsPage" });
 
@@ -185,14 +187,14 @@ export default async function AIChatbotsPage({
                     "50+ Projekte mit KI- und Automationsanteilen.",
                     "3+ Jahre Delivery in DACH.",
                     "24 Stunden Ziel-Response in Discovery.",
-                    "98 Prozent der Launches mit Monitoring-Hooks.",
+                    "Jeder Launch mit Monitoring-Hooks.",
                     "6 Branchen mit produktiven Assistenten.",
                   ]
                 : [
                     "50+ projects with AI and automation scope.",
                     "3+ years shipping in DACH.",
                     "24 hours target response in discovery.",
-                    "98 percent of launches include monitoring hooks.",
+                    "Every launch includes monitoring hooks.",
                     "6 industries running production assistants.",
                   ]
             }
@@ -309,6 +311,7 @@ export default async function AIChatbotsPage({
               </Link>
             </div>
           </AnimatedSection>
+          <RegionLinks locale={locale} />
         </div>
       </section>
     </>

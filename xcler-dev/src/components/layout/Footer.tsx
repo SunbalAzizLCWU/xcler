@@ -3,6 +3,13 @@ import { Link } from "@/navigation";
 import { AnimatedSection } from "@/components/ui/AnimatedSection";
 import { XclerLogo } from "@/components/ui/XclerLogo";
 import { getTranslations } from "next-intl/server";
+import { geoPlaceHasLocale, getGeoPlace } from "@/data/geo";
+
+/** Sitewide links into the geo pages, per audience (only pages that exist in that language). */
+const FOOTER_REGIONS: Record<"de" | "en", string[]> = {
+  de: ["berlin", "muenchen", "hamburg", "frankfurt", "koeln", "stuttgart", "duesseldorf", "wien", "zuerich"],
+  en: ["florida", "california", "new-york", "austin", "chicago", "seattle", "boston"],
+};
 
 type LocalizedHref = ComponentProps<typeof Link>["href"];
 
@@ -14,6 +21,18 @@ type FooterLink = {
 export async function Footer({ locale }: { locale: string }) {
   const t = await getTranslations({ locale, namespace: "Footer" });
   const currentYear = new Date().getFullYear();
+  const audience = locale === "en" ? "en" : "de";
+  const regionLinks: FooterLink[] = [
+    audience === "en"
+      ? { label: t("links.regions.hubUsa"), href: "/regions/usa" }
+      : { label: t("links.regions.hubDach"), href: "/regions/dach" },
+    ...FOOTER_REGIONS[audience].flatMap((slug) => {
+      const place = getGeoPlace(slug);
+      if (!place || !geoPlaceHasLocale(place, audience)) return [];
+      return [{ label: place.name[audience] ?? slug, href: { pathname: "/regions/[city]" as const, params: { city: slug } } }];
+    }),
+    ...(audience === "en" ? [{ label: t("links.regions.hubDach"), href: "/regions/dach" as const }] : []),
+  ];
   const footerLinks: {
     services: FooterLink[];
     company: FooterLink[];
@@ -64,8 +83,8 @@ export async function Footer({ locale }: { locale: string }) {
       </AnimatedSection>
 
       <div className="container-custom border-t border-cream/10 py-16">
-        <div className="grid grid-cols-2 gap-8 md:grid-cols-4">
-          <div className="col-span-2 md:col-span-1">
+        <div className="grid grid-cols-2 gap-8 md:grid-cols-3 lg:grid-cols-5">
+          <div className="col-span-2 md:col-span-3 lg:col-span-1">
             <XclerLogo />
             <p className="mt-4 max-w-xs text-sm text-cream/70">
               {t("brandDescription")}
@@ -102,6 +121,24 @@ export async function Footer({ locale }: { locale: string }) {
             </h3>
             <ul className="space-y-3">
               {footerLinks.services.map((link) => (
+                <li key={link.label}>
+                  <Link
+                    href={link.href}
+                    className="text-sm text-cream/70 transition-colors hover:text-cream"
+                  >
+                    {link.label}
+                  </Link>
+                </li>
+              ))}
+            </ul>
+          </div>
+
+          <div>
+            <h3 className="mb-4 font-heading text-sm font-semibold uppercase tracking-wider text-stone-light">
+              {t("sections.regions")}
+            </h3>
+            <ul className="space-y-3">
+              {regionLinks.map((link) => (
                 <li key={link.label}>
                   <Link
                     href={link.href}

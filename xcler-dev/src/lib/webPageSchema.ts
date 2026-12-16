@@ -1,4 +1,5 @@
 import { ORG_ID, WEBSITE_ID } from "@/lib/structuredData";
+import { getPageLastModified, SITE_PUBLISHED } from "@/data/pageDates";
 
 type Locale = "en" | "de";
 
@@ -12,8 +13,9 @@ export function getWebPageSchema(input: {
   datePublished?: string;
   dateModified?: string;
 }) {
-  const published = input.datePublished ?? "2024-01-15";
-  const modified = input.dateModified ?? new Date().toISOString().slice(0, 10);
+  const published = input.datePublished ?? SITE_PUBLISHED;
+  // Real content dates only; never "today" (that would change on every build).
+  const modified = input.dateModified ?? getPageLastModified(input.path);
 
   return {
     "@context": "https://schema.org",
@@ -24,7 +26,7 @@ export function getWebPageSchema(input: {
     description: input.description,
     inLanguage: input.locale === "de" ? "de-DE" : "en-US",
     datePublished: published,
-    dateModified: modified,
+    ...(modified ? { dateModified: modified } : {}),
     isPartOf: { "@id": WEBSITE_ID },
     about: { "@id": ORG_ID },
     author: { "@id": ORG_ID },

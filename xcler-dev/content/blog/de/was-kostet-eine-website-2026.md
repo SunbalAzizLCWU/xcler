@@ -8,7 +8,7 @@ excerpt: "Realistische Preisspannen 2026 für Unternehmenswebsites in Deutschlan
 seoTitle: "Was kostet eine Website 2026? Preise in Deutschland"
 seoDescription: "Was kostet eine Firmenwebsite 2026 in Deutschland? Preise von Landingpage bis Plattform, Kostenaufteilung, laufende Kosten und Angebotsvergleich."
 publishedAt: "2026-09-08T08:00:00.000Z"
-author: Abeel Mehr
+author: XCLER Redaktion
 cover: /blog/blog-website-cost-germany-cover.webp
 coverAlt: "Was kostet eine Website 2026 – Preisspannen und Kostenaufteilung in Deutschland"
 readingTime: 6

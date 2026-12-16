@@ -1,14 +1,13 @@
-import { sitemapIndexToXml } from "@/lib/sitemapEntries";
+import { getLocaleSitemapLastmod, sitemapIndexToXml } from "@/lib/sitemapEntries";
 
 export const dynamic = "force-dynamic";
 
-/** Sitemap index pointing at DE + EN locale sitemaps */
+/** Sitemap index pointing at DE + EN locale sitemaps (sitemap.xml combines both, so it is not listed to avoid duplicates). */
 export async function GET() {
-  const now = new Date();
+  const [de, en] = await Promise.all([getLocaleSitemapLastmod("de"), getLocaleSitemapLastmod("en")]);
   const xml = sitemapIndexToXml([
-    { loc: "https://xcler.dev/sitemap.xml", lastmod: now },
-    { loc: "https://xcler.dev/sitemap-de.xml", lastmod: now },
-    { loc: "https://xcler.dev/sitemap-en.xml", lastmod: now },
+    { loc: "https://xcler.dev/sitemap-de.xml", lastmod: de },
+    { loc: "https://xcler.dev/sitemap-en.xml", lastmod: en },
   ]);
 
   return new Response(xml, {

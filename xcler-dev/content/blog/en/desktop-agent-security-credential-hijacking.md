@@ -9,7 +9,7 @@ seoTitle: "Desktop AI Agent Security: Prevent Credential Hijacking"
 seoDescription: "How attackers hijack desktop AI agents through cached tokens and prompt injection, and how sandboxing, least-privilege permissions and credential vaults stop it."
 publishedAt: "2026-09-15T09:00:00.000Z"
 updatedAt: "2026-09-23T09:00:00.000Z"
-author: Musharraf Aziz
+author: XCLER Editorial Team
 cover: /blog/blog-desktop-agent-security-cover.webp
 coverAlt: "Desktop AI agent security — sandbox boundary protecting credentials from hijacking"
 readingTime: 8

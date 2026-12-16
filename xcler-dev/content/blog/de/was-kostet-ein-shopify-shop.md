@@ -5,11 +5,11 @@ slug_en: "how-much-does-a-shopify-store-cost"
 slug_de: "was-kostet-ein-shopify-shop"
 title: "Was kostet ein Shopify Shop? Preise, ROI & versteckte Kosten für B2B"
 excerpt: "Was kostet ein Shopify Shop wirklich? Von €2.000 bis €80.000+ — XCLER erklärt Preise, versteckte Kosten & den ROI professioneller Shopify-Architektur für B2B."
-seoTitle: "Was kostet ein Shopify Shop? Die wahren Kosten für B2B-Unternehmen"
+seoTitle: "Was kostet ein Shopify-Shop? Echte B2B-Kosten 2026"
 seoDescription: "€2.000 oder €80.000+? CTOs und Founder erfahren, warum Shopify Shop erstellen lassen Preise so stark variieren — und was Enterprise-Architektur wirklich kostet."
 publishedAt: "2026-04-15T11:00:00.000Z"
 updatedAt: "2026-09-23T09:00:00.000Z"
-author: Mehru Seemab
+author: XCLER Redaktion
 cover: "/blog/was-kostet-ein-shopify-shop-cover.webp"
 coverAlt: Shopify Shop erstellen lassen Kosten – Vergleich Standard vs. Enterprise Architektur
 readingTime: 9

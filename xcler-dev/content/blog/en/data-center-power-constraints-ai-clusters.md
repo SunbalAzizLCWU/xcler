@@ -9,7 +9,7 @@ seoTitle: "AI Data Center Power Constraints & Ratepayer Pushback"
 seoDescription: "Why AI data centers strain grids and water, why ratepayers push back, why hyperscalers sign nuclear and geothermal deals, and what it means for AI costs."
 publishedAt: "2026-09-16T09:00:00.000Z"
 updatedAt: "2026-09-23T09:00:00.000Z"
-author: Mehru Seemab
+author: XCLER Editorial Team
 cover: /blog/blog-datacenter-power-cover.webp
 coverAlt: "AI data center power constraints — server towers against a strained electricity grid"
 readingTime: 7

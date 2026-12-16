@@ -8,7 +8,7 @@ excerpt: "Realistic 2026 price ranges for business websites in Germany — landi
 seoTitle: "Website Cost Germany 2026: Real Prices for Business Sites"
 seoDescription: "What does a business website cost in Germany in 2026? Price ranges from landing page to platform, cost breakdown, running costs and quote tips."
 publishedAt: "2026-09-08T08:00:00.000Z"
-author: Abeel Mehr
+author: XCLER Editorial Team
 cover: /blog/blog-website-cost-germany-cover.webp
 coverAlt: "Business website cost in Germany 2026 — price ranges and breakdown"
 readingTime: 6

@@ -8,7 +8,7 @@ excerpt: "Metas Muse, Amazon blockiert manche Agenten, Anthropics Commerce-Bluep
 seoTitle: "Agentic Commerce 2026: autonome Shopping-Agenten"
 seoDescription: "Agentic Commerce 2026: Muse-Shopping-Agenten, Plattform-Blocks, ToS, Payments und ein API-first-Pfad für DACH-Händler."
 publishedAt: "2026-09-22T08:00:00.000Z"
-author: Musharraf Aziz
+author: XCLER Redaktion
 cover: /blog/blog-agentic-commerce-cover.webp
 coverAlt: "Autonomer Shopping-Agent vor einer Plattformmauer"
 readingTime: 11

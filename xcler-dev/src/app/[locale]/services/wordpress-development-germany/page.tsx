@@ -1,6 +1,7 @@
 import type { Metadata } from "next";
-import { getTranslations } from "next-intl/server";
+import { getTranslations, setRequestLocale } from "next-intl/server";
 import { Link } from "@/navigation";
+import { RegionLinks } from "@/components/geo/RegionLinks";
 import { AnimatedSection } from "@/components/ui/AnimatedSection";
 import { SideContactCta } from "@/components/sections/SideContactCta";
 import { JsonLd } from "@/components/seo/JsonLd";
@@ -67,6 +68,7 @@ export default async function WordPressDevelopmentPage({
   params: Promise<{ locale: string }>;
 }) {
   const { locale } = await params;
+  setRequestLocale(locale);
   const resolvedLocale = locale === "en" ? "en" : "de";
   const tMeta = await getTranslations({ locale, namespace: "ServiceWordpressDevelopmentPage" });
   const t = await getTranslations({ locale, namespace: "ServiceWordpressPage" });
@@ -75,11 +77,11 @@ export default async function WordPressDevelopmentPage({
   const coreServices = t.raw("coreServices") as CoreServiceItem[];
   const infrastructureHighlight = t("infrastructureHighlight");
   const faqItems = t.raw("aeoFaq") as FaqItem[];
-  const backToHubLabel = locale === "de" ? "Zurueck zum E-Commerce & CMS Hub" : "Back to E-Commerce & CMS Hub";
+  const backToHubLabel = locale === "de" ? "Zurück zum E-Commerce & CMS Hub" : "Back to E-Commerce & CMS Hub";
   const contactCtaTitle = locale === "de" ? "Planen wir Ihr WordPress-Projekt" : "Let us plan your WordPress project";
   const contactCtaDescription =
     locale === "de"
-      ? "Erhalten Sie ein klares Setup fuer Architektur, Performance und langfristige Wartbarkeit."
+      ? "Erhalten Sie ein klares Setup für Architektur, Performance und langfristige Wartbarkeit."
       : "Get a clear setup for architecture, performance, and long-term maintainability.";
   const contactCtaButton = locale === "de" ? "WordPress-Beratung starten" : "Start WordPress Consultation";
   const schema = getServiceSchema({
@@ -155,7 +157,7 @@ export default async function WordPressDevelopmentPage({
             <div className="mt-20 grid grid-cols-1 gap-8 lg:grid-cols-[220px_minmax(0,1fr)]">
               <div className="lg:sticky lg:top-28 h-max rounded-2xl border border-stone/15 bg-white/70 p-5 dark:border-stone-dark/20 dark:bg-richblack/30">
                 <p className="font-mono text-[11px] tracking-[0.25em] uppercase text-richblack/40 dark:text-cream/40">{locale === "de" ? "Technischer Brief" : "Technical Brief"}</p>
-                <p className="mt-3 text-sm leading-relaxed text-richblack/60 dark:text-cream/60">{locale === "de" ? "Langform-Inhalt fuer Architektur, Performance und operative Skalierung." : "Long-form context for architecture, performance, and operational scale."}</p>
+                <p className="mt-3 text-sm leading-relaxed text-richblack/60 dark:text-cream/60">{locale === "de" ? "Langform-Inhalt für Architektur, Performance und operative Skalierung." : "Long-form context for architecture, performance, and operational scale."}</p>
               </div>
 
               <div className="space-y-5">
@@ -209,7 +211,7 @@ export default async function WordPressDevelopmentPage({
             <div className="mt-20 rounded-3xl border border-stone/15 bg-white/80 p-8 md:p-10 shadow-[0_20px_55px_-40px_rgba(13,13,13,0.5)] dark:border-stone-dark/20 dark:bg-richblack/35">
               <div className="flex items-end justify-between gap-6 border-b border-stone/15 pb-6 dark:border-stone-dark/20">
                 <h2 className="font-heading text-3xl md:text-4xl font-semibold">FAQ</h2>
-                <p className="font-mono text-xs tracking-[0.25em] uppercase text-richblack/40 dark:text-cream/40">{locale === "de" ? "Haeufige Fragen" : "Common Questions"}</p>
+                <p className="font-mono text-xs tracking-[0.25em] uppercase text-richblack/40 dark:text-cream/40">{locale === "de" ? "Häufige Fragen" : "Common Questions"}</p>
               </div>
 
               <div className="mt-8 grid grid-cols-1 gap-4">
@@ -233,8 +235,8 @@ export default async function WordPressDevelopmentPage({
               <div className="absolute inset-0 pointer-events-none" aria-hidden="true">
                 <div className="absolute left-1/2 top-0 h-36 w-36 -translate-x-1/2 rounded-full bg-terracotta/20 blur-3xl" />
               </div>
-              <h2 className="font-heading text-3xl font-bold">{locale === "de" ? "Bereit fuer ein leistungsstarkes WordPress-System?" : "Ready for a high-performance WordPress system?"}</h2>
-              <p className="mt-3 text-cream/70 max-w-2xl mx-auto">{locale === "de" ? "Wir bauen belastbare Architektur fuer Wachstum, Sicherheit und stabile Releases." : "We build resilient architecture for growth, security, and predictable releases."}</p>
+              <h2 className="font-heading text-3xl font-bold">{locale === "de" ? "Bereit für ein leistungsstarkes WordPress-System?" : "Ready for a high-performance WordPress system?"}</h2>
+              <p className="mt-3 text-cream/70 max-w-2xl mx-auto">{locale === "de" ? "Wir bauen belastbare Architektur für Wachstum, Sicherheit und stabile Releases." : "We build resilient architecture for growth, security, and predictable releases."}</p>
               <Link
                 href="/contact"
                 className="mt-8 inline-flex items-center gap-2 rounded-full bg-terracotta px-8 py-3 font-heading font-medium text-white shadow-[0_10px_30px_-10px_rgba(184,92,56,0.65)] transition-all hover:-translate-y-0.5 hover:bg-terracotta-light"
@@ -269,6 +271,7 @@ export default async function WordPressDevelopmentPage({
               buttonLabel={contactCtaButton}
             />
           </div>
+          <RegionLinks locale={locale} />
         </div>
       </section>
     </>

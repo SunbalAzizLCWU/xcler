@@ -8,7 +8,7 @@ excerpt: "Agentic AI ist der Hype des Jahres, doch die meisten Geschäftsprozess
 seoTitle: "KI-Agenten vs. Workflow-Automatisierung: Wann Agentic AI?"
 seoDescription: "KI-Agenten und deterministische Workflows im Vergleich: Kosten, Zuverlässigkeit, Nachvollziehbarkeit, Entscheidungshilfe und Hybrid-Muster mit n8n und Make."
 publishedAt: "2026-09-11T08:00:00.000Z"
-author: Musharraf Aziz
+author: XCLER Redaktion
 cover: /blog/blog-ai-agents-vs-workflows-cover.webp
 coverAlt: "KI-Agenten im Vergleich zu deterministischer Workflow-Automatisierung"
 readingTime: 6

@@ -9,7 +9,7 @@ seoTitle: "Vision-Language-Action (VLA) Models in Robotics Explained"
 seoDescription: "Vision-Language-Action models explained: how VLAs work, why they outperform narrow RL policies in manipulation and assembly, limits, safety and pilot planning."
 publishedAt: "2026-09-17T09:00:00.000Z"
 updatedAt: "2026-09-23T09:00:00.000Z"
-author: Musharraf Aziz
+author: XCLER Editorial Team
 cover: /blog/blog-vla-robotics-cover.webp
 coverAlt: "Vision-Language-Action robotics — dual-arm robot guided by vision and language"
 readingTime: 7

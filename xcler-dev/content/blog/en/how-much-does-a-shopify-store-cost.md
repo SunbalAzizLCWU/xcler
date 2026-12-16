@@ -5,11 +5,11 @@ slug_en: "how-much-does-a-shopify-store-cost"
 slug_de: "was-kostet-ein-shopify-shop"
 title: "How Much Does a Shopify Store Cost? Real Prices, ROI & Hidden Costs for B2B"
 excerpt: "How much does a Shopify store really cost? From €2,000 to €80,000+. XCLER breaks down real prices, hidden costs & the ROI of enterprise-grade Shopify setup."
-seoTitle: "Shopify Store Cost in Germany: Prices, ROI & Hidden B2B Costs (2026)"
+seoTitle: "Shopify Store Cost in Germany (2026): Prices & ROI"
 seoDescription: "€2,000 or €80,000+? CTOs and Founders discover why Shopify store development costs vary dramatically — and what enterprise-grade architecture actually delivers."
 publishedAt: "2026-04-15T11:00:00.000Z"
 updatedAt: "2026-09-23T09:00:00.000Z"
-author: Mehru Seemab
+author: XCLER Editorial Team
 cover: "/blog/how-much-does-a-shopify-store-cost-cover.webp"
 coverAlt: Shopify Shop erstellen lassen Kosten – Vergleich Standard vs. Enterprise Architektur
 readingTime: 13

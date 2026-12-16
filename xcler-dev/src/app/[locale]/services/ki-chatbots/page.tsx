@@ -1,3 +1,4 @@
+import { setRequestLocale } from "next-intl/server";
 import { permanentRedirect } from "next/navigation";
 
 /**
@@ -10,6 +11,7 @@ export default async function LegacyKiChatbotsRedirect({
   params: Promise<{ locale: string }>;
 }) {
   const { locale } = await params;
+  setRequestLocale(locale);
   permanentRedirect(
     locale === "en" ? "/en/services/ai-chatbots-agents" : "/leistungen/ki-chatbots-agenten"
   );

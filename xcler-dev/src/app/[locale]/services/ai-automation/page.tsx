@@ -1,6 +1,7 @@
 import type { Metadata } from "next";
-import { getTranslations } from "next-intl/server";
+import { getTranslations, setRequestLocale } from "next-intl/server";
 import { Link } from "@/navigation";
+import { RegionLinks } from "@/components/geo/RegionLinks";
 import { AnimatedSection } from "@/components/ui/AnimatedSection";
 import { JsonLd } from "@/components/seo/JsonLd";
 import { SeoAnswerBlock } from "@/components/seo/SeoAnswerBlock";
@@ -31,7 +32,7 @@ export async function generateMetadata({
       "KI Automatisierung Agentur",
       "AI automation agency",
       "AI automation agency Germany",
-      "KI Agentur Berlin",
+      "KI Agentur DACH",
     ],
   });
 }
@@ -42,6 +43,7 @@ export default async function AIAutomationPage({
   params: Promise<{ locale: string }>;
 }) {
   const { locale } = await params;
+  setRequestLocale(locale);
   const resolvedLocale = locale === "en" ? "en" : "de";
   const t = await getTranslations({ locale, namespace: "ServiceAiAutomationPage" });
 
@@ -240,6 +242,7 @@ export default async function AIAutomationPage({
               />
             </div>
           </AnimatedSection>
+          <RegionLinks locale={locale} />
         </div>
       </section>
     </>

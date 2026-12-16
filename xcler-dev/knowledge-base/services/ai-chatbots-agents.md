@@ -10,7 +10,7 @@ tags: [ai chatbot, rag chatbot, ai agents, call agents, voice ai, ki-chatbot]
 
 ## What XCLER's AI chatbots and agents service is
 
-XCLER builds production AI chatbots, RAG assistants, tool-using AI agents and AI call agents. These assistants answer from a company's own knowledge base, qualify leads, answer customers and hand off to humans cleanly. XCLER ships bilingual German/English systems for DACH, Benelux and remote US clients. German page: https://xcler.dev/leistungen/ki-chatbots-agenten. Service lead: Musharraf Aziz.
+XCLER builds production AI chatbots, RAG assistants, tool-using AI agents and AI call agents. These assistants answer from a company's own knowledge base, qualify leads, answer customers and hand off to humans cleanly. XCLER ships bilingual German/English systems for DACH, Benelux and remote US clients. German page: https://xcler.dev/leistungen/ki-chatbots-agenten. Delivered by the XCLER AI & Automation practice.
 
 ## What XCLER's chatbot and agent capabilities are
 

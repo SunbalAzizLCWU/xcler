@@ -1,4 +1,5 @@
 import { NextResponse } from "next/server";
+import { requireAdmin } from "@/lib/admin-auth";
 import fs from "fs";
 import path from "path";
 import { getAllBlogMetas } from "@/lib/blog";
@@ -32,7 +33,11 @@ function writeBlogs(blogs: BlogRecord[]) {
   fs.writeFileSync(blogsFile, JSON.stringify(blogs, null, 2));
 }
 
-export async function GET() {
+export const dynamic = "force-dynamic";
+
+export async function GET(request: Request) {
+  const denied = requireAdmin(request);
+  if (denied) return denied;
   const en = getAllBlogMetas("en");
   const posts = en.map((post) => ({
     id: post.id,
@@ -56,6 +61,8 @@ export async function GET() {
 }
 
 export async function POST(request: Request) {
+  const denied = requireAdmin(request);
+  if (denied) return denied;
   try {
     const body = (await request.json()) as BlogRequestBody;
     const blogs = readBlogs();
@@ -77,6 +84,8 @@ export async function POST(request: Request) {
 }
 
 export async function PUT(request: Request) {
+  const denied = requireAdmin(request);
+  if (denied) return denied;
   try {
     const body = (await request.json()) as BlogRequestBody;
     const blogs = readBlogs();
@@ -96,6 +105,8 @@ export async function PUT(request: Request) {
 }
 
 export async function DELETE(request: Request) {
+  const denied = requireAdmin(request);
+  if (denied) return denied;
   try {
     const { id } = (await request.json()) as { id?: string };
     let blogs = readBlogs();

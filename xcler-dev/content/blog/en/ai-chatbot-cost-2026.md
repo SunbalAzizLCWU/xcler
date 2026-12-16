@@ -8,7 +8,7 @@ excerpt: "Real 2026 price ranges for business AI chatbots — from FAQ bots to R
 seoTitle: "AI Chatbot Cost 2026: Real Prices, Tiers & Running Costs"
 seoDescription: "What does a business AI chatbot cost in 2026? Price tiers from FAQ bot to RAG + CRM agent, monthly LLM and hosting costs, and how to budget in the EU."
 publishedAt: "2026-09-13T08:00:00.000Z"
-author: Musharraf Aziz
+author: XCLER Editorial Team
 cover: /blog/blog-ai-chatbot-cost-cover.webp
 coverAlt: "AI chatbot cost 2026 — pricing tiers for business chatbots"
 readingTime: 7

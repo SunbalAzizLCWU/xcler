@@ -9,7 +9,7 @@ seoTitle: "Jev by TypeSafe AI Explained: The Non-Text Decision Model"
 seoDescription: "Jev by TypeSafe AI explained: a decision model that returns typed choices and scores instead of text. Latency, pricing, use cases, limits and a rollout plan."
 publishedAt: "2026-09-22T09:00:00.000Z"
 updatedAt: "2026-09-23T09:00:00.000Z"
-author: Musharraf Aziz
+author: XCLER Editorial Team
 cover: /blog/blog-jev-decision-model-cover.webp
 coverAlt: "Jev by TypeSafe AI — non-text decision model returning typed outputs"
 readingTime: 10

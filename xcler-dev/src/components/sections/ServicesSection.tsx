@@ -3,21 +3,14 @@
 import { useState } from "react";
 import { AnimatedSection } from "@/components/ui/AnimatedSection";
 import { useTranslations } from "next-intl";
-import Image from "next/image";
 import { Link } from "@/navigation";
-
-const leadAvatars: Record<string, string> = {
-  "abeel mehr": "/team/abeel.webp",
-  "mehru seemab": "/team/mehru.webp",
-  "musharraf aziz": "/team/musharraf.webp",
-};
-
-function getLeadAvatar(name: string): string | null {
-  return leadAvatars[name.trim().toLowerCase()] ?? null;
-}
 
 export function ServicesSection() {
   const t = useTranslations("Services");
+  const tPractices = useTranslations("Practices");
+  const practiceTitles = Object.fromEntries(
+    (tPractices.raw("items") as { id: string; title: string }[]).map((item) => [item.id, item.title])
+  );
 
   const serviceConfig = [
     {
@@ -25,40 +18,41 @@ export function ServicesSection() {
       key: "service5",
       tech: ["KI Automatisierung", "RAG", "Agents", "n8n"],
       href: "/services/ai-automation" as const,
-      lead: "Musharraf Aziz",
+      practice: "ai",
     },
     {
       number: "02",
       key: "service4",
       tech: ["Make.com", "n8n", "Zapier", "GoHighLevel"],
       href: "/services/workflow-automation" as const,
-      lead: "Musharraf Aziz",
+      practice: "ai",
     },
     {
       number: "03",
       key: "service1",
       tech: ["Next.js", "React", "TypeScript", "Tailwind"],
       href: "/services/web-development" as const,
-      lead: "Abeel Mehr",
+      practice: "product",
     },
     {
       number: "04",
       key: "service2",
       tech: ["React Native", "Flutter", "Python", "APIs"],
       href: "/services/app-development" as const,
-      lead: "Abeel Mehr",
+      practice: "product",
     },
     {
       number: "05",
       key: "service3",
       tech: ["WordPress", "Shopify", "WooCommerce", "Liquid"],
       href: "/services/wordpress-shopify" as const,
-      lead: "Mehru Seemab",
+      practice: "commerce",
     },
   ];
 
   const services = serviceConfig.map((service) => ({
     ...service,
+    lead: practiceTitles[service.practice] ?? "",
     title: t(`${service.key}.title`),
     description: t(`${service.key}.description`),
   }));
@@ -186,18 +180,9 @@ export function ServicesSection() {
                   </div>
 
                   <div className="mt-6 flex items-center gap-3">
-                    {getLeadAvatar(services[activeService].lead) ? (
-                      <Image
-                        src={getLeadAvatar(services[activeService].lead)!}
-                        alt={`${services[activeService].lead}, XCLER service lead`}
-                        width={32}
-                        height={32}
-                        loading="lazy"
-                        className="h-8 w-8 rounded-full object-cover"
-                      />
-                    ) : (
-                      <div className="h-8 w-8 rounded-full bg-stone/20" />
-                    )}
+                    <span className="flex h-8 w-8 items-center justify-center border border-sage/30 bg-sage/10" aria-hidden="true">
+                      <span className="h-2 w-2 bg-sage" />
+                    </span>
                     <div>
                       <p className="text-xs text-stone-light">
                         {t("ledBy")}

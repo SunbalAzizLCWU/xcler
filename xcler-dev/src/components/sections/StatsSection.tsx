@@ -11,7 +11,7 @@ export function StatsSection() {
     { number: "3+", label: t("years") },
     { number: "50+", label: t("projects") },
     { number: "6", label: t("industries") },
-    { number: "98%", label: t("satisfaction") },
+    { number: "24h", label: t("satisfaction") },
   ];
 
   return (

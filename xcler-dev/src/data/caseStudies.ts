@@ -49,15 +49,15 @@ export const caseStudies: CaseStudy[] = [
     },
     subtitle: {
       en: "AI-Powered Financial Intelligence and Risk Management SaaS",
-      de: "KI-gestuetzte Financial Intelligence und Risikomanagement SaaS",
+      de: "KI-gestützte Financial Intelligence und Risikomanagement SaaS",
     },
     category: {
       en: "FinTech SaaS and Predictive Risk Intelligence",
-      de: "FinTech SaaS und praediktive Risiko-Intelligenz",
+      de: "FinTech SaaS und prädiktive Risiko-Intelligenz",
     },
     summary: {
       en: "AegisFlow is live as an enterprise FinTech SaaS platform delivering AI-powered risk intelligence to daily finance operations. Teams use it to classify client risk, forecast 30, 60 and 90 day liquidity, and stress-test cash flow under adverse market conditions with production-ready reliability.",
-      de: "AegisFlow ist als Enterprise-FinTech-SaaS-Plattform live und liefert KI-gestuetzte Risiko-Intelligenz fuer den taeglichen Finanzbetrieb. Teams nutzen die Loesung, um Kundenrisiken zu klassifizieren, 30-, 60- und 90-Tage-Liquiditaet zu prognostizieren und Cashflow auch unter kritischen Marktszenarien stabil zu steuern.",
+      de: "AegisFlow ist als Enterprise-FinTech-SaaS-Plattform live und liefert KI-gestützte Risiko-Intelligenz für den täglichen Finanzbetrieb. Teams nutzen die Lösung, um Kundenrisiken zu klassifizieren, 30-, 60- und 90-Tage-Liquidität zu prognostizieren und Cashflow auch unter kritischen Marktszenarien stabil zu steuern.",
     },
     keywords: {
       en: [
@@ -83,19 +83,19 @@ export const caseStudies: CaseStudy[] = [
     },
     challenge: {
       en: "Finance teams needed one platform that combines enterprise reliability, audit-safe operations and advanced ML forecasts without slowing down day-to-day decisions.",
-      de: "Finanzteams brauchten eine Plattform, die Enterprise-Zuverlaessigkeit, auditfaehige Prozesse und fortgeschrittene ML-Prognosen vereint, ohne den operativen Alltag zu verlangsamen.",
+      de: "Finanzteams brauchten eine Plattform, die Enterprise-Zuverlässigkeit, auditfähige Prozesse und fortgeschrittene ML-Prognosen vereint, ohne den operativen Alltag zu verlangsamen.",
     },
     solution: {
       en: "We delivered a production split-architecture: Next.js SaaS frontend for finance operators, Python FastAPI intelligence services for heavy ML compute, and a Supabase security/data layer with strict Row Level Security. The result is a fast and trustworthy financial intelligence cockpit already used in live workflows.",
-      de: "Wir haben eine produktive Split-Architektur geliefert: Next.js SaaS-Frontend fuer Finance-Teams, Python-FastAPI-Intelligence-Services fuer rechenintensive ML-Workloads und eine Supabase-Sicherheits- und Datenschicht mit strikter Row Level Security. Ergebnis ist ein schneller und verlaesslicher Financial-Intelligence-Cockpit fuer reale Workflows.",
+      de: "Wir haben eine produktive Split-Architektur geliefert: Next.js SaaS-Frontend für Finance-Teams, Python-FastAPI-Intelligence-Services für rechenintensive ML-Workloads und eine Supabase-Sicherheits- und Datenschicht mit strikter Row Level Security. Ergebnis ist ein schneller und verlässlicher Financial-Intelligence-Cockpit für reale Workflows.",
     },
     techStack: [
       {
         label: { en: "Frontend", de: "Frontend" },
         items: [
-          { en: "Next.js and React for fast SaaS UI", de: "Next.js und React fuer eine schnelle SaaS-UI" },
+          { en: "Next.js and React for fast SaaS UI", de: "Next.js und React für eine schnelle SaaS-UI" },
           { en: "Tailwind CSS with premium glassmorphism visual system", de: "Tailwind CSS mit hochwertigem Glassmorphism-Designsystem" },
-          { en: "Recharts for liquidity and trajectory visualization", de: "Recharts fuer Liquiditaets- und Trajektorien-Visualisierung" },
+          { en: "Recharts for liquidity and trajectory visualization", de: "Recharts für Liquiditäts- und Trajektorien-Visualisierung" },
           { en: "PKR-first localization and production deployment on Vercel", de: "PKR-First-Lokalisierung und produktive Bereitstellung auf Vercel" }
         ]
       },
@@ -103,16 +103,16 @@ export const caseStudies: CaseStudy[] = [
         label: { en: "Backend and AI", de: "Backend und KI" },
         items: [
           { en: "Python and FastAPI services deployed on Railway", de: "Python- und FastAPI-Services auf Railway" },
-          { en: "K-Means clustering for mathematical risk tiers", de: "K-Means-Clustering fuer mathematische Risikostufen" },
-          { en: "LSTM models for 30, 60 and 90 day liquidity forecasting", de: "LSTM-Modelle fuer 30-, 60- und 90-Tage-Liquiditaetsprognosen" },
-          { en: "GAN simulation for macro-shock stress testing", de: "GAN-Simulation fuer Stresstests bei makrooekonomischen Schocks" }
+          { en: "K-Means clustering for mathematical risk tiers", de: "K-Means-Clustering für mathematische Risikostufen" },
+          { en: "LSTM models for 30, 60 and 90 day liquidity forecasting", de: "LSTM-Modelle für 30-, 60- und 90-Tage-Liquiditätsprognosen" },
+          { en: "GAN simulation for macro-shock stress testing", de: "GAN-Simulation für Stresstests bei makroökonomischen Schocks" }
         ]
       },
       {
         label: { en: "Data and Security", de: "Daten und Sicherheit" },
         items: [
           { en: "Supabase PostgreSQL as core transactional data grid", de: "Supabase PostgreSQL als zentrales transaktionales Datengrid" },
-          { en: "Strict Row Level Security for tenant-safe access", de: "Strikte Row Level Security fuer mandantensicheren Zugriff" },
+          { en: "Strict Row Level Security for tenant-safe access", de: "Strikte Row Level Security für mandantensicheren Zugriff" },
           { en: "Supabase Auth with production-safe magic link routing", de: "Supabase Auth mit produktionssicherem Magic-Link-Routing" }
         ]
       }
@@ -122,7 +122,7 @@ export const caseStudies: CaseStudy[] = [
         title: { en: "Phase 1: Foundation and UI Grid", de: "Phase 1: Fundament und UI-Grid" },
         description: {
           en: "Established relational data structures for clients and invoices, then delivered a premium operator UI with branded invoice generation and profile workflows.",
-          de: "Relationale Datenstrukturen fuer Kunden und Rechnungen aufgebaut und danach eine hochwertige Operator-UI mit gebrandeter Rechnungserstellung und Profil-Workflows geliefert."
+          de: "Relationale Datenstrukturen für Kunden und Rechnungen aufgebaut und danach eine hochwertige Operator-UI mit gebrandeter Rechnungserstellung und Profil-Workflows geliefert."
         }
       },
       {
@@ -136,14 +136,14 @@ export const caseStudies: CaseStudy[] = [
         title: { en: "Phase 3: System Debugging and Optimization", de: "Phase 3: System-Debugging und Optimierung" },
         description: {
           en: "Resolved schema transfer failures, chart rendering race conditions and static date logic by aligning payload contracts, forcing safe chart dimensions, and engineering a live time-sync circuit.",
-          de: "Schema-Uebertragungsfehler, Chart-Rendering-Race-Conditions und statische Datumslogik wurden geloest, indem Payload-Vertraege exakt ausgerichtet, sichere Chart-Dimensionen erzwungen und ein Live-Time-Sync-Circuit entwickelt wurden."
+          de: "Schema-Übertragungsfehler, Chart-Rendering-Race-Conditions und statische Datumslogik wurden gelöst, indem Payload-Verträge exakt ausgerichtet, sichere Chart-Dimensionen erzwungen und ein Live-Time-Sync-Circuit entwickelt wurden."
         }
       },
       {
         title: { en: "Phase 4: Production Readiness", de: "Phase 4: Produktionsreife" },
         description: {
           en: "Switched authentication redirects to production domain routing, added telemetry through Vercel Analytics and launched an in-app feedback loop wired directly to PostgreSQL.",
-          de: "Authentifizierungs-Redirects auf produktive Domain-Routen umgestellt, Telemetrie ueber Vercel Analytics integriert und eine In-App-Feedbackschleife direkt mit PostgreSQL live geschaltet."
+          de: "Authentifizierungs-Redirects auf produktive Domain-Routen umgestellt, Telemetrie über Vercel Analytics integriert und eine In-App-Feedbackschleife direkt mit PostgreSQL live geschaltet."
         }
       }
     ],
@@ -158,7 +158,7 @@ export const caseStudies: CaseStudy[] = [
       },
       {
         en: "Dynamic time-sync logic added to compute overdue status and payment-delay metrics against live dates.",
-        de: "Dynamische Time-Sync-Logik hinzugefuegt, um Overdue-Status und Payment-Delay-Metriken gegen Live-Daten zu berechnen."
+        de: "Dynamische Time-Sync-Logik hinzugefügt, um Overdü-Status und Payment-Delay-Metriken gegen Live-Daten zu berechnen."
       }
     ],
     roadmap: [
@@ -168,7 +168,7 @@ export const caseStudies: CaseStudy[] = [
       },
       {
         en: "Automate K-Means clustering with scheduled Supabase Edge Functions.",
-        de: "K-Means-Clustering ueber geplante Supabase-Edge-Functions automatisieren."
+        de: "K-Means-Clustering über geplante Supabase-Edge-Functions automatisieren."
       }
     ],
     relatedServices: [
@@ -204,12 +204,12 @@ export const caseStudies: CaseStudy[] = [
     title: { en: "Green Navigator", de: "Green Navigator" },
     subtitle: {
       en: "Carbon reporting, finally simple. Utility bills to audit-ready emissions insights in minutes.",
-      de: "Carbon Reporting endlich einfach. Von Versorgerrechnungen zu auditfaehigen Emissionsdaten in Minuten."
+      de: "Carbon Reporting endlich einfach. Von Versorgerrechnungen zu auditfähigen Emissionsdaten in Minuten."
     },
     category: { en: "Climate SaaS and Carbon Intelligence", de: "Climate SaaS und Carbon Intelligence" },
     summary: {
       en: "Green Navigator is live as a climate-focused SaaS platform that converts utility bills into compliance-ready emissions intelligence in minutes. Operations teams now move from unstructured documents to auditable carbon reporting workflows with speed, clarity and measurable confidence.",
-      de: "Green Navigator ist als climate-fokussierte SaaS-Plattform live und wandelt Versorgerrechnungen in Minuten in compliance-faehige Emissions-Insights um. Operations-Teams gelangen damit schnell von unstrukturierten Dokumenten zu auditierbaren Carbon-Reporting-Workflows mit klaren Kennzahlen."
+      de: "Green Navigator ist als climate-fokussierte SaaS-Plattform live und wandelt Versorgerrechnungen in Minuten in compliance-fähige Emissions-Insights um. Operations-Teams gelangen damit schnell von unstrukturierten Dokumenten zu auditierbaren Carbon-Reporting-Workflows mit klaren Kennzahlen."
     },
     keywords: {
       en: [
@@ -235,11 +235,11 @@ export const caseStudies: CaseStudy[] = [
     },
     challenge: {
       en: "Manual carbon accounting was too slow, too error-prone and too opaque for modern operations teams. They needed accurate regional estimation and audit-ready reporting without spreadsheet-heavy workflows.",
-      de: "Manuelles Carbon Accounting war fuer moderne Operations-Teams zu langsam, zu fehleranfaellig und zu intransparent. Benoetigt wurde eine Loesung mit regional korrekter Berechnung und auditfaehigem Reporting ohne Spreadsheet-Last."
+      de: "Manuelles Carbon Accounting war für moderne Operations-Teams zu langsam, zu fehleranfällig und zu intransparent. Benötigt wurde eine Lösung mit regional korrekter Berechnung und auditfähigem Reporting ohne Spreadsheet-Last."
     },
     solution: {
       en: "We delivered a production-grade full-stack SaaS product on Next.js with AI parsing and carbon-estimation APIs. The system combines onboarding context, document extraction, dashboard intelligence and compliance-oriented reporting UX into one workflow that teams can rely on daily.",
-      de: "Wir haben ein produktionsreifes Full-Stack-SaaS-Produkt mit Next.js sowie KI-Parsing- und Carbon-Berechnungs-APIs geliefert. Das System vereint Onboarding-Kontext, Dokumentenextraktion, Dashboard-Intelligence und compliance-orientierte Reporting-UX in einem Workflow, auf den Teams taeglich vertrauen."
+      de: "Wir haben ein produktionsreifes Full-Stack-SaaS-Produkt mit Next.js sowie KI-Parsing- und Carbon-Berechnungs-APIs geliefert. Das System vereint Onboarding-Kontext, Dokumentenextraktion, Dashboard-Intelligence und compliance-orientierte Reporting-UX in einem Workflow, auf den Teams täglich vertrauen."
     },
     techStack: [
       {
@@ -247,25 +247,25 @@ export const caseStudies: CaseStudy[] = [
         items: [
           { en: "Next.js App Router, React 19 and TypeScript", de: "Next.js App Router, React 19 und TypeScript" },
           { en: "Tailwind CSS v4, shadcn/ui and Radix UI", de: "Tailwind CSS v4, shadcn/ui und Radix UI" },
-          { en: "Framer Motion and Lucide icons for premium UX details", de: "Framer Motion und Lucide Icons fuer hochwertige UX-Details" },
-          { en: "Recharts dashboards for trend and source breakdown analysis", de: "Recharts-Dashboards fuer Trend- und Quellenanalyse" }
+          { en: "Framer Motion and Lucide icons for premium UX details", de: "Framer Motion und Lucide Icons für hochwertige UX-Details" },
+          { en: "Recharts dashboards for trend and source breakdown analysis", de: "Recharts-Dashboards für Trend- und Quellenanalyse" }
         ]
       },
       {
         label: { en: "Data and Intelligence", de: "Daten und Intelligence" },
         items: [
-          { en: "Gemini API for utility bill parsing via PDF and image intake", de: "Gemini API fuer Utility-Bill-Parsing per PDF- und Bild-Upload" },
-          { en: "Climatiq API for emissions estimation and non-PK fallback logic", de: "Climatiq API fuer Emissionsberechnung und Non-PK-Fallback-Logik" },
+          { en: "Gemini API for utility bill parsing via PDF and image intake", de: "Gemini API für Utility-Bill-Parsing per PDF- und Bild-Upload" },
+          { en: "Climatiq API for emissions estimation and non-PK fallback logic", de: "Climatiq API für Emissionsberechnung und Non-PK-Fallback-Logik" },
           { en: "Regional carbon-estimation logic including Pakistan-specific pathways", de: "Regionale Carbon-Berechnungslogik inklusive Pakistan-spezifischer Pfade" },
-          { en: "Zod and React Hook Form for robust validation pipelines", de: "Zod und React Hook Form fuer robuste Validierungspipelines" }
+          { en: "Zod and React Hook Form for robust validation pipelines", de: "Zod und React Hook Form für robuste Validierungspipelines" }
         ]
       },
       {
         label: { en: "Tooling and Delivery", de: "Tooling und Delivery" },
         items: [
           { en: "Vercel deployment and web analytics", de: "Vercel-Deployment und Web-Analytics" },
-          { en: "ESLint and PostCSS for engineering quality", de: "ESLint und PostCSS fuer Engineering-Qualitaet" },
-          { en: "Component-driven architecture for long-term maintainability", de: "Komponentenbasierte Architektur fuer langfristige Wartbarkeit" }
+          { en: "ESLint and PostCSS for engineering quality", de: "ESLint und PostCSS für Engineering-Qualität" },
+          { en: "Component-driven architecture for long-term maintainability", de: "Komponentenbasierte Architektur für langfristige Wartbarkeit" }
         ]
       }
     ],
@@ -281,21 +281,21 @@ export const caseStudies: CaseStudy[] = [
         title: { en: "Phase 2: Document-to-Data Pipeline", de: "Phase 2: Dokument-zu-Daten-Pipeline" },
         description: {
           en: "Implemented upload-to-intelligence flow where utility bills trigger parsing and emissions APIs, converting unstructured files into structured and reportable carbon signals.",
-          de: "Ein Upload-zu-Intelligence-Flow wurde umgesetzt, bei dem Versorgerrechnungen Parsing- und Emissions-APIs ausloesen und unstrukturierte Dateien in strukturierte, reportbare Carbon-Signale ueberfuehren."
+          de: "Ein Upload-zu-Intelligence-Flow wurde umgesetzt, bei dem Versorgerrechnungen Parsing- und Emissions-APIs auslösen und unstrukturierte Dateien in strukturierte, reportbare Carbon-Signale überführen."
         }
       },
       {
         title: { en: "Phase 3: Dashboard and Reporting UX", de: "Phase 3: Dashboard- und Reporting-UX" },
         description: {
           en: "Built interactive emissions dashboards with trends and source breakdowns, then shaped reporting surfaces designed for audit-readiness and compliance expansion.",
-          de: "Interaktive Emissions-Dashboards mit Trends und Source-Breakdowns wurden entwickelt und um Reporting-Flaechen ergaenzt, die auf Audit-Readiness und Compliance-Erweiterung ausgelegt sind."
+          de: "Interaktive Emissions-Dashboards mit Trends und Source-Breakdowns wurden entwickelt und um Reporting-Flächen ergänzt, die auf Audit-Readiness und Compliance-Erweiterung ausgelegt sind."
         }
       },
       {
         title: { en: "Phase 4: Operational Scaling Roadmap", de: "Phase 4: Skalierungs-Roadmap" },
         description: {
           en: "Prepared the system for upcoming auth hardening, persistent storage, Scope 3 expansion, exportable compliance templates, RBAC and production observability.",
-          de: "Das System wurde auf die naechsten Skalierungsschritte vorbereitet: Auth-Hardening, persistente Speicherung, Scope-3-Erweiterung, exportierbare Compliance-Templates, RBAC und produktive Observability."
+          de: "Das System wurde auf die nächsten Skalierungsschritte vorbereitet: Auth-Hardening, persistente Speicherung, Scope-3-Erweiterung, exportierbare Compliance-Templates, RBAC und produktive Observability."
         }
       }
     ],
@@ -306,11 +306,11 @@ export const caseStudies: CaseStudy[] = [
       },
       {
         en: "Designed region-aware estimation logic to handle Pakistan-specific and fallback pathways.",
-        de: "Eine regionsspezifische Berechnungslogik fuer Pakistan-spezifische und Fallback-Pfade wurde umgesetzt."
+        de: "Eine regionsspezifische Berechnungslogik für Pakistan-spezifische und Fallback-Pfade wurde umgesetzt."
       },
       {
         en: "Structured dashboard data and visualization layers for clear operational decision support.",
-        de: "Dashboard-Daten und Visualisierungsebenen wurden fuer klare operative Entscheidungsunterstuetzung strukturiert."
+        de: "Dashboard-Daten und Visualisierungsebenen wurden für klare operative Entscheidungsunterstützung strukturiert."
       }
     ],
     roadmap: [
@@ -320,7 +320,7 @@ export const caseStudies: CaseStudy[] = [
       },
       {
         en: "Supabase-backed storage for uploads and emissions history.",
-        de: "Supabase-basierte Speicherung fuer Uploads und Emissionshistorie."
+        de: "Supabase-basierte Speicherung für Uploads und Emissionshistorie."
       },
       {
         en: "Expanded Scope 3 calculators and exportable GHG/ISO compliance templates.",
@@ -337,7 +337,7 @@ export const caseStudies: CaseStudy[] = [
         title: { en: "Web Development", de: "Webentwicklung" },
         reason: {
           en: "Performance-first SaaS interfaces and SEO-ready product surfaces.",
-          de: "Performance-optimierte SaaS-Interfaces und SEO-faehige Produktoberflaechen."
+          de: "Performance-optimierte SaaS-Interfaces und SEO-fähige Produktoberflächen."
         }
       },
       {
@@ -345,7 +345,7 @@ export const caseStudies: CaseStudy[] = [
         title: { en: "App Development", de: "App-Entwicklung" },
         reason: {
           en: "End-to-end product architecture for scalable climate-focused software.",
-          de: "End-to-End-Produktarchitektur fuer skalierbare climate-fokussierte Software."
+          de: "End-to-End-Produktarchitektur für skalierbare climate-fokussierte Software."
         }
       },
       {
@@ -353,7 +353,7 @@ export const caseStudies: CaseStudy[] = [
         title: { en: "Workflow Automation", de: "Prozessautomatisierung" },
         reason: {
           en: "Automated intake, extraction and reporting workflows for operations teams.",
-          de: "Automatisierte Intake-, Extraktions- und Reporting-Workflows fuer Operations-Teams."
+          de: "Automatisierte Intake-, Extraktions- und Reporting-Workflows für Operations-Teams."
         }
       },
       {
@@ -361,7 +361,7 @@ export const caseStudies: CaseStudy[] = [
         title: { en: "AI Chatbots and Agents", de: "KI-Chatbots und Agenten" },
         reason: {
           en: "Practical AI integration patterns for parsing and data intelligence pipelines.",
-          de: "Praxiserprobte KI-Integrationsmuster fuer Parsing- und Daten-Intelligence-Pipelines."
+          de: "Praxiserprobte KI-Integrationsmuster für Parsing- und Daten-Intelligence-Pipelines."
         }
       }
     ]
@@ -372,12 +372,12 @@ export const caseStudies: CaseStudy[] = [
     title: { en: "VisaPath", de: "VisaPath" },
     subtitle: {
       en: "AI-powered visa strategy optimization for digital nomads, frequent travelers and expats.",
-      de: "KI-gestuetzte Visa-Strategieoptimierung fuer digitale Nomaden, Vielreisende und Expats."
+      de: "KI-gestützte Visa-Strategieoptimierung für digitale Nomaden, Vielreisende und Expats."
     },
     category: { en: "Travel Tech SaaS and Mobility Intelligence", de: "Travel-Tech-SaaS und Mobility Intelligence" },
     summary: {
       en: "VisaPath is live as a modern B2C SaaS platform helping users optimize global mobility decisions across citizenships. It combines access mapping, AI route optimization and embassy intelligence so travelers can plan smarter, reduce friction and move with confidence.",
-      de: "VisaPath ist als moderne B2C-SaaS-Plattform live und hilft Nutzern, globale Mobilitaetsentscheidungen ueber mehrere Staatsbuergerschaften hinweg zu optimieren. Die Loesung kombiniert Access-Mapping, KI-Routenoptimierung und Embassy-Intelligence, damit Reisen planbarer, schneller und sicherer werden."
+      de: "VisaPath ist als moderne B2C-SaaS-Plattform live und hilft Nutzern, globale Mobilitätsentscheidungen über mehrere Staatsbürgerschaften hinweg zu optimieren. Die Lösung kombiniert Access-Mapping, KI-Routenoptimierung und Embassy-Intelligence, damit Reisen planbarer, schneller und sicherer werden."
     },
     keywords: {
       en: [
@@ -403,7 +403,7 @@ export const caseStudies: CaseStudy[] = [
     },
     challenge: {
       en: "Users with one or more passports struggled to compare visa access, optimize multi-country plans and manage embassy logistics in a single reliable workflow.",
-      de: "Nutzer mit einer oder mehreren Staatsbuergerschaften hatten keinen verlaesslichen Workflow, um Visa-Zugang zu vergleichen, Multi-Country-Reisen zu optimieren und Embassy-Prozesse zentral zu steuern."
+      de: "Nutzer mit einer oder mehreren Staatsbürgerschaften hatten keinen verlässlichen Workflow, um Visa-Zugang zu vergleichen, Multi-Country-Reisen zu optimieren und Embassy-Prozesse zentral zu steuern."
     },
     solution: {
       en: "We built a full-stack travel intelligence SaaS with premium glassmorphism UX, Supabase-secured account architecture, and an AI engine that computes optimized routes with practical cost and transport guidance.",
@@ -413,9 +413,9 @@ export const caseStudies: CaseStudy[] = [
       {
         label: { en: "Frontend and Product Experience", de: "Frontend und Produkterlebnis" },
         items: [
-          { en: "Next.js App Router with SSR-ready SaaS architecture", de: "Next.js App Router mit SSR-faehiger SaaS-Architektur" },
-          { en: "Tailwind CSS, Radix UI and Framer Motion for premium UX", de: "Tailwind CSS, Radix UI und Framer Motion fuer hochwertige UX" },
-          { en: "MapTiler SDK for interactive global access and path maps", de: "MapTiler SDK fuer interaktive globale Access- und Pfadkarten" },
+          { en: "Next.js App Router with SSR-ready SaaS architecture", de: "Next.js App Router mit SSR-fähiger SaaS-Architektur" },
+          { en: "Tailwind CSS, Radix UI and Framer Motion for premium UX", de: "Tailwind CSS, Radix UI und Framer Motion für hochwertige UX" },
+          { en: "MapTiler SDK for interactive global access and path maps", de: "MapTiler SDK für interaktive globale Access- und Pfadkarten" },
           { en: "Lucide iconography and component-driven UI system", de: "Lucide-Iconografie und komponentengetriebenes UI-System" }
         ]
       },
@@ -424,15 +424,15 @@ export const caseStudies: CaseStudy[] = [
         items: [
           { en: "Supabase PostgreSQL with profiles and user_passports schema", de: "Supabase PostgreSQL mit profiles- und user_passports-Schema" },
           { en: "Strict Row Level Security isolating each user data scope", de: "Strikte Row Level Security zur sauberen Nutzer-Datenisolation" },
-          { en: "Production-safe Supabase auth across account flows", de: "Produktionssichere Supabase-Authentifizierung ueber alle Account-Flows" },
+          { en: "Production-safe Supabase auth across account flows", de: "Produktionssichere Supabase-Authentifizierung über alle Account-Flows" },
           { en: "Pro-tier gating with API-level edge rate-limiting rules", de: "Pro-Tier-Gating mit API-seitigen Edge-Rate-Limiting-Regeln" }
         ]
       },
       {
         label: { en: "AI and Optimization Engine", de: "KI- und Optimierungs-Engine" },
         items: [
-          { en: "Llama 3 via Groq API for route optimization logic", de: "Llama 3 via Groq API fuer die Routenoptimierungslogik" },
-          { en: "Constraint-aware itinerary generation for multi-country travel", de: "Constraint-basierte Itinerary-Generierung fuer Multi-Country-Reisen" },
+          { en: "Llama 3 via Groq API for route optimization logic", de: "Llama 3 via Groq API für die Routenoptimierungslogik" },
+          { en: "Constraint-aware itinerary generation for multi-country travel", de: "Constraint-basierte Itinerary-Generierung für Multi-Country-Reisen" },
           { en: "Integrated visa-cost, transport and route tradeoff outputs", de: "Integrierte Ausgabe von Visa-Kosten, Transportoptionen und Routen-Tradeoffs" }
         ]
       }
@@ -442,14 +442,14 @@ export const caseStudies: CaseStudy[] = [
         title: { en: "Phase 1: Core Platform and Identity Layer", de: "Phase 1: Kernplattform und Identity-Layer" },
         description: {
           en: "Built the secure account foundation with Supabase auth and user profile schemas, including support for multi-passport identity models.",
-          de: "Das sichere Account-Fundament wurde mit Supabase-Auth und User-Profile-Schemas aufgebaut, inklusive Support fuer Multi-Passport-Identitaetsmodelle."
+          de: "Das sichere Account-Fundament wurde mit Supabase-Auth und User-Profile-Schemas aufgebaut, inklusive Support für Multi-Passport-Identitätsmodelle."
         }
       },
       {
         title: { en: "Phase 2: Global Access Intelligence", de: "Phase 2: Global Access Intelligence" },
         description: {
           en: "Implemented interactive global access mapping that computes destination eligibility across up to multiple citizenship combinations.",
-          de: "Ein interaktives Global-Access-Mapping wurde umgesetzt, das Ziel-Land-Zugaenge ueber mehrere Staatsbuergerschafts-Kombinationen berechnet."
+          de: "Ein interaktives Global-Access-Mapping wurde umgesetzt, das Ziel-Land-Zugänge über mehrere Staatsbürgerschafts-Kombinationen berechnet."
         }
       },
       {
@@ -463,32 +463,32 @@ export const caseStudies: CaseStudy[] = [
         title: { en: "Phase 4: Monetization and Scale Controls", de: "Phase 4: Monetarisierung und Skalierungssteuerung" },
         description: {
           en: "Introduced subscription-aware feature gating and API protections so Pro and Team capabilities stay performant and secure under growth.",
-          de: "Subscription-basiertes Feature-Gating und API-Schutzmechanismen wurden eingefuehrt, damit Pro- und Team-Funktionen auch bei Wachstum performant und sicher bleiben."
+          de: "Subscription-basiertes Feature-Gating und API-Schutzmechanismen wurden eingeführt, damit Pro- und Team-Funktionen auch bei Wachstum performant und sicher bleiben."
         }
       }
     ],
     debuggingHighlights: [
       {
         en: "Hardened RLS policies to guarantee strict per-user row isolation for passports and profiles.",
-        de: "RLS-Policies wurden gehaertet, um eine strikte nutzerspezifische Zeilenisolation fuer Passdaten und Profile sicherzustellen."
+        de: "RLS-Policies wurden gehärtet, um eine strikte nutzerspezifische Zeilenisolation für Passdaten und Profile sicherzustellen."
       },
       {
         en: "Stabilized map and route rendering paths for smooth multi-destination visualization.",
-        de: "Map- und Routen-Rendering-Pfade wurden stabilisiert, um eine fluessige Multi-Destination-Visualisierung zu garantieren."
+        de: "Map- und Routen-Rendering-Pfade wurden stabilisiert, um eine flüssige Multi-Destination-Visualisierung zu garantieren."
       },
       {
         en: "Enforced API-level rate limiting and plan checks to protect premium optimization endpoints.",
-        de: "API-seitiges Rate-Limiting und Plan-Checks wurden konsequent durchgesetzt, um Premium-Optimierungsendpunkte zu schuetzen."
+        de: "API-seitiges Rate-Limiting und Plan-Checks wurden konsequent durchgesetzt, um Premium-Optimierungsendpunkte zu schützen."
       }
     ],
     roadmap: [
       {
         en: "Expand embassy intelligence with richer real-time appointment signals.",
-        de: "Embassy-Intelligence mit erweiterten Echtzeit-Signalen fuer Termine ausbauen."
+        de: "Embassy-Intelligence mit erweiterten Echtzeit-Signalen für Termine ausbauen."
       },
       {
         en: "Add collaborative trip planning workflows for team and family accounts.",
-        de: "Kollaborative Trip-Planning-Workflows fuer Team- und Familienaccounts erweitern."
+        de: "Kollaborative Trip-Planning-Workflows für Team- und Familienaccounts erweitern."
       }
     ],
     relatedServices: [
@@ -521,7 +521,7 @@ export const caseStudies: CaseStudy[] = [
         title: { en: "Workflow Automation", de: "Prozessautomatisierung" },
         reason: {
           en: "Automated logic for tiering, query controls and structured route generation pipelines.",
-          de: "Automatisierte Logik fuer Tiering, Query-Kontrolle und strukturierte Routen-Generierungspipelines."
+          de: "Automatisierte Logik für Tiering, Query-Kontrolle und strukturierte Routen-Generierungspipelines."
         }
       }
     ]
@@ -537,7 +537,7 @@ export const caseStudies: CaseStudy[] = [
     category: { en: "Security AI and Threat Intelligence", de: "Security AI und Threat Intelligence" },
     summary: {
       en: "Overwatch AI is live as a security-focused command center built to expose AI-powered scams across voice, image and text channels. It delivers multimodal threat intelligence with a cinematic product experience and actionable verdict dashboards teams can trust under pressure.",
-      de: "Overwatch AI ist als sicherheitsfokussiertes Command-Center live und erkennt KI-gestuetzte Betrugsversuche ueber Voice-, Bild- und Textkanaele. Die Plattform liefert multimodale Threat Intelligence mit cineastischer Produkt-UX und klaren Verdict-Dashboards fuer schnelle Entscheidungen unter Druck."
+      de: "Overwatch AI ist als sicherheitsfokussiertes Command-Center live und erkennt KI-gestützte Betrugsversuche über Voice-, Bild- und Textkanäle. Die Plattform liefert multimodale Threat Intelligence mit cineastischer Produkt-UX und klaren Verdict-Dashboards für schnelle Entscheidungen unter Druck."
     },
     keywords: {
       en: [
@@ -563,7 +563,7 @@ export const caseStudies: CaseStudy[] = [
     },
     challenge: {
       en: "Scam attempts increasingly combine synthetic voice, manipulated visuals and engineered text pressure. Security teams needed a single system that can classify multimodal threats fast and explain risk with operational clarity.",
-      de: "Betrugsversuche kombinieren zunehmend synthetische Stimmen, manipulierte Bilder und psychologischen Textdruck. Security-Teams brauchten ein zentrales System, das multimodale Bedrohungen schnell klassifiziert und Risiken operativ klar erklaert."
+      de: "Betrugsversuche kombinieren zunehmend synthetische Stimmen, manipulierte Bilder und psychologischen Textdruck. Security-Teams brauchten ein zentrales System, das multimodale Bedrohungen schnell klassifiziert und Risiken operativ klar erklärt."
     },
     solution: {
       en: "We built a Next.js command center with a real-time scan pipeline powered by Gemini 3.1 Flash. The platform ingests audio, screenshots, text and URLs, then returns strict JSON intelligence including threat levels, authenticity scores and manipulation-tactic evidence.",
@@ -574,7 +574,7 @@ export const caseStudies: CaseStudy[] = [
         label: { en: "Frontend and Experience", de: "Frontend und Experience" },
         items: [
           { en: "Next.js 14 and React command-center architecture", de: "Next.js-14- und React-Command-Center-Architektur" },
-          { en: "Tailwind CSS and Framer Motion for cinematic interaction design", de: "Tailwind CSS und Framer Motion fuer cineastisches Interaction Design" },
+          { en: "Tailwind CSS and Framer Motion for cinematic interaction design", de: "Tailwind CSS und Framer Motion für cineastisches Interaction Design" },
           { en: "State-driven UI flow: Idle, Scanning, Verdict", de: "State-gesteuerter UI-Flow: Idle, Scanning, Verdict" },
           { en: "Responsive glassmorphism styling with threat-color accents", de: "Responsive Glassmorphism-Styling mit bedrohungsbasierten Farbakzenten" }
         ]
@@ -584,15 +584,15 @@ export const caseStudies: CaseStudy[] = [
         items: [
           { en: "Gemini 3.1 Flash multimodal models via @google/generative-ai", de: "Gemini-3.1-Flash-Multimodalmodelle via @google/generative-ai" },
           { en: "Dynamic system prompt construction by media type", de: "Dynamische System-Prompt-Generierung je nach Medientyp" },
-          { en: "Strict JSON schema enforcement for reliable machine-readable verdicts", de: "Strikte JSON-Schema-Validierung fuer zuverlaessige maschinenlesbare Verdicts" },
+          { en: "Strict JSON schema enforcement for reliable machine-readable verdicts", de: "Strikte JSON-Schema-Validierung für zuverlässige maschinenlesbare Verdicts" },
           { en: "Threat level, authenticity scoring and tactic-level intelligence outputs", de: "Threat-Level-, Authenticity-Score- und Taktik-basierte Intelligence-Ausgabe" }
         ]
       },
       {
         label: { en: "Backend and Delivery", de: "Backend und Delivery" },
         items: [
-          { en: "Next.js serverless scan API for secure inference orchestration", de: "Next.js-Serverless-Scan-API fuer sichere Inference-Orchestrierung" },
-          { en: "Payload parsing for text, URLs and file uploads", de: "Payload-Verarbeitung fuer Text, URLs und Datei-Uploads" },
+          { en: "Next.js serverless scan API for secure inference orchestration", de: "Next.js-Serverless-Scan-API für sichere Inference-Orchestrierung" },
+          { en: "Payload parsing for text, URLs and file uploads", de: "Payload-Verarbeitung für Text, URLs und Datei-Uploads" },
           { en: "Production deployment with high-speed global delivery", de: "Produktive Bereitstellung mit schneller globaler Auslieferung" }
         ]
       }
@@ -602,53 +602,53 @@ export const caseStudies: CaseStudy[] = [
         title: { en: "Phase 1: Threat Intelligence Product Definition", de: "Phase 1: Threat-Intelligence-Produktdefinition" },
         description: {
           en: "Defined the command-center UX around rapid triage: from input ingestion to final verdict in a single guided interface.",
-          de: "Die Command-Center-UX wurde auf schnelle Triage ausgelegt: von der Dateneingabe bis zum finalen Verdict in einer gefuehrten Oberflaeche."
+          de: "Die Command-Center-UX wurde auf schnelle Triage ausgelegt: von der Dateneingabe bis zum finalen Verdict in einer geführten Oberfläche."
         }
       },
       {
         title: { en: "Phase 2: Multimodal Scan Pipeline", de: "Phase 2: Multimodale Scan-Pipeline" },
         description: {
           en: "Implemented the scan API to process voice notes, screenshots, text and URLs, then route each input through media-aware AI prompting paths.",
-          de: "Die Scan-API wurde implementiert, um Voice Notes, Screenshots, Text und URLs zu verarbeiten und jeden Input ueber medientyp-spezifische KI-Promptpfade zu analysieren."
+          de: "Die Scan-API wurde implementiert, um Voice Notes, Screenshots, Text und URLs zu verarbeiten und jeden Input über medientyp-spezifische KI-Promptpfade zu analysieren."
         }
       },
       {
         title: { en: "Phase 3: Structured Verdict Intelligence", de: "Phase 3: Strukturierte Verdict-Intelligence" },
         description: {
           en: "Added strict structured-response contracts so every analysis returns consistent fields for threat level, authenticity and manipulation techniques.",
-          de: "Strikte strukturierte Response-Vertraege wurden eingefuehrt, damit jede Analyse konsistente Felder fuer Threat-Level, Authentizitaet und Manipulationstechniken liefert."
+          de: "Strikte strukturierte Response-Verträge wurden eingeführt, damit jede Analyse konsistente Felder für Threat-Level, Authentizität und Manipulationstechniken liefert."
         }
       },
       {
-        title: { en: "Phase 4: Cinematic Operational Interface", de: "Phase 4: Cineastische Operative Oberflaeche" },
+        title: { en: "Phase 4: Cinematic Operational Interface", de: "Phase 4: Cineastische Operative Oberfläche" },
         description: {
           en: "Delivered a high-feedback interface with scanning animations, radar pulses and final verdict dashboards that improve confidence and speed during investigations.",
-          de: "Eine hochreaktive Oberflaeche mit Scanning-Animationen, Radar-Pulses und finalen Verdict-Dashboards wurde geliefert, um Sicherheit und Geschwindigkeit in Ermittlungsprozessen zu steigern."
+          de: "Eine hochreaktive Oberfläche mit Scanning-Animationen, Radar-Pulses und finalen Verdict-Dashboards wurde geliefert, um Sicherheit und Geschwindigkeit in Ermittlungsprozessen zu steigern."
         }
       }
     ],
     debuggingHighlights: [
       {
         en: "Stabilized multimodal payload handling to support mixed input types without scan interruptions.",
-        de: "Die multimodale Payload-Verarbeitung wurde stabilisiert, um gemischte Input-Typen ohne Scan-Unterbrechungen zu unterstuetzen."
+        de: "Die multimodale Payload-Verarbeitung wurde stabilisiert, um gemischte Input-Typen ohne Scan-Unterbrechungen zu unterstützen."
       },
       {
         en: "Hardened JSON schema validation to prevent malformed AI outputs from reaching the verdict UI.",
-        de: "Die JSON-Schema-Validierung wurde gehaertet, damit fehlerhafte KI-Ausgaben nicht in die Verdict-UI gelangen."
+        de: "Die JSON-Schema-Validierung wurde gehärtet, damit fehlerhafte KI-Ausgaben nicht in die Verdict-UI gelangen."
       },
       {
         en: "Optimized animated scanning states for responsive performance across desktop and mobile devices.",
-        de: "Die animierten Scanning-States wurden fuer eine responsive Performance auf Desktop- und Mobile-Geraeten optimiert."
+        de: "Die animierten Scanning-States wurden für eine responsive Performance auf Desktop- und Mobile-Geräten optimiert."
       }
     ],
     roadmap: [
       {
         en: "Expand threat taxonomy and intelligence memory for broader scam pattern coverage.",
-        de: "Die Threat-Taxonomie und Intelligence-Memory werden fuer breitere Scam-Pattern-Abdeckung erweitert."
+        de: "Die Threat-Taxonomie und Intelligence-Memory werden für breitere Scam-Pattern-Abdeckung erweitert."
       },
       {
         en: "Add investigator collaboration modes and historical case comparison workflows.",
-        de: "Kollaborative Investigator-Modi und historische Fallvergleichs-Workflows werden hinzugefuegt."
+        de: "Kollaborative Investigator-Modi und historische Fallvergleichs-Workflows werden hinzugefügt."
       }
     ],
     relatedServices: [
@@ -673,7 +673,7 @@ export const caseStudies: CaseStudy[] = [
         title: { en: "App Development", de: "App-Entwicklung" },
         reason: {
           en: "Scalable application architecture across UI state orchestration and API layers.",
-          de: "Skalierbare Applikationsarchitektur ueber UI-State-Orchestrierung und API-Schichten."
+          de: "Skalierbare Applikationsarchitektur über UI-State-Orchestrierung und API-Schichten."
         }
       },
       {
@@ -681,7 +681,7 @@ export const caseStudies: CaseStudy[] = [
         title: { en: "Workflow Automation", de: "Prozessautomatisierung" },
         reason: {
           en: "Automated scanning workflows for consistent threat triage and response handling.",
-          de: "Automatisierte Scanning-Workflows fuer konsistente Threat-Triage und Response-Handling."
+          de: "Automatisierte Scanning-Workflows für konsistente Threat-Triage und Response-Handling."
         }
       }
     ]

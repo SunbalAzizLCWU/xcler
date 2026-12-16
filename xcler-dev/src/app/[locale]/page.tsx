@@ -1,17 +1,18 @@
 import type { Metadata } from "next";
 import type { ComponentProps } from "react";
 import dynamic from "next/dynamic";
-import { getTranslations } from "next-intl/server";
+import { getTranslations, setRequestLocale } from "next-intl/server";
 import { Link } from "@/navigation";
 import { JsonLd } from "@/components/seo/JsonLd";
 import { SeoAnswerBlock } from "@/components/seo/SeoAnswerBlock";
+import { RegionLinks } from "@/components/geo/RegionLinks";
 import { buildPageLinkedDataGraph } from "@/lib/pageLinkedData";
 import { buildPageMetadata } from "@/lib/seoMeta";
 import { HeroSection } from "@/components/sections/HeroSection";
 import { LogoMarquee } from "@/components/sections/LogoMarquee";
 import { WorkSection } from "@/components/sections/WorkSection";
 import { ProcessSection } from "@/components/sections/ProcessSection";
-import { TeamSection } from "@/components/sections/TeamSection";
+import { PracticesSection } from "@/components/sections/PracticesSection";
 import { StatsSection } from "@/components/sections/StatsSection";
 
 const ServicesSection = dynamic(
@@ -54,18 +55,18 @@ export async function generateMetadata({
             "n8n automation agency",
             "Make.com agency",
             "workflow automation agency",
-            "web development agency Germany Berlin",
+            "Next.js development agency",
             "Shopify agency Germany",
           ]
         : [
             "KI-Automatisierungsagentur Deutschland",
             "KI Automatisierung Agentur",
-            "KI-Chatbot Agentur Berlin",
+            "KI-Chatbot Agentur",
             "KI Agenten Agentur",
             "n8n Agentur Deutschland",
             "Make.com Agentur",
             "Workflow Automatisierung Agentur",
-            "Webentwicklung Agentur Berlin",
+            "Webentwicklung Agentur",
             "Shopify Agentur Deutschland",
             "WordPress Agentur Deutschland",
           ],
@@ -78,6 +79,7 @@ export default async function HomePage({
   params: Promise<{ locale: string }>;
 }) {
   const { locale } = await params;
+  setRequestLocale(locale);
   const resolvedLocale = locale === "en" ? "en" : "de";
   const tHomeSeo = await getTranslations({ locale, namespace: "HomeSeo" });
   const tMeta = await getTranslations({ locale, namespace: "Metadata" });
@@ -98,7 +100,7 @@ export default async function HomePage({
   const answerHeading = getRaw(
     "answerHeading",
     resolvedLocale === "de"
-      ? "Was bietet XCLER fuer KI und Automatisierung?"
+      ? "Was bietet XCLER für KI und Automatisierung?"
       : "What does XCLER offer for AI and automation?"
   );
   const citablePassage = getRaw("citablePassage", tHomeSeo("intro"));
@@ -126,28 +128,28 @@ export default async function HomePage({
             citablePassage={citablePassage}
             listTitle={listTitle}
             listItems={listItems}
-            tableCaption={resolvedLocale === "de" ? "Fokusmaerkte" : "Focus markets"}
+            tableCaption={resolvedLocale === "de" ? "Fokusmärkte" : "Focus markets"}
             tableRows={[
               {
                 label: "DACH",
                 value:
                   resolvedLocale === "de"
-                    ? "Berlin, Muenchen, Hamburg, Frankfurt, Koeln, Stuttgart, Wien, Zuerich"
-                    : "Berlin, Munich, Hamburg, Frankfurt, Cologne, Stuttgart, Vienna, Zurich",
+                    ? "Berlin, München, Hamburg, Frankfurt, Köln, Stuttgart, Düsseldorf, Wien, Zürich"
+                    : "Berlin, Munich, Hamburg, Frankfurt, Cologne, Stuttgart, Düsseldorf, Vienna, Zurich",
               },
               {
                 label: resolvedLocale === "de" ? "Benelux" : "Benelux",
                 value:
                   resolvedLocale === "de"
-                    ? "Amsterdam, Rotterdam, Utrecht, Den Haag, Bruessel (remote)"
+                    ? "Amsterdam, Rotterdam, Utrecht, Den Haag, Brüssel (remote)"
                     : "Amsterdam, Rotterdam, Utrecht, The Hague, Brussels (remote)",
               },
               {
                 label: "US",
-                value: "California, Florida, Chicago (remote delivery)",
+                value: "Florida, California, New York, Texas, Illinois, Washington, Massachusetts (remote delivery)",
               },
               {
-                label: resolvedLocale === "de" ? "Prioritaet" : "Priority",
+                label: resolvedLocale === "de" ? "Priorität" : "Priority",
                 value:
                   resolvedLocale === "de"
                     ? "KI-Chatbots & Workflow-Automatisierung"
@@ -159,24 +161,26 @@ export default async function HomePage({
                 ? [
                     "3+ Jahre Erfahrung.",
                     "50+ gelieferte Projekte.",
-                    "98 Prozent Kundenzufriedenheit.",
+                    "Antwort innerhalb von 24 Stunden an Werktagen.",
                     "6 Branchen betreut.",
                   ]
                 : [
                     "3+ years experience.",
                     "50+ projects delivered.",
-                    "98 percent client satisfaction.",
+                    "Replies within 24 hours on business days.",
                     "6 industries served.",
                   ]
             }
             citationQuote={
               resolvedLocale === "de"
-                ? "Next.js Dokumentation beschreibt App Router und Performance-Muster fuer moderne Webplattformen."
+                ? "Next.js Dokumentation beschreibt App Router und Performance-Muster für moderne Webplattformen."
                 : "Next.js documentation describes App Router and performance patterns for modern web platforms."
             }
             citationHref="https://nextjs.org/docs"
             citationLabel="nextjs.org/docs"
           />
+
+          <RegionLinks locale={locale} />
 
           <div className="mb-6 mt-16 flex items-center gap-4">
             <div className="line-decoration" />
@@ -216,7 +220,7 @@ export default async function HomePage({
       <StatsSection />
       <WorkSection locale={locale} />
       <ProcessSection locale={locale} />
-      <TeamSection locale={locale} />
+      <PracticesSection locale={locale} />
       <TestimonialsSection />
       <FAQSection />
       <ContactSection />

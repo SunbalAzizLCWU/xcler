@@ -1,5 +1,5 @@
 import { createHmac, randomUUID, timingSafeEqual } from "node:crypto";
-import { getSessionSecret, useRemoteSupabaseRag } from "./env";
+import { getSessionSecret, isRemoteSupabaseRagEnabled } from "./env";
 import { isValidVisitorName, sanitizeUserText } from "./guardrails";
 import { getServiceSupabase } from "./supabase";
 
@@ -68,7 +68,7 @@ export async function createAssistantSession(input: {
     exp: Date.now() + SESSION_TTL_MS,
   };
 
-  if (useRemoteSupabaseRag()) {
+  if (isRemoteSupabaseRagEnabled()) {
     try {
       const supabase = getServiceSupabase();
       const { error } = await supabase.from("chat_sessions").insert({
@@ -101,7 +101,7 @@ export async function logChatTurn(input: {
   citations?: unknown;
   latencyMs?: number;
 }) {
-  if (!useRemoteSupabaseRag()) return;
+  if (!isRemoteSupabaseRagEnabled()) return;
   try {
     const supabase = getServiceSupabase();
     await supabase.from("chat_messages").insert({

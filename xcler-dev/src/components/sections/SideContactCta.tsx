@@ -20,7 +20,6 @@ export function SideContactCta({ locale, title, description, buttonLabel }: Side
         <p className="mt-3 text-sm leading-relaxed text-cream/65">{description}</p>
         <Link
           href="/contact"
-          locale={locale}
           aria-label={buttonLabel}
           className="btn-signal mt-5 px-5 py-2.5 text-sm"
         >
@@ -38,7 +37,6 @@ export function SideContactCta({ locale, title, description, buttonLabel }: Side
           <p className="relative mt-3 text-sm leading-relaxed text-cream/65">{description}</p>
           <Link
             href="/contact"
-            locale={locale}
             aria-label={buttonLabel}
             className="btn-signal relative mt-5 px-5 py-2.5 text-sm"
           >

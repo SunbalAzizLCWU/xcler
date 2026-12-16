@@ -1,5 +1,5 @@
 import type { Metadata } from "next";
-import { getTranslations } from "next-intl/server";
+import { getTranslations, setRequestLocale } from "next-intl/server";
 import { Link } from "@/navigation";
 import { getAllBlogMetas } from "@/lib/blog";
 import { buildPageMetadata } from "@/lib/seoMeta";
@@ -55,6 +55,7 @@ export default async function BlogPage({
   params: Promise<{ locale: string }>;
 }) {
   const { locale: localeParam } = await params;
+  setRequestLocale(localeParam);
   const locale = (localeParam === "en" ? "en" : "de") as Locale;
   const t = await getTranslations({ locale, namespace: "BlogPage" });
   const posts = getAllBlogMetas(locale);
@@ -84,7 +85,6 @@ export default async function BlogPage({
               <Link
                 key={post.id + post.slug}
                 href={{ pathname: "/blog/[slug]", params: { slug: post.slug } }}
-                locale={locale}
                 className="group block"
               >
                 <article className="panel panel-hover h-full overflow-hidden">

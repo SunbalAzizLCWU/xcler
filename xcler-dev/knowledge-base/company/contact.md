@@ -26,7 +26,7 @@ For quick questions about which service or package fits, XCLER recommends WhatsA
 
 ## Where XCLER works
 
-XCLER's primary market is Germany and the DACH region. XCLER also delivers remote projects for clients in the Netherlands, Belgium and the United States (California, Florida, Chicago). Delivery is remote; XCLER does not claim local offices in the markets it serves remotely.
+XCLER's primary market is Germany and the DACH region. XCLER also delivers remote projects for clients in the Netherlands, Belgium and the United States (California, Florida, Chicago). XCLER operates from Lahore, Pakistan. Delivery is remote; XCLER has no offices in Germany or the United States and does not claim local offices in the markets it serves.
 
 Legal provider details (imprint / Impressum) are published at https://xcler.dev/impressum. For legal or billing questions, refer visitors to that page or to hello@xcler.dev.
 

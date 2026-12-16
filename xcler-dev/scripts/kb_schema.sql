@@ -72,6 +72,14 @@ revoke all on table public.kb_chunks from anon, authenticated;
 revoke all on table public.chat_sessions from anon, authenticated;
 revoke all on table public.chat_messages from anon, authenticated;
 
+-- Newer Supabase projects no longer auto-grant table access to service_role for tables created in SQL.
+-- The server (ingest script + API routes) uses the service key, so grant it explicitly.
+grant usage on schema public to service_role;
+grant select, insert, update, delete on table
+  public.kb_documents, public.kb_chunks, public.chat_sessions, public.chat_messages
+  to service_role;
+grant usage, select on all sequences in schema public to service_role;
+
 create or replace function public.match_kb_chunks(
   query_embedding vector(1024),
   query_text text,

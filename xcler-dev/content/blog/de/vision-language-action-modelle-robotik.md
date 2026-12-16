@@ -5,11 +5,11 @@ slug_en: vision-language-action-models-robotics
 slug_de: vision-language-action-modelle-robotik
 title: "Vision-Language-Action-Modelle: Wie Foundation Models die Robotik verändern"
 excerpt: "VLA-Modelle verbinden Sehen, Sprachverständnis und Bewegungssteuerung in einer Policy. Warum sie enge Roboterfähigkeiten zunehmend übertreffen und was Hersteller vor einem Pilotprojekt wissen sollten."
-seoTitle: "Vision-Language-Action-Modelle (VLA) in der Robotik erklärt"
+seoTitle: "VLA-Modelle in der Robotik erklärt"
 seoDescription: "VLA-Modelle erklärt: Funktionsweise, warum sie enge RL-Policies bei Handhabung und Montage übertreffen, Grenzen, Sicherheit, Maschinenverordnung und Pilotplanung."
 publishedAt: "2026-09-17T09:00:00.000Z"
 updatedAt: "2026-09-23T09:00:00.000Z"
-author: Musharraf Aziz
+author: XCLER Redaktion
 cover: /blog/blog-vla-robotics-cover.webp
 coverAlt: "Vision-Language-Action-Robotik – Zweiarmroboter gesteuert durch Bild und Sprache"
 readingTime: 6

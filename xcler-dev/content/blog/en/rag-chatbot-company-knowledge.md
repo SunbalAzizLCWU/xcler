@@ -8,7 +8,7 @@ excerpt: "What retrieval-augmented generation is, how a RAG pipeline works step 
 seoTitle: "RAG Chatbot Explained: Build an AI on Company Knowledge"
 seoDescription: "RAG explained for businesses: pipeline, chunking, vector search, citations and the common mistakes when building a company knowledge chatbot."
 publishedAt: "2026-09-12T08:00:00.000Z"
-author: Musharraf Aziz
+author: XCLER Editorial Team
 cover: /blog/blog-rag-knowledge-chatbot-cover.webp
 coverAlt: "RAG chatbot turning company documents into cited AI answers"
 readingTime: 6

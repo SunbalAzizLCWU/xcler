@@ -33,19 +33,20 @@ export function AnimatedSection({
     return <div className={cn(className)}>{children}</div>;
   }
 
+  // Transform-only entrance: content is painted at full opacity straight from the server HTML.
+  // Starting from opacity 0 hid above-the-fold text (the LCP element) until hydration, which pushed
+  // mobile LCP to 4-5.5 s. A small slide-in keeps the motion without delaying first paint.
   return (
     <motion.div
       ref={ref}
       initial={{
-        opacity: 0,
         y: directions[direction].y,
         x: directions[direction].x,
       }}
       animate={
         isInView
-          ? { opacity: 1, y: 0, x: 0 }
+          ? { y: 0, x: 0 }
           : {
-              opacity: 0,
               y: directions[direction].y,
               x: directions[direction].x,
             }

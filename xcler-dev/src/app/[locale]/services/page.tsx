@@ -1,9 +1,10 @@
 import type { Metadata } from "next";
+import { PageGuide } from "@/components/sections/PageGuide";
 import type { ComponentProps } from "react";
-import { getTranslations } from "next-intl/server";
+import { getTranslations, setRequestLocale } from "next-intl/server";
 import { Link } from "@/navigation";
+import { RegionLinks } from "@/components/geo/RegionLinks";
 import { AnimatedSection } from "@/components/ui/AnimatedSection";
-import Image from "next/image";
 import { JsonLd } from "@/components/seo/JsonLd";
 import { getServiceCatalogSchema } from "@/lib/structuredData";
 import { buildPageLinkedDataGraph } from "@/lib/pageLinkedData";
@@ -19,16 +20,6 @@ type ServicesPageItem = {
 };
 
 type LocalizedHref = ComponentProps<typeof Link>["href"];
-
-const leadAvatars: Record<string, string> = {
-  "abeel mehr": "/team/abeel.webp",
-  "mehru seemab": "/team/mehru.webp",
-  "musharraf aziz": "/team/musharraf.webp",
-};
-
-function getLeadAvatar(name: string): string | null {
-  return leadAvatars[name.trim().toLowerCase()] ?? null;
-}
 
 export async function generateMetadata({
   params,
@@ -52,6 +43,7 @@ export default async function ServicesPage({
   params: Promise<{ locale: string }>;
 }) {
   const { locale } = await params;
+  setRequestLocale(locale);
   const resolvedLocale = locale === "en" ? "en" : "de";
   const t = await getTranslations({ locale, namespace: "ServicesPage" });
   const services = t.raw("services") as ServicesPageItem[];
@@ -130,20 +122,8 @@ export default async function ServicesPage({
                         ))}
                       </div>
                       <div className="mt-4 flex items-center gap-2">
-                        {getLeadAvatar(service.lead) ? (
-                          <div className="relative h-6 w-6 overflow-hidden rounded-full">
-                            <Image
-                              src={getLeadAvatar(service.lead)!}
-                              alt={service.lead}
-                              fill
-                              className="object-cover"
-                              sizes="24px"
-                            />
-                          </div>
-                        ) : (
-                          <div className="h-6 w-6 rounded-full bg-stone/20" />
-                        )}
-                        <span className="text-sm text-cream/45">
+                        <span className="h-2 w-2 shrink-0 bg-sage" aria-hidden="true" />
+                        <span className="text-sm text-cream/55">
                           {t("ledBy")} {service.lead}
                         </span>
                       </div>
@@ -172,6 +152,8 @@ export default async function ServicesPage({
             ))}
           </div>
 
+          <PageGuide page="services" locale={locale} />
+
           <AnimatedSection>
             <div className="mt-20 text-center">
               <p className="text-lg text-cream/55">
@@ -186,6 +168,7 @@ export default async function ServicesPage({
               </p>
             </div>
           </AnimatedSection>
+          <RegionLinks locale={locale} />
         </div>
       </section>
     </>

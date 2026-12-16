@@ -9,7 +9,7 @@ seoTitle: "Was kostet eine Shopify Agentur? Preise & ROI 2026"
 seoDescription: "Shopify Agentur Preise von 1.500 € bis 80.000 €+. Warum? Template vs. Custom und Headless, DSGVO, Integrationen, Zahlungsarten und ROI im DACH-Raum."
 publishedAt: "2026-04-17T07:42:00.000Z"
 updatedAt: "2026-09-23T09:00:00.000Z"
-author: Mehru Seemab
+author: XCLER Redaktion
 cover: /blog/shopify-agentur-preise-kosten-muenchen-cover.webp
 coverAlt: "Shopify Agentur Preise und Kosten 2026 – Enterprise-Shopify-Entwicklung in Deutschland"
 readingTime: 8

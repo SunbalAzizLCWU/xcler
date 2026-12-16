@@ -56,6 +56,9 @@ export function FAQSection() {
                     onClick={() => setOpenIndex(openIndex === i ? null : i)}
                     className="group flex w-full items-start justify-between py-6 text-left"
                     type="button"
+                    id={`faq-q-${i}`}
+                    aria-expanded={openIndex === i}
+                    aria-controls={`faq-a-${i}`}
                   >
                     <h3 className="pr-4 font-heading text-lg font-medium text-cream transition-colors group-hover:text-sage">
                       {faq.question}
@@ -68,6 +71,7 @@ export function FAQSection() {
                       viewBox="0 0 24 24"
                       stroke="currentColor"
                       strokeWidth={2}
+                      aria-hidden="true"
                     >
                       <path
                         strokeLinecap="round"
@@ -85,6 +89,9 @@ export function FAQSection() {
                         exit={{ height: 0, opacity: 0 }}
                         transition={{ duration: 0.3 }}
                         className="overflow-hidden"
+                        id={`faq-a-${i}`}
+                        role="region"
+                        aria-labelledby={`faq-q-${i}`}
                       >
                         <p className="pb-6 leading-relaxed text-cream/70">
                           {faq.answer}

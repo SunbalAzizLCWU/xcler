@@ -8,7 +8,7 @@ excerpt: "Was Retrieval-Augmented Generation ist, wie eine RAG-Pipeline Schritt 
 seoTitle: "RAG-Chatbot erklärt: KI-Assistent für Unternehmenswissen"
 seoDescription: "Retrieval-Augmented Generation (RAG) für Unternehmen erklärt: Pipeline, Chunking, Vektorsuche, Quellenangaben, Kosten und typische Fehler beim Wissens-Chatbot."
 publishedAt: "2026-09-12T08:00:00.000Z"
-author: Musharraf Aziz
+author: XCLER Redaktion
 cover: /blog/blog-rag-knowledge-chatbot-cover.webp
 coverAlt: "RAG-Chatbot macht Unternehmensdokumente zu KI-Antworten mit Quellenangabe"
 readingTime: 6

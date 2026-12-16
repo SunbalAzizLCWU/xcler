@@ -8,10 +8,9 @@ The blog is **not duplicated here**. The ingest script also reads `content/blog/
 
 | Folder | What goes in it |
 | --- | --- |
-| `company/` | Who XCLER is, contact, pricing, process, FAQ, team |
+| `company/` | Who XCLER is, contact, pricing, process, FAQ, engineering practices |
 | `services/` | One file per service page on xcler.dev |
 | `projects/` | XCLER case studies (AegisFlow, Green Navigator, VisaPath, Overwatch AI) |
-| `people/` | Public profiles of people connected to XCLER, taken from their own sites |
 | `blog/` | Index of all articles so the assistant can recommend the right one |
 | `assistant/` | **Not embedded.** Behaviour rules loaded into the system prompt |
 
@@ -52,11 +51,13 @@ tags: [ai automation, rag, n8n]
 | Task (queries) | `retrieval.query` |
 | Change detection | SHA-256 of file content; unchanged files are skipped on re-ingest |
 
+## Rules
+
+- **No individual people.** The website and assistant present XCLER as a company. Do not add profiles or names of team members; describe the engineering practices instead (`company/practices.md`).
+
 ## Facts to confirm before launch
 
 These are inconsistent across the website and the source sites. The knowledge base currently avoids stating them as fact:
 
-- **Location.** The website FAQ says XCLER is "based in Berlin". The imprint lists a provider address in 54664 Hosten (Rheinland-Pfalz) and a postal address in Lahore, Pakistan; the phone number is Pakistani; maziz.me says Musharraf Aziz works from Lahore. The knowledge base says "Germany and DACH are the primary market, delivery is remote" and points to `/impressum` for legal details.
-- **Roles of Sunbal Aziz and Anber Aziz.** Their profiles are included from their own sites, but neither is listed on the XCLER team page. Confirm how the assistant should describe their relationship to XCLER.
+- **Location (confirmed).** XCLER operates from Lahore, Pakistan, and delivers remotely; the website no longer says "based in Berlin". The imprint (`/impressum`) is unchanged and still lists a provider address in 54664 Hosten (Rheinland-Pfalz) plus the Lahore postal address; the owner decides whether to update it.
 - **Testimonials.** Names on the site are abbreviated (e.g. "Ahmed K."). They are included as published.
-- **Imprint email.** The imprint lists a personal Gmail address; the knowledge base uses `hello@xcler.dev` everywhere.

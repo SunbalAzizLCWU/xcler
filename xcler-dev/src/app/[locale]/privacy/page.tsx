@@ -1,5 +1,7 @@
+import { setRequestLocale } from "next-intl/server";
 import type { Metadata } from "next";
 import { getCanonicalPath, getLanguageAlternates } from "@/lib/canonical";
+import { clampDescription } from "@/lib/seoMeta";
 
 type Locale = "en" | "de";
 
@@ -63,10 +65,10 @@ const content = {
     updated: "Last updated: April 14, 2026"
   },
   de: {
-    title: "Datenschutzerklaerung",
+    title: "Datenschutzerklärung",
     eyebrow: "Rechtliches",
     intro:
-      "Diese Datenschutzerklaerung erklaert, wie XCLER personenbezogene Daten erhebt, verarbeitet, speichert und schuetzt, wenn Sie unsere Website und Leistungen nutzen.",
+      "Diese Datenschutzerklärung erklärt, wie XCLER personenbezogene Daten erhebt, verarbeitet, speichert und schützt, wenn Sie unsere Website und Leistungen nutzen.",
     sections: [
       {
         heading: "1. Verantwortliche Stelle",
@@ -75,47 +77,47 @@ const content = {
       {
         heading: "2. Welche Daten wir verarbeiten",
         body:
-          "Wir koennen folgende Datenkategorien verarbeiten: Kontaktdaten (Name, E-Mail, Telefon), projektbezogene Informationen aus Formularen, technische Daten (IP-Adresse, Browser-/Geraetedaten) sowie Analysedaten zur Verbesserung von Performance und Nutzererlebnis."
+          "Wir können folgende Datenkategorien verarbeiten: Kontaktdaten (Name, E-Mail, Telefon), projektbezogene Informationen aus Formularen, technische Daten (IP-Adresse, Browser-/Gerätedaten) sowie Analysedaten zur Verbesserung von Performance und Nutzererlebnis."
       },
       {
         heading: "3. Zwecke der Verarbeitung",
         body:
-          "Wir verarbeiten personenbezogene Daten, um Anfragen zu beantworten, angeforderte Leistungen bereitzustellen, Stabilitaet und Sicherheit der Website zu verbessern, Nutzungsverhalten zu analysieren und rechtliche Pflichten zu erfuellen."
+          "Wir verarbeiten personenbezogene Daten, um Anfragen zu beantworten, angeforderte Leistungen bereitzustellen, Stabilität und Sicherheit der Website zu verbessern, Nutzungsverhalten zu analysieren und rechtliche Pflichten zu erfüllen."
       },
       {
         heading: "4. Rechtsgrundlagen (DSGVO)",
         body:
-          "Je nach Kontext erfolgt die Verarbeitung auf einer oder mehreren Rechtsgrundlagen: Einwilligung (Art. 6 Abs. 1 lit. a DSGVO), Vertragserfuellung oder vorvertragliche Massnahmen (Art. 6 Abs. 1 lit. b DSGVO), rechtliche Verpflichtung (Art. 6 Abs. 1 lit. c DSGVO) sowie berechtigte Interessen (Art. 6 Abs. 1 lit. f DSGVO)."
+          "Je nach Kontext erfolgt die Verarbeitung auf einer oder mehreren Rechtsgrundlagen: Einwilligung (Art. 6 Abs. 1 lit. a DSGVO), Vertragserfüllung oder vorvertragliche Massnahmen (Art. 6 Abs. 1 lit. b DSGVO), rechtliche Verpflichtung (Art. 6 Abs. 1 lit. c DSGVO) sowie berechtigte Interessen (Art. 6 Abs. 1 lit. f DSGVO)."
       },
       {
         heading: "5. Speicherdauer",
         body:
-          "Wir speichern personenbezogene Daten nur so lange, wie es fuer die genannten Zwecke, vertragliche Anforderungen oder gesetzliche Aufbewahrungspflichten erforderlich ist."
+          "Wir speichern personenbezogene Daten nur so lange, wie es für die genannten Zwecke, vertragliche Anforderungen oder gesetzliche Aufbewahrungspflichten erforderlich ist."
       },
       {
         heading: "6. Weitergabe an Dritte",
         body:
-          "Wir setzen vertrauenswuerdige Auftragsverarbeiter ein (z. B. Hosting, Analytics, Kommunikation, Infrastruktur) unter geeigneten vertraglichen Schutzmassnahmen. Personenbezogene Daten werden nicht verkauft."
+          "Wir setzen vertrauenswürdige Auftragsverarbeiter ein (z. B. Hosting, Analytics, Kommunikation, Infrastruktur) unter geeigneten vertraglichen Schutzmassnahmen. Personenbezogene Daten werden nicht verkauft."
       },
       {
         heading: "7. Ihre Rechte",
         body:
-          "Sie haben je nach Rechtslage Rechte auf Auskunft, Berichtigung, Loeschung, Einschraenkung der Verarbeitung, Widerspruch, Datenuebertragbarkeit und Widerruf erteilter Einwilligungen. Zudem besteht ein Beschwerderecht bei einer Aufsichtsbehoerde."
+          "Sie haben je nach Rechtslage Rechte auf Auskunft, Berichtigung, Löschung, Einschränkung der Verarbeitung, Widerspruch, Datenübertragbarkeit und Widerruf erteilter Einwilligungen. Zudem besteht ein Beschwerderecht bei einer Aufsichtsbehörde."
       },
       {
         heading: "8. Datensicherheit",
         body:
-          "Wir treffen technische und organisatorische Massnahmen, um personenbezogene Daten vor unbefugtem Zugriff, Verlust, Missbrauch und Veraenderung zu schuetzen."
+          "Wir treffen technische und organisatorische Massnahmen, um personenbezogene Daten vor unbefugtem Zugriff, Verlust, Missbrauch und Veränderung zu schützen."
       },
       {
         heading: "9. Internationale Datentransfers",
         body:
-          "Sofern Daten ausserhalb Ihrer Rechtsordnung verarbeitet werden, setzen wir geeignete Garantien gemaess anwendbarem Datenschutzrecht ein."
+          "Sofern Daten ausserhalb Ihrer Rechtsordnung verarbeitet werden, setzen wir geeignete Garantien gemäß anwendbarem Datenschutzrecht ein."
       },
       {
         heading: "10. Kontakt",
         body:
-          "Bei Fragen zum Datenschutz oder zur Ausuebung Ihrer Rechte schreiben Sie an hello [at] xcler.dev."
+          "Bei Fragen zum Datenschutz oder zur Ausübung Ihrer Rechte schreiben Sie an hello [at] xcler.dev."
       }
     ],
     updated: "Stand: 14. April 2026"
@@ -132,8 +134,8 @@ export async function generateMetadata({
   const data = content[safeLocale];
 
   return {
-    title: `${data.title} | XCLER`,
-    description: data.intro,
+    title: data.title,
+    description: clampDescription(data.intro),
     robots: {
       index: false,
       follow: true,
@@ -155,6 +157,7 @@ export default async function PrivacyPage({
   params: Promise<{ locale: string }>;
 }) {
   const { locale } = await params;
+  setRequestLocale(locale);
   const safeLocale: Locale = locale === "en" ? "en" : "de";
   const data = content[safeLocale];
 

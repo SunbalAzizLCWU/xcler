@@ -8,7 +8,7 @@ excerpt: "Wissenschaftliche Agenten machen Paper interaktiv, Claude-Klasse-Syste
 seoTitle: "KI-Forschungsagenten für Wissenschaft und F&E (2026)"
 seoDescription: "KI-Forschungsagenten auf Paper und Labordaten mit Zitaten, Tool-Gates und Human Review — Muster für EU-F&E und Industrielabore."
 publishedAt: "2026-09-21T10:00:00.000Z"
-author: Musharraf Aziz
+author: XCLER Redaktion
 cover: /blog/blog-research-agents-cover.webp
 coverAlt: "Forschungspaper entfalten sich zu einem Agenten-Graphen"
 readingTime: 11

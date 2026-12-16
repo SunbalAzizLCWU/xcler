@@ -8,38 +8,82 @@ import { cn } from "@/lib/utils";
 
 const adminLinks = [
   { href: "/admin", label: "Dashboard", icon: "📊" },
-  { href: "/admin/projects", label: "Projects", icon: "🚀" },
-  { href: "/admin/team", label: "Team", icon: "👥" },
   { href: "/admin/blogs", label: "Blog Posts", icon: "✍️" },
-  { href: "/admin/leads", label: "Leads", icon: "📩" },
-  { href: "/admin/settings", label: "Settings", icon: "⚙️" },
 ];
+
+type AuthState = "checking" | "signed-out" | "signed-in" | "not-configured";
 
 export default function AdminLayout({
   children,
 }: {
   children: React.ReactNode;
 }) {
-  const [isAuthenticated, setIsAuthenticated] = useState(false);
+  const [auth, setAuth] = useState<AuthState>("checking");
   const [password, setPassword] = useState("");
+  const [error, setError] = useState("");
+  const [submitting, setSubmitting] = useState(false);
   const pathname = usePathname();
 
-  // Simple password auth (for now — upgrade later)
+  // Authentication is enforced on the server (HttpOnly session cookie checked by every admin API).
+  // This only asks the server whether the current browser is signed in.
   useEffect(() => {
-    const auth = sessionStorage.getItem("xcler-admin-auth");
-    if (auth === "true") setIsAuthenticated(true);
+    let cancelled = false;
+    fetch("/api/admin/session", { cache: "no-store" })
+      .then((res) => res.json())
+      .then((data: { configured?: boolean; authenticated?: boolean }) => {
+        if (cancelled) return;
+        if (!data.configured) setAuth("not-configured");
+        else setAuth(data.authenticated ? "signed-in" : "signed-out");
+      })
+      .catch(() => !cancelled && setAuth("signed-out"));
+    return () => {
+      cancelled = true;
+    };
   }, []);
 
-  const handleLogin = (e: React.FormEvent) => {
+  const handleLogin = async (e: React.FormEvent) => {
     e.preventDefault();
-    // Simple password — change this!
-    if (password === process.env.NEXT_PUBLIC_ADMIN_PASSWORD || password === "xcler2024!") {
-      setIsAuthenticated(true);
-      sessionStorage.setItem("xcler-admin-auth", "true");
+    setSubmitting(true);
+    setError("");
+    try {
+      const res = await fetch("/api/admin/session", {
+        method: "POST",
+        headers: { "Content-Type": "application/json" },
+        body: JSON.stringify({ password }),
+      });
+      if (res.ok) {
+        setPassword("");
+        setAuth("signed-in");
+      } else {
+        const data = (await res.json().catch(() => ({}))) as { error?: string };
+        setError(data.error || "Login failed");
+      }
+    } finally {
+      setSubmitting(false);
     }
   };
 
-  if (!isAuthenticated) {
+  const handleLogout = async () => {
+    await fetch("/api/admin/session", { method: "DELETE" }).catch(() => undefined);
+    setAuth("signed-out");
+  };
+
+  if (auth === "checking") {
+    return <div className="min-h-screen bg-cream dark:bg-charcoal" />;
+  }
+
+  if (auth === "not-configured") {
+    return (
+      <div className="min-h-screen flex items-center justify-center bg-cream dark:bg-charcoal p-6">
+        <p className="max-w-sm text-center text-sm text-richblack/70 dark:text-cream/70">
+          Admin access is disabled. Set the <code>ADMIN_PASSWORD</code> environment variable (at least 12
+          characters) on the server to enable it.
+        </p>
+      </div>
+    );
+  }
+
+  if (auth !== "signed-in") {
     return (
       <div className="min-h-screen flex items-center justify-center bg-cream dark:bg-charcoal p-6">
         <div className="w-full max-w-sm">
@@ -52,13 +96,17 @@ export default function AdminLayout({
               value={password}
               onChange={(e) => setPassword(e.target.value)}
               placeholder="Enter admin password"
+              autoComplete="current-password"
+              required
               className="w-full rounded-xl border border-stone/20 bg-transparent px-4 py-3 text-sm outline-none focus:border-terracotta"
             />
+            {error ? <p className="text-sm text-terracotta" role="alert">{error}</p> : null}
             <button
               type="submit"
+              disabled={submitting}
               className="w-full rounded-xl bg-terracotta py-3 text-white font-heading font-medium hover:bg-terracotta-dark transition-colors"
             >
-              Login
+              {submitting ? "Signing in…" : "Login"}
             </button>
           </form>
         </div>
@@ -91,13 +139,10 @@ export default function AdminLayout({
 
           <div className="mt-8 pt-4 border-t border-stone/10">
             <button
-              onClick={() => {
-                sessionStorage.removeItem("xcler-admin-auth");
-                setIsAuthenticated(false);
-              }}
+              onClick={handleLogout}
               className="text-sm text-richblack/40 dark:text-cream/40 hover:text-terracotta transition-colors"
             >
-              ← Back to site
+              Log out
             </button>
           </div>
         </aside>

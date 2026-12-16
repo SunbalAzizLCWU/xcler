@@ -8,7 +8,7 @@ excerpt: "Scientific agents that turn papers into interactive tools and Claude-c
 seoTitle: "AI Research Agents for Science and R&D (2026)"
 seoDescription: "Use AI research agents on papers and lab data with citations, tool gates and human review — a practical pattern for EU R&D and industry labs."
 publishedAt: "2026-09-21T10:00:00.000Z"
-author: Musharraf Aziz
+author: XCLER Editorial Team
 cover: /blog/blog-research-agents-cover.webp
 coverAlt: "Research papers unfolding into an agent graph on black"
 readingTime: 11

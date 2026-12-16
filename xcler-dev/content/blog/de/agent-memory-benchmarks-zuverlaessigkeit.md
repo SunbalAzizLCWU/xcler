@@ -8,7 +8,7 @@ excerpt: "Task-adaptives Memory, Business-Workflow-Benches und Warnungen vor Ove
 seoTitle: "Agent-Memory und Reliability-Benchmarks für Produktion"
 seoDescription: "Zuverlässige KI-Agenten mit Task-Memory, Business-Benchmarks, Evals und Harnesses ohne Overfit — Checkliste für Produktion 2026."
 publishedAt: "2026-09-23T10:00:00.000Z"
-author: Musharraf Aziz
+author: XCLER Redaktion
 cover: /blog/blog-agent-memory-cover.webp
 coverAlt: "Geschichtete Agent-Memory-Architektur in Sage und Terracotta"
 readingTime: 12

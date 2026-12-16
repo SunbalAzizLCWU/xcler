@@ -8,7 +8,7 @@ excerpt: "ChatGPT voice workflows, Gemini TTS, UiPath real-time voice agents and
 seoTitle: "Voice & Multimodal Workflow Automation in 2026"
 seoDescription: "Design voice and multimodal AI agents for support and ops: STT, TTS, tools, GDPR, cost per minute and when a human must take the call."
 publishedAt: "2026-09-23T08:00:00.000Z"
-author: Musharraf Aziz
+author: XCLER Editorial Team
 cover: /blog/blog-voice-multimodal-cover.webp
 coverAlt: "Sage voice waveform merging into a workflow graph on black"
 readingTime: 12

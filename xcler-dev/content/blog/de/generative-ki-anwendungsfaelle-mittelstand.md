@@ -8,7 +8,7 @@ excerpt: "Zwölf praxisnahe Einsatzfelder für generative KI in kleinen und mitt
 seoTitle: "Generative KI im Mittelstand: 12 Anwendungsfälle 2026"
 seoDescription: "Generative KI für KMU und Mittelstand: Angebote, Kundenservice, Produkttexte, Verträge, Recruiting und Reporting – mit Aufwand, Risiko und Nutzen je Einsatzfall."
 publishedAt: "2026-09-10T08:00:00.000Z"
-author: Mehru Seemab
+author: XCLER Redaktion
 cover: /blog/blog-genai-mittelstand-cover.webp
 coverAlt: "Anwendungsfälle für generative KI im Mittelstand"
 readingTime: 6

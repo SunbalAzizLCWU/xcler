@@ -8,7 +8,7 @@ excerpt: "New task-adaptive memory, business-workflow benches and warnings about
 seoTitle: "Agent Memory & Reliability Benchmarks for Production"
 seoDescription: "Build reliable AI agents with task memory, business-workflow benchmarks, evals and harnesses that do not overfit — a production checklist for 2026."
 publishedAt: "2026-09-23T10:00:00.000Z"
-author: Musharraf Aziz
+author: XCLER Editorial Team
 cover: /blog/blog-agent-memory-cover.webp
 coverAlt: "Layered agent memory architecture in sage and terracotta"
 readingTime: 12

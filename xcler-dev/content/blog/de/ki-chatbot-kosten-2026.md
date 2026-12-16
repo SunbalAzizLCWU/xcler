@@ -8,7 +8,7 @@ excerpt: "Realistische Preisspannen 2026 für KI-Chatbots im Unternehmen – vom
 seoTitle: "KI-Chatbot Kosten 2026: Preise, Stufen & laufende Kosten"
 seoDescription: "Was kostet ein KI-Chatbot für Unternehmen 2026? Preisstufen vom FAQ-Bot bis RAG + CRM, monatliche LLM- und Hostingkosten und DSGVO-konforme Budgetplanung."
 publishedAt: "2026-09-13T08:00:00.000Z"
-author: Musharraf Aziz
+author: XCLER Redaktion
 cover: /blog/blog-ai-chatbot-cost-cover.webp
 coverAlt: "KI-Chatbot Kosten 2026 – Preisstufen für Unternehmens-Chatbots"
 readingTime: 6

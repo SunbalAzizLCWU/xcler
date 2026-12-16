@@ -5,11 +5,11 @@ slug_en: autonomous-agentic-coding-harnesses
 slug_de: autonome-agentic-coding-harnesses
 title: "Agentic Coding Harnesses: How AI Now Writes, Tests and Fixes Its Own Code"
 excerpt: "Software tooling moved from autocomplete to test-driven agent loops that write code, run commands, read compiler errors and repair themselves. How they work and how to adopt them safely."
-seoTitle: "Agentic Coding Harnesses Explained: Beyond AI Autocomplete"
+seoTitle: "Agentic Coding Harnesses: Beyond AI Autocomplete"
 seoDescription: "How agentic coding harnesses work: write-run-test-repair loops, acceptance criteria, sandboxing, costs and a safe adoption plan for engineering teams."
 publishedAt: "2026-09-18T09:00:00.000Z"
 updatedAt: "2026-09-23T09:00:00.000Z"
-author: Abeel Mehr
+author: XCLER Editorial Team
 cover: /blog/blog-agentic-coding-cover.webp
 coverAlt: "Agentic coding harness loop — write code, run, test, repair"
 readingTime: 7

@@ -8,7 +8,7 @@ excerpt: "Berichte zu GPT-6 Sol/Luna und Claude Opus 5.5 ändern die Ökonomie h
 seoTitle: "GPT-6 & Claude Opus 5.5: Automatisierungskosten 2026"
 seoDescription: "Wie Preissenkungen bei GPT-6 Sol/Luna und Claude Opus 5.5 Agentenkosten, Retries und Evals ändern — und wann günstige Modelle in Produktion scheitern."
 publishedAt: "2026-09-24T08:00:00.000Z"
-author: Musharraf Aziz
+author: XCLER Redaktion
 cover: /blog/blog-model-cost-cuts-cover.webp
 coverAlt: "Fallende Automatisierungskosten als Kurven in Sage und Terracotta"
 readingTime: 11

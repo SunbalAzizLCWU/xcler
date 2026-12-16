@@ -1,6 +1,7 @@
 import type { Metadata } from "next";
-import { getTranslations } from "next-intl/server";
+import { getTranslations, setRequestLocale } from "next-intl/server";
 import { Link } from "@/navigation";
+import { RegionLinks } from "@/components/geo/RegionLinks";
 import { AnimatedSection } from "@/components/ui/AnimatedSection";
 import { JsonLd } from "@/components/seo/JsonLd";
 import { RelatedServices } from "@/components/seo/RelatedServices";
@@ -49,6 +50,7 @@ export default async function WordPressShopifyPage({
   params: Promise<{ locale: string }>;
 }) {
   const { locale } = await params;
+  setRequestLocale(locale);
   const resolvedLocale = locale === "en" ? "en" : "de";
   const t = await getTranslations({ locale, namespace: "ServicesHub" });
   const capabilities = t.raw("capabilities") as CapabilityItem[];
@@ -217,6 +219,7 @@ export default async function WordPressShopifyPage({
               />
             </div>
           </AnimatedSection>
+          <RegionLinks locale={locale} />
         </div>
       </section>
     </>

@@ -1,6 +1,6 @@
 # XCLER
 
-> Berlin-based AI automation agency for chatbots, agents, RAG systems, and Make.com / n8n workflow automation. Also ships Next.js web, apps, and Shopify / WordPress commerce when automation needs a product surface. Primary market: Germany / DACH. Also serves Benelux and remote US (California, Florida, Chicago).
+> AI automation agency operating remotely from Lahore, Pakistan, for chatbots, agents, RAG systems, and Make.com / n8n workflow automation. Also ships Next.js web, apps, and Shopify / WordPress commerce when automation needs a product surface. Primary market: Germany / DACH (Germany, Austria, Switzerland). Also serves Benelux and the United States remotely. XCLER has no offices in Germany, Austria, Switzerland or the United States; all delivery to the markets listed under "Regions" is remote.
 
 XCLER focuses ~80% on AI automation and ~20% on product surfaces. Contact: hello [at] xcler.dev · WhatsApp: https://wa.me/923154823517
 
@@ -20,10 +20,43 @@ XCLER focuses ~80% on AI automation and ~20% on product surfaces. Contact: hello
 - [Home](https://xcler.dev/): AI automation for chatbots, agents & workflows
 - [Services hub](https://xcler.dev/leistungen): Full service overview
 - [Work / Case studies](https://xcler.dev/projekte): Selected automation and product projects
-- [About](https://xcler.dev/ueber-uns): Team and positioning
+- [About](https://xcler.dev/ueber-uns): Positioning and the three practices (AI & Automation, Product Engineering, Commerce & CMS)
 - [Blog](https://xcler.dev/blog): AI, automation, and delivery articles
 - [Pricing](https://xcler.dev/preise): Engagement packages
 - [Contact](https://xcler.dev/kontakt): Start a discovery call
+
+## Regions (remote delivery, market-specific pages)
+
+- [KI-Agentur DACH (DE)](https://xcler.dev/ki-agentur): Hub for Germany, Austria and Switzerland
+- [AI agency DACH (EN)](https://xcler.dev/en/ai-agency-dach): English hub for international teams in DACH
+- [KI-Agentur Berlin](https://xcler.dev/ki-agentur/berlin): Local industries, use cases and DSGVO/revDSG context (German)
+- [KI-Agentur München](https://xcler.dev/ki-agentur/muenchen): Local industries, use cases and DSGVO/revDSG context (German)
+- [KI-Agentur Hamburg](https://xcler.dev/ki-agentur/hamburg): Local industries, use cases and DSGVO/revDSG context (German)
+- [KI-Agentur Frankfurt am Main](https://xcler.dev/ki-agentur/frankfurt): Local industries, use cases and DSGVO/revDSG context (German)
+- [KI-Agentur Köln](https://xcler.dev/ki-agentur/koeln): Local industries, use cases and DSGVO/revDSG context (German)
+- [KI-Agentur Stuttgart](https://xcler.dev/ki-agentur/stuttgart): Local industries, use cases and DSGVO/revDSG context (German)
+- [KI-Agentur Düsseldorf](https://xcler.dev/ki-agentur/duesseldorf): Local industries, use cases and DSGVO/revDSG context (German)
+- [KI-Agentur Wien](https://xcler.dev/ki-agentur/wien): Local industries, use cases and DSGVO/revDSG context (German)
+- [KI-Agentur Zürich](https://xcler.dev/ki-agentur/zuerich): Local industries, use cases and DSGVO/revDSG context (German)
+- [AI agency Berlin (EN)](https://xcler.dev/en/ai-agency/berlin): English version
+- [AI agency Munich (EN)](https://xcler.dev/en/ai-agency/muenchen): English version
+- [AI agency Zurich (EN)](https://xcler.dev/en/ai-agency/zuerich): English version
+- [AI automation for US companies](https://xcler.dev/en/ai-agency-usa): US hub (English only)
+- [Florida (state)](https://xcler.dev/en/ai-agency/florida): Industries, use cases and state privacy/AI rules
+- [Miami](https://xcler.dev/en/ai-agency/miami): Industries, use cases and state privacy/AI rules
+- [Tampa Bay](https://xcler.dev/en/ai-agency/tampa): Industries, use cases and state privacy/AI rules
+- [Orlando](https://xcler.dev/en/ai-agency/orlando): Industries, use cases and state privacy/AI rules
+- [Jacksonville](https://xcler.dev/en/ai-agency/jacksonville): Industries, use cases and state privacy/AI rules
+- [California (state)](https://xcler.dev/en/ai-agency/california): Industries, use cases and state privacy/AI rules
+- [Los Angeles](https://xcler.dev/en/ai-agency/los-angeles): Industries, use cases and state privacy/AI rules
+- [San Francisco Bay Area](https://xcler.dev/en/ai-agency/san-francisco): Industries, use cases and state privacy/AI rules
+- [San Diego](https://xcler.dev/en/ai-agency/san-diego): Industries, use cases and state privacy/AI rules
+- [San Jose](https://xcler.dev/en/ai-agency/san-jose): Industries, use cases and state privacy/AI rules
+- [New York](https://xcler.dev/en/ai-agency/new-york): Industries, use cases and state privacy/AI rules
+- [Austin, Texas](https://xcler.dev/en/ai-agency/austin): Industries, use cases and state privacy/AI rules
+- [Chicago](https://xcler.dev/en/ai-agency/chicago): Industries, use cases and state privacy/AI rules
+- [Seattle](https://xcler.dev/en/ai-agency/seattle): Industries, use cases and state privacy/AI rules
+- [Boston](https://xcler.dev/en/ai-agency/boston): Industries, use cases and state privacy/AI rules
 
 ## English
 
@@ -42,5 +75,5 @@ XCLER focuses ~80% on AI automation and ~20% on product surfaces. Contact: hello
 - [Impressum](https://xcler.dev/impressum): Legal imprint (noindex)
 - [Privacy / Datenschutz](https://xcler.dev/datenschutz): Privacy policy DE (noindex)
 - [Privacy (EN)](https://xcler.dev/en/privacy): Privacy policy EN (noindex)
-- [Cookies](https://xcler.dev/cookies): Cookie information
-- [AGB](https://xcler.dev/agb): Terms
+- [Cookies](https://xcler.dev/cookies): Cookie information (noindex)
+- [AGB](https://xcler.dev/agb): Terms (noindex)

@@ -48,7 +48,8 @@
     "sections": {
       "services": "Services",
       "company": "Company",
-      "legal": "Legal"
+      "legal": "Legal",
+      "regions": "Markets"
     },
     "links": {
       "services": {
@@ -73,6 +74,10 @@
         "privacy": "Privacy",
         "cookies": "Cookies",
         "terms": "Terms"
+      },
+      "regions": {
+        "hubDach": "Germany & DACH",
+        "hubUsa": "United States"
       }
     },
     "contact": {
@@ -83,11 +88,11 @@
   },
   "Metadata": {
     "siteTitle": "XCLER — AI Automation Agency | Chatbots, n8n & Make.com",
-    "siteDescription": "XCLER is an AI automation agency in Germany for AI chatbots, RAG agents, n8n and Make.com workflow automation, plus web development for DACH, Benelux and remote US teams.",
-    "pageTitle": "XCLER — AI Automation Agency Germany",
-    "pageDescription": "Hire an AI automation agency for chatbots, agents, n8n and Make.com workflows. XCLER also ships web and commerce for Germany, DACH, Benelux and remote US markets.",
+    "siteDescription": "XCLER is an AI automation agency for AI chatbots, RAG agents, n8n and Make.com workflow automation, plus web development for DACH, Benelux and remote US teams.",
+    "pageTitle": "XCLER – AI Automation Agency",
+    "pageDescription": "Hire an AI automation agency for chatbots, agents, n8n and Make.com workflows. XCLER also ships web and commerce for teams in the US, Europe and DACH.",
     "homeTitle": "AI Automation Agency for Chatbots, Agents & Workflows",
-    "homeDescription": "XCLER is an AI automation agency for chatbots, RAG agents and n8n / Make.com workflows across Germany, DACH and Benelux — plus web development when your product needs a surface."
+    "homeDescription": "AI automation agency for chatbots, RAG agents and n8n or Make.com workflows, plus web, app and commerce development. Remote delivery for US and European teams."
   },
   "home": {
     "heroTitle": "We build",
@@ -99,6 +104,7 @@
     "work": "Work",
     "about": "About",
     "blog": "Blog",
+    "regions": "Regions",
     "pricing": "Pricing",
     "contactBtn": "Let's Talk"
   },
@@ -146,11 +152,11 @@
     "eyebrow": "What we offer",
     "headingLine1": "Services we deliver",
     "headingLine2": "with clear business impact.",
-    "ledBy": "Led by",
+    "ledBy": "Delivered by",
     "learnMore": "Details",
     "service1": {
-      "title": "Web Development Agency Germany",
-      "description": "Performance-focused Next.js sites and platforms with strong Core Web Vitals and SEO — your web development agency in Berlin and DACH."
+      "title": "Next.js Web Development",
+      "description": "Performance-focused Next.js sites and platforms with strong Core Web Vitals and SEO — your web development partner for DACH and US teams."
     },
     "service2": {
       "title": "Custom SaaS & App Development",
@@ -166,7 +172,7 @@
     },
     "service5": {
       "title": "AI Automation Agency",
-      "description": "AI automation with RAG chatbots, AI agents and n8n/Make workflows — your AI automation agency in Germany."
+      "description": "AI automation with RAG chatbots, AI agents and n8n/Make workflows — your AI automation agency."
     }
   },
   "HomeSeo": {
@@ -193,19 +199,19 @@
       },
       "next": {
         "title": "Web Development Agency Germany",
-        "body": "High-performance web development agency delivery that presents your AI and automation systems to customers with strong Core Web Vitals — including Berlin-focused B2B builds.",
+        "body": "High-performance web development agency delivery that presents your AI and automation systems to customers with strong Core Web Vitals — for B2B teams across DACH and the US.",
         "href": "/services/web-development",
         "cta": "Explore Web Development"
       }
     },
-    "citablePassage": "XCLER is an AI automation agency focused on chatbots, RAG agents and workflow automation, then layers web development and commerce when a product surface is required. We engineer RAG systems with evaluation harnesses, connect Make.com and n8n scenarios to CRM and ops tools, and keep human escalation paths for sensitive cases. Our primary market is Germany and the DACH region from Berlin, Munich, Hamburg, Frankfurt and Cologne, and we deliver remotely for Amsterdam, Rotterdam, Utrecht, Brussels, California, Florida and Chicago without inventing fake local offices. Engagements start with clear scope, milestones and first-person ownership from discovery through production monitoring.",
+    "citablePassage": "XCLER is an AI automation agency focused on chatbots, RAG agents and workflow automation, then layers web development and commerce when a product surface is required. We engineer RAG systems with evaluation harnesses, connect Make.com and n8n scenarios to CRM and ops tools, and keep human escalation paths for sensitive cases. Our primary market is Germany and the DACH region, including Berlin, Munich, Hamburg, Frankfurt and Cologne. We work from Lahore, Pakistan, and deliver remotely, including for Amsterdam, Rotterdam, Utrecht, Brussels, California, Florida and Chicago without inventing fake local offices. Engagements start with clear scope, milestones and first-person ownership from discovery through production monitoring.",
     "answerHeading": "What does an AI automation agency like XCLER deliver?",
     "listTitle": "Automation-first services",
     "listItems": [
       "AI automation agency for AI automation in Germany",
       "AI chatbot agency with RAG, agents and evaluation",
       "n8n agency and Make.com agency for workflow automation",
-      "Web development agency Berlin when automation needs a surface",
+      "Web development when automation needs a surface",
       "Shopify agency Germany and WordPress agency Germany"
     ]
   },
@@ -286,40 +292,19 @@
       }
     }
   },
-  "Team": {
-    "eyebrow": "The Team",
-    "headingLine1": "Small team.",
-    "headingLine2": "Big output.",
-    "intro": "You work directly with the specialists building your product. No layers, no handoffs, no communication gap.",
-    "member1": {
-      "role": "Founder & AI Automation Engineer",
-      "expertise": "Workflow Automation • AI Agents • RAG Systems.",
-      "bio": "Designs automation systems that reduce manual operations and improve execution speed at scale."
-    },
-    "member2": {
-      "role": "Full Stack Engineer",
-      "expertise": "Web & App Development • API Architecture",
-      "bio": "Builds high-performance web and app products with maintainable architecture and production readiness."
-    },
-    "member3": {
-      "role": "CMS & Frontend Engineer",
-      "expertise": "WordPress • Shopify • E-commerce",
-      "bio": "Delivers conversion-focused CMS and commerce experiences with clear structure and long-term maintainability."
-    }
-  },
   "Testimonials": {
     "eyebrow": "Kind Words",
     "headingLine1": "Don’t take",
     "headingLine2": "our word for it.",
     "dotLabel": "Testimonial",
     "review1": {
-      "quote": "They delivered our e-commerce platform two weeks ahead of schedule. Revenue increased by 40% in the first month. Precision execution from day one.",
+      "quote": "They delivered our e-commerce platform two weeks ahead of schedule, and checkout has run smoothly since launch. Precise execution from day one.",
       "name": "Ahmed K.",
       "companyRole": "E-commerce Founder",
       "industry": "Retail"
     },
     "review2": {
-      "quote": "The automation system reduced more than 25 hours of manual work per week. What used to require three people now runs with reliable consistency.",
+      "quote": "The automation took hours of repetitive manual work off our team every week. Processes that used to need constant attention now run reliably.",
       "name": "Dr. Sarah M.",
       "companyRole": "Operations Director, Healthcare Clinic",
       "industry": "Healthcare"
@@ -331,7 +316,7 @@
       "industry": "Food & Beverage"
     },
     "review4": {
-      "quote": "Professional delivery, fast communication, and clear strategic thinking. Our new website increased enrollment inquiries by 60% within the first cycle.",
+      "quote": "Professional delivery, fast communication, and clear strategic thinking. Our new website brought noticeably more enrollment inquiries in the first intake cycle.",
       "name": "Fatima N.",
       "companyRole": "Director, Early Learning Academy",
       "industry": "Education"
@@ -354,7 +339,7 @@
     },
     "faq3": {
       "question": "Where does XCLER work geographically?",
-      "answer": "We are based in Berlin and primarily serve Germany and the DACH region. We also deliver remote projects for clients in California, Florida, and Chicago without claiming fake local storefronts."
+      "answer": "We operate from Lahore, Pakistan, and primarily serve Germany and the DACH region remotely, during Central European business hours. We also deliver remote projects for clients in California, Florida, and Chicago without claiming fake local storefronts."
     },
     "faq4": {
       "question": "What web and app stack do you use?",
@@ -377,7 +362,7 @@
     "button": "Send Message ->",
     "buttonLoading": "Sending...",
     "locationLabel": "Location",
-    "locationValue": "Serving Germany & EU"
+    "locationValue": "Lahore, Pakistan · remote for DACH, EU & US"
   },
   "ContactForm": {
     "successTitle": "Inquiry submitted successfully",
@@ -430,7 +415,7 @@
     "disputeBody": "[ADD INFORMATION ABOUT EU ODR PLATFORM AND CONSUMER DISPUTE RESOLUTION]."
   },
   "AGB": {
-    "metaTitle": "Terms | XCLER",
+    "metaTitle": "Terms",
     "eyebrow": "Legal",
     "title": "General Terms and Conditions",
     "intro": "[ADD INTRODUCTION FOR TERMS PAGE]",
@@ -448,7 +433,7 @@
     "finalBody": "[ADD FINAL PROVISIONS]"
   },
   "Cookies": {
-    "metaTitle": "Cookie Policy | XCLER",
+    "metaTitle": "Cookie Policy",
     "eyebrow": "Privacy",
     "title": "Cookie Policy",
     "intro": "[ADD INTRODUCTION FOR COOKIE POLICY]",
@@ -464,16 +449,118 @@
     "updatesBody": "[ADD NOTE ABOUT POLICY UPDATES]"
   },
   "AboutPage": {
-    "metaTitle": "About XCLER — AI Automation Agency Germany | Berlin",
-    "metaDescription": "XCLER is an AI automation agency from Berlin for AI chatbots, n8n, Make.com and web development. See how we serve DACH and remote US teams.",
-    "eyebrow": "About Us",
-    "heroTitleLine1": "AI automation agency",
-    "heroTitleLine2": "with Berlin engineering clarity.",
-    "mission": "Our mission: help ambitious B2B teams in Germany remove operational noise. As an AI automation agency we connect chatbots, RAG agents, n8n/Make.com workflows and web development so processes become more resilient, faster and scalable."
+    "metaTitle": "About XCLER – AI and Software Engineering",
+    "metaDescription": "About XCLER: how we work, our three practices (AI & Automation, Product Engineering, Commerce & CMS) and the markets we serve remotely in the US and Europe.",
+    "eyebrow": "About XCLER",
+    "heroTitleLine1": "AI and software engineering",
+    "heroTitleLine2": "for companies built to scale.",
+    "mission": "XCLER helps ambitious B2B companies remove operational friction. We connect AI chatbots, RAG agents, n8n and Make.com workflows with fast web platforms and commerce systems, so processes become faster, more reliable and ready to scale.",
+    "ctaPrimary": "Start a project",
+    "ctaSecondary": "View our work",
+    "factsHeading": "XCLER at a glance",
+    "facts": [
+      {
+        "label": "Focus",
+        "value": "AI automation, chatbots & agents"
+      },
+      {
+        "label": "Markets",
+        "value": "Germany, DACH, Benelux & US"
+      },
+      {
+        "label": "Languages",
+        "value": "German & English"
+      },
+      {
+        "label": "Delivery",
+        "value": "Remote, CET-aligned hours"
+      },
+      {
+        "label": "Engagements",
+        "value": "Projects, retainers & dedicated teams"
+      },
+      {
+        "label": "Compliance",
+        "value": "GDPR-ready by design"
+      }
+    ],
+    "missionHeading": "Why companies choose XCLER",
+    "missionPoints": [
+      {
+        "title": "Automation first, not technology for its own sake",
+        "description": "We start from the process and the business case. Every chatbot, agent or workflow we build is tied to measurable time saved, faster response or more revenue."
+      },
+      {
+        "title": "One partner from AI to product surface",
+        "description": "AI systems rarely live alone. Because we also build web platforms, apps and shops, the automation and the interface your customers use are designed together."
+      },
+      {
+        "title": "Built for European requirements",
+        "description": "Data protection, EU hosting and clean documentation are part of the architecture from day one, not an afterthought before go-live."
+      }
+    ],
+    "valuesEyebrow": "Principles",
+    "valuesHeading": "How we work",
+    "values": [
+      {
+        "title": "Clarity",
+        "description": "Direct, realistic communication. If a project takes four weeks, we say four weeks, not two to win the deal."
+      },
+      {
+        "title": "Business focus",
+        "description": "Your goals drive every technical decision. We do not build what is trendy, we build what performs."
+      },
+      {
+        "title": "Senior, lean delivery",
+        "description": "Lean teams of experienced engineers mean fewer handoffs, faster delivery and clear ownership."
+      },
+      {
+        "title": "Long-term partnership",
+        "description": "Our work does not end at launch. We monitor, optimise and extend what we build as your business grows."
+      }
+    ],
+    "industriesHeading": "Industries we build for",
+    "industriesIntro": "Our automation and engineering patterns transfer across sectors. These are the teams we work with most often.",
+    "industries": [
+      "E-commerce & retail",
+      "SaaS & technology",
+      "Professional services",
+      "Real estate",
+      "Logistics & operations",
+      "Education & training",
+      "Health & wellness",
+      "Agencies & marketing"
+    ],
+    "faqHeading": "Frequently asked questions about XCLER",
+    "faq": [
+      {
+        "question": "What does XCLER do?",
+        "answer": "XCLER is an AI automation and software engineering agency. We build AI chatbots, RAG assistants, AI agents and n8n / Make.com workflow automation, plus the Next.js websites, apps and Shopify or WordPress shops those systems connect to."
+      },
+      {
+        "question": "Which regions does XCLER work with?",
+        "answer": "Our primary market is Germany and the wider DACH region. We also work with companies in the Netherlands, Belgium and the United States. All projects are delivered remotely in German or English."
+      },
+      {
+        "question": "How does a project with XCLER start?",
+        "answer": "Every project starts with a free discovery call. We map your process, agree on a measurable goal and send a fixed-scope proposal with timeline and price before any work begins."
+      },
+      {
+        "question": "Is XCLER GDPR-compliant?",
+        "answer": "Yes. We design systems with data minimisation, EU hosting options and data processing agreements, and we document data flows so your legal and IT teams can review them."
+      },
+      {
+        "question": "Can XCLER work alongside our in-house team?",
+        "answer": "Yes. We regularly extend in-house teams, take over a defined workstream or hand projects over with documentation and training once they are live."
+      }
+    ],
+    "ctaHeading": "Ready to automate your next process?",
+    "ctaDescription": "Tell us what slows your team down. We will reply within one business day with a clear next step.",
+    "ctaButton": "Book a discovery call"
   },
   "ContactPage": {
-    "metaTitle": "Contact — AI Automation Agency & n8n/Make Project Kickoff | XCLER",
-    "metaDescription": "Contact XCLER as your AI automation agency for chatbots, n8n, Make.com or web development agency projects across Germany, DACH and remote US.",
+    "metaTitle": "Contact – Start Your Project",
+    "metaDescription": "Start your project: describe the process or product you have in mind, whether a chatbot, an n8n or Make.com workflow, a website or a store. Replies usually within 24 hours.",
     "eyebrow": "Contact",
     "headingLine1": "Start your AI or",
     "headingLine2": "automation project.",
@@ -485,8 +572,8 @@
     "responseTime": "We respond within 24 hours on business days."
   },
   "BlogPage": {
-    "metaTitle": "Blog — AI Automation, n8n, Make.com & Web Development | XCLER",
-    "metaDescription": "Practical insights on AI automation, AI chatbots, n8n, Make.com and web development agency topics for B2B teams in Germany and DACH.",
+    "metaTitle": "Blog – AI Automation, n8n, Make.com & Web",
+    "metaDescription": "Practical guides on AI automation, AI chatbots, n8n, Make.com and web development for B2B teams.",
     "title": "AI automation and web — explained clearly.",
     "eyebrow": "Insights",
     "headingLine1": "AI automation",
@@ -499,14 +586,14 @@
     "imageFallback": "No Preview"
   },
   "ServicesPage": {
-    "metaTitle": "Services — AI Automation Agency, n8n, Make.com, Web | XCLER",
-    "metaDescription": "AI chatbot agency, n8n and Make.com automation agency, web development agency Germany, plus Shopify and WordPress. Explore XCLER services for DACH and remote US.",
+    "metaTitle": "Services – AI, Automation, Web & Shopify",
+    "metaDescription": "AI chatbots, n8n and Make.com automation, web and app development, Shopify and WordPress: XCLER's services for teams in the US, Europe and DACH.",
     "eyebrow": "Our Services",
-    "headingLine1": "AI automation agency first.",
+    "headingLine1": "AI and automation first.",
     "headingLine2": "Web and commerce when needed.",
     "description": "Hire XCLER as your AI automation agency for AI automation, chatbots, n8n and Make.com — plus web development agency delivery and commerce when the product needs a surface.",
     "technologiesLabel": "Technologies",
-    "ledBy": "Led by",
+    "ledBy": "Delivered by",
     "ctaPrefix": "Not sure which service fits your goals?",
     "ctaLink": "Message us on WhatsApp",
     "ctaSuffix": "and we will map the right path with you in minutes.",
@@ -523,12 +610,12 @@
           "Make.com"
         ],
         "href": "/services/ai-automation",
-        "lead": "Musharraf Aziz"
+        "lead": "AI & Automation Practice"
       },
       {
         "number": "02",
         "title": "AI Chatbot Agency",
-        "description": "RAG chatbots, AI agents and AI call assistants for support and sales — your AI chatbot agency in Germany.",
+        "description": "RAG chatbots, AI agents and AI call assistants for support and sales — your AI chatbot agency.",
         "tech": [
           "RAG",
           "LLMs",
@@ -537,7 +624,7 @@
           "Vector DBs"
         ],
         "href": "/services/ai-chatbots-agents",
-        "lead": "Musharraf Aziz"
+        "lead": "AI & Automation Practice"
       },
       {
         "number": "03",
@@ -551,12 +638,12 @@
           "APIs"
         ],
         "href": "/services/workflow-automation",
-        "lead": "Musharraf Aziz"
+        "lead": "AI & Automation Practice"
       },
       {
         "number": "04",
         "title": "Web Development Agency Germany",
-        "description": "Next.js platforms with SEO and conversion — web development agency Berlin and DACH.",
+        "description": "Next.js platforms with SEO and conversion — web development for DACH and US teams.",
         "tech": [
           "Next.js",
           "React",
@@ -565,7 +652,7 @@
           "CWV"
         ],
         "href": "/services/web-development",
-        "lead": "Abeel Mehr"
+        "lead": "Product Engineering Practice"
       },
       {
         "number": "05",
@@ -579,13 +666,13 @@
           "SEO"
         ],
         "href": "/services/wordpress-shopify",
-        "lead": "Mehru Seemab"
+        "lead": "Commerce & CMS Practice"
       }
     ]
   },
   "WorkPage": {
-    "metaTitle": "Work — AI Automation, n8n, Make.com & Web Case Studies | XCLER",
-    "metaDescription": "Selected XCLER projects: AI systems, n8n/Make workflow automation and web development with measurable business outcomes for DACH teams.",
+    "metaTitle": "Work – AI, Automation & Web Case Studies",
+    "metaDescription": "Selected XCLER projects: AI systems, n8n and Make.com workflow automation and web development, with the problem, approach and stack of each build.",
     "eyebrow": "Our Work",
     "headingLine1": "AI, automation",
     "headingLine2": "and web — shipped.",
@@ -651,16 +738,16 @@
     ]
   },
   "ServiceWebDevelopmentPage": {
-    "metaTitle": "Web Development Agency Germany | Berlin Next.js & B2B Web | XCLER",
-    "metaDescription": "Web development agency Germany for custom websites and web apps. XCLER builds Next.js platforms for B2B growth in Berlin, DACH and remote US markets.",
+    "metaTitle": "Next.js Development Agency for B2B Websites",
+    "metaDescription": "Next.js development agency for fast B2B websites and web apps: SEO-ready architecture, strong Core Web Vitals and CMS or commerce integrations, delivered remotely.",
     "backToServices": "All Services",
     "serviceLabel": "Service / 01",
     "headingLine1": "Web development",
     "headingLine2": "agency Germany.",
-    "intro": "As a web development agency in Germany, we build custom websites and web applications that load fast, rank, and convert — especially for Berlin and DACH B2B teams.",
+    "intro": "As a web development agency, we build custom websites and web applications that load fast, rank, and convert — especially for B2B teams in DACH and the US.",
     "hero": {
-      "h1": "Web development agency Berlin & Germany for B2B growth",
-      "h2": "Next.js web platforms where organic visibility, conversion and reliability work as one system — from Berlin across DACH",
+      "h1": "Next.js development agency for B2B growth",
+      "h2": "Next.js web platforms where organic visibility, conversion and reliability work as one system — for teams across DACH and the US",
       "paragraph": "Our web development agency delivery is not template assembly. We combine Next.js architecture, API data flows, clean information design and measurable conversion paths so marketing, sales and operations scale on one technical foundation."
     },
     "seoIntro": "Many business websites lose rankings not because content is weak, but because technical execution is inconsistent. When rendering strategy, navigation, internal linking, structured data, and performance are misaligned, crawl efficiency and lead quality decline at the same time. We solve this with architecture-first implementation: component systems, stable URL strategy, semantic markup, controlled publishing models, and release governance that protects search visibility over time.\n\nFor the German B2B market, visual polish alone is not enough. Teams need predictable load performance, reliable analytics, clear conversion journeys, and a CMS model that can be operated without engineering bottlenecks. We design web platforms where Core Web Vitals, technical SEO, and revenue goals reinforce each other, so your site performs after launch, during campaigns, and as content complexity grows.",
@@ -742,15 +829,15 @@
     ]
   },
   "ServiceAppDevelopmentPage": {
-    "metaTitle": "App Development Germany | Mobile & Web Apps | XCLER",
-    "metaDescription": "Cross-platform app development, web app engineering, MVP delivery, and API architecture for ambitious teams in Germany and the EU.",
+    "metaTitle": "App Development Company: Web, Mobile & SaaS",
+    "metaDescription": "Cross-platform app development, web app engineering, MVP delivery and API architecture for ambitious teams in the US and Europe.",
     "backToServices": "All Services",
     "serviceLabel": "Service / 02",
     "headingLine1": "App",
     "headingLine2": "Development.",
     "intro": "From concept to launch, we build mobile and web applications with clean architecture, production-ready quality, and clear product direction.",
     "hero": {
-      "h1": "App Development Germany for Scalable Digital Products",
+      "h1": "App development for scalable digital products",
       "h2": "We build mobile and web applications where product strategy, technical resilience, and measurable user impact align",
       "paragraph": "App projects rarely fail because features are missing; they fail because architecture is unclear. We design domain models, API contracts, release governance, and runtime observability early so products can scale without structural rewrites."
     },
@@ -823,8 +910,8 @@
     ]
   },
   "ServiceWordpressShopifyPage": {
-    "metaTitle": "WordPress and Shopify Agency Germany | Platform Strategy | XCLER",
-    "metaDescription": "When WordPress, when Shopify? Technical hub for B2B in Germany: architecture, performance, security and scale.",
+    "metaTitle": "WordPress and Shopify Agency: Platform Strategy",
+    "metaDescription": "When WordPress, when Shopify? A technical guide for B2B teams: architecture, performance, security and scale, with automation built in.",
     "backToServices": "All Services",
     "serviceLabel": "Service / 03",
     "headingLine1": "WordPress &",
@@ -908,8 +995,8 @@
     ]
   },
   "ServicesHub": {
-    "metaTitle": "Shopify & WordPress Agency Germany | E-Commerce & CMS | XCLER",
-    "metaDescription": "Shopify agency Germany and WordPress agency Germany for B2B commerce. XCLER builds conversion-ready storefronts that connect to AI and workflow automation.",
+    "metaTitle": "Shopify & WordPress Agency for B2B Commerce",
+    "metaDescription": "Shopify and WordPress agency for B2B commerce. XCLER builds conversion-ready storefronts that connect to AI and workflow automation.",
     "backToServices": "All Services",
     "serviceLabel": "Service Hub / 03",
     "headingLine1": "Shopify & WordPress",
@@ -962,18 +1049,18 @@
       },
       {
         "question": "Do you work as a Shopify and WordPress agency across Germany?",
-        "answer": "Yes. Our primary market is Germany and DACH with a Berlin base. We deliver remotely for teams across DACH and selected US markets."
+        "answer": "Yes. Our primary market is Germany and DACH; we work from Lahore, Pakistan. We deliver remotely for teams across DACH and selected US markets."
       }
     ]
   },
   "ServiceWordpressDevelopmentPage": {
-    "metaTitle": "WordPress Agency Germany | Custom WordPress & WooCommerce | XCLER",
+    "metaTitle": "WordPress Agency Germany: Custom WP & WooCommerce",
     "metaDescription": "WordPress agency Germany for custom WordPress, WooCommerce and SEO-ready CMS builds. XCLER delivers high-performance WordPress development for DACH teams.",
     "backToHub": "Back to E-Commerce & CMS Hub",
     "serviceLabel": "Service / WordPress",
     "headingLine1": "WordPress agency",
     "headingLine2": "Germany.",
-    "intro": "As a WordPress agency in Germany, we design and build custom WordPress systems that are fast, secure, SEO-ready and easy for your team to manage.",
+    "intro": "As a WordPress agency for the German market, we design and build custom WordPress systems that are fast, secure, SEO-ready and easy for your team to manage.",
     "capabilities": [
       {
         "title": "Custom WordPress Builds",
@@ -997,13 +1084,13 @@
     "ctaButton": "Start Your Project ->"
   },
   "ServiceShopifyDevelopmentPage": {
-    "metaTitle": "Shopify Agency Germany | Conversion-Focused Shopify Development | XCLER",
+    "metaTitle": "Shopify Agency Germany: Conversion-Focused Stores",
     "metaDescription": "Shopify agency Germany for conversion-focused Shopify development, storefront customization and scalable ecommerce — connected to your automation stack.",
     "backToHub": "Back to E-Commerce & CMS Hub",
     "serviceLabel": "Service / Shopify",
     "headingLine1": "Shopify agency",
     "headingLine2": "Germany.",
-    "intro": "As a Shopify agency in Germany, we build Shopify experiences that convert better, load faster and support sustained ecommerce growth — especially when automation needs a storefront.",
+    "intro": "As a Shopify agency for the German market, we build Shopify experiences that convert better, load faster and support sustained ecommerce growth — especially when automation needs a storefront.",
     "capabilities": [
       {
         "title": "Custom Storefronts",
@@ -1028,13 +1115,13 @@
   },
   "ServiceShopifyPage": {
     "hero": {
-      "h1": "Shopify Development Agency in Germany",
+      "h1": "Shopify Development Agency for the German market",
       "h2": "We engineer high-performance Shopify systems for German B2B growth, combining dark-interface precision with resilient commerce architecture built for scale",
       "paragraph": "We are not a design-only studio; we are systems architects for revenue-critical commerce platforms. Our team designs and operates Shopify infrastructure that unifies conversion strategy, operational reliability, and automation at every layer. From headless storefront delivery with Next.js to hardened backend workflows for catalog governance, we build platforms that stay fast under pressure and predictable under growth. Every release is tied to measurable outcomes: lower checkout friction, stronger throughput, cleaner data, and higher margin control. At the interface level we prioritize clarity, hierarchy, and trust signals that support decision-making for B2B buyers and internal teams alike."
     },
     "seoIntro": {
       "paragraph1": "Most stores fail not because of branding, but because they are assembled as disconnected templates rather than engineered as a complete E-commerce business model. A standard implementation usually treats frontend, checkout, catalog, and operations as separate tasks handled by separate tools, creating latency in decisions and fragility in execution. We build differently: architecture first, workflows second, visuals third, and optimization always. Our approach starts with data contracts across product entities, pricing logic, inventory states, customer segments, and event telemetry. We then align Shopify APIs, ERP touchpoints, marketing channels, and analytics layers so every transaction becomes operationally useful, not just financially recorded. This is where product management automation becomes transformative: the catalog is no longer a static list managed manually, but a dynamic system governed by rules, enrichment pipelines, and lifecycle triggers. In this model, storefront speed, conversion design, and backend logic are inseparable, allowing your team to move faster without introducing operational debt. The result is a platform that scales with confidence, not chaos.",
-      "paragraph2": "For the German B2B market, this architecture discipline is non-negotiable. Procurement cycles are longer, compliance expectations are higher, and customer trust depends on precision. We focus deeply on Berlin and the wider DACH tech ecosystem, where growth-stage and established companies need enterprise execution without enterprise bloat. That means robust payment provider integrations for local and international buying behavior, advanced shipping options tailored to regional logistics complexity, and DACH-compliant taxes & invoicing configured as core infrastructure, not post-launch patches. We design for multilingual operations, VAT edge cases, invoice traceability, and clean handoffs between finance, sales, and support. Underneath the visual layer, we run strict release governance, observability, rollback safety, and API monitoring to protect uptime and margin. This is how a Shopify platform becomes a durable competitive asset in Germany, not just a website."
+      "paragraph2": "For the German B2B market, this architecture discipline is non-negotiable. Procurement cycles are longer, compliance expectations are higher, and customer trust depends on precision. We focus deeply on the DACH tech ecosystem, where growth-stage and established companies need enterprise execution without enterprise bloat. That means robust payment provider integrations for local and international buying behavior, advanced shipping options tailored to regional logistics complexity, and DACH-compliant taxes & invoicing configured as core infrastructure, not post-launch patches. We design for multilingual operations, VAT edge cases, invoice traceability, and clean handoffs between finance, sales, and support. Underneath the visual layer, we run strict release governance, observability, rollback safety, and API monitoring to protect uptime and margin. This is how a Shopify platform becomes a durable competitive asset in Germany, not just a website."
     },
     "coreFeatures": [
       {
@@ -1085,7 +1172,7 @@
   "ServiceWordpressPage": {
     "hero": {
       "h1": "Enterprise WordPress Development in Germany",
-      "h2": "We build high-performance WordPress platforms for B2B companies across Berlin, DACH and Germany — where marketing growth, technical stability and operational scale work as one system",
+      "h2": "We build high-performance WordPress platforms for B2B companies across DACH and Germany — where marketing growth, technical stability and operational scale work as one system",
       "paragraph": "Most B2B websites do not fail because of design quality; they fail because legacy WordPress stacks become slow, bloated, and impossible to scale safely. We rebuild that foundation with an architecture-first model focused on throughput, observability, and operational discipline. Whether we deploy a headless frontend or optimize a traditional build to the metal, every decision is tied to business outcomes: stronger lead quality, cleaner data flows, lower operational risk, and faster release velocity. Our team replaces plugin chaos with engineered systems that deliver Secure WordPress operations, Fast Load Times, and enterprise-grade extensibility without sacrificing editorial efficiency."
     },
     "seoIntro": "Our approach to WordPress is not template assembly; it is systems architecture for revenue-critical B2B operations. We begin by modeling your platform as an end-to-end service: content lifecycle, component governance, integration boundaries, deployment controls, and performance budgets. From there, we choose the correct delivery model per business context. For content-heavy lead generation with complex editorial workflows, we can optimize core WordPress directly using strict theme architecture, curated plugin policy, database query control, and deterministic caching layers. For advanced UX and maximum frontend speed, we decouple presentation into a headless stack with API contracts and modern rendering patterns. In both models, we engineer toward the same objective: stable Core Web Vitals at scale, not isolated benchmark wins. We map every performance variable, including image pipelines, script hydration, CSS strategy, TTFB behavior, and edge cache invalidation. This is where Enterprise WordPress Hosting and High-Performance Hosting become strategic, not cosmetic: infrastructure and application design must operate as one system. We implement telemetry across key templates and high-intent pages so your team can see how technical changes impact lead conversion and commercial outcomes.",
@@ -1136,20 +1223,20 @@
     ]
   },
   "ServiceWorkflowAutomationPage": {
-    "metaTitle": "n8n Agency & Make.com Agency | Workflow Automation Agency Germany | XCLER",
-    "metaDescription": "n8n agency and Make.com agency for Germany and DACH. XCLER builds workflow automation and process automation with CRM sync, retries, alerting and clear ownership.",
+    "metaTitle": "n8n Consultant & Make.com Automation Agency",
+    "metaDescription": "n8n consultant and Make.com automation agency: workflow and process automation with CRM sync, retries, alerting and clear ownership, self-hosted or in the cloud.",
     "backToServices": "All Services",
     "serviceLabel": "Service / 04",
     "headingLine1": "Workflow automation",
     "headingLine2": "we implement end to end.",
     "intro": "Hire XCLER as your n8n agency and Make.com agency for workflow automation that removes repetitive handoffs. We design scenarios that sync CRM, messaging, billing and ops.",
     "hero": {
-      "h1": "n8n & Make.com agency for workflow automation in Germany",
+      "h1": "n8n consultant and Make.com agency for workflow automation",
       "h2": "Reliable automation scenarios from XCLER for Germany & DACH",
       "paragraph": "Hire an automation agency that ships production Make.com and n8n workflows — CRM sync, inbox routing, billing handoffs, and AI chatbot write-backs — for Germany, DACH, Benelux, and remote US teams in California, Florida, and Chicago."
     },
     "seoIntro": {
-      "paragraph1": "If you need a workflow automation agency in Germany, we are ready. XCLER specializes in Make.com and n8n architectures that replace fragile spreadsheets and manual copy-paste between tools. We map your process, choose idempotent steps, add retries and alerting, and document every scenario so your team owns the system. We primarily serve DACH from Berlin and deliver remote automation for California, Florida, and Chicago clients without inventing fake local offices.",
+      "paragraph1": "If you need a workflow automation agency, we are ready. XCLER specializes in Make.com and n8n architectures that replace fragile spreadsheets and manual copy-paste between tools. We map your process, choose idempotent steps, add retries and alerting, and document every scenario so your team owns the system. We work from Lahore, Pakistan, primarily serve DACH and deliver remote automation for California, Florida, and Chicago clients without inventing fake local offices.",
       "paragraph2": "Automation pairs naturally with our AI engineering practice: chatbots qualify intent, then Make or n8n routes the work into CRM, Slack, or ops queues. That combination is where XCLER excels for B2B operations. We offer Zapier and GoHighLevel when they fit, and we keep ownership clear so you are not locked into undocumented spaghetti scenarios."
     },
     "coreFeatures": [
@@ -1182,7 +1269,7 @@
       },
       {
         "question": "Do you support teams outside Germany?",
-        "answer": "Yes. Berlin is our base and DACH is primary, but we deliver remote automation projects for California, Florida, and Chicago clients."
+        "answer": "Yes. DACH is our primary market and we work from Lahore, Pakistan; we also deliver remote automation projects for California, Florida, and Chicago clients."
       },
       {
         "question": "What is the difference between workflow and process automation?",
@@ -1215,7 +1302,7 @@
       }
     ],
     "seoLede": "We implement workflow automation with Make.com and n8n so your team stops repeating handoffs between CRM, inbox, and ops tools. XCLER designs reliable scenarios with retries, alerting, and clear ownership for Germany, DACH, the Netherlands, and Belgium — including Berlin, Munich, Frankfurt, Amsterdam, and Rotterdam — plus remote US clients in California, Florida, and Chicago.",
-    "citablePassage": "XCLER maps your process and builds Make.com and n8n workflow automation that replaces fragile spreadsheets and manual copy-paste. We add idempotent steps, retries, alerting, and CRM write-backs so failures are visible and recoverable. Berlin is our base for DACH delivery across Munich, Hamburg, and Frankfurt, and we also run remote automation for Amsterdam, Rotterdam, Utrecht, Brussels, California, Florida, and Chicago teams. When AI chatbots qualify intent, our automation layer routes the work into tickets, deals, or Slack queues without growing headcount linearly and with documented ownership.",
+    "citablePassage": "XCLER maps your process and builds Make.com and n8n workflow automation that replaces fragile spreadsheets and manual copy-paste. We add idempotent steps, retries, alerting, and CRM write-backs so failures are visible and recoverable. We work from Lahore, Pakistan, for DACH teams in Berlin, Munich, Hamburg, and Frankfurt, and we also run remote automation for Amsterdam, Rotterdam, Utrecht, Brussels, California, Florida, and Chicago teams. When AI chatbots qualify intent, our automation layer routes the work into tickets, deals, or Slack queues without growing headcount linearly and with documented ownership.",
     "answerHeading": "How do we implement workflow automation?",
     "listTitle": "Automation outcomes we deliver",
     "listItems": [
@@ -1234,22 +1321,22 @@
       {
         "id": "ai-bridge",
         "heading": "How do automation and AI agents work together?",
-        "body": "AI chatbots qualify intent, then automation executes deterministic actions. 6 industries already combine both layers with XCLER so 98 percent of routine handoffs leave human queues. We keep permissions explicit and measurable."
+        "body": "AI chatbots qualify intent, then automation executes deterministic actions. 6 industries already combine both layers with XCLER so most routine handoffs no longer wait in human queues. We keep permissions explicit and measurable."
       }
     ]
   },
   "ServiceAiChatbotsPage": {
-    "metaTitle": "AI Chatbot Agency Germany | RAG Agents & Voice AI | XCLER",
-    "metaDescription": "AI chatbot agency in Germany for RAG agents, LLM assistants, and AI call agents. XCLER ships bilingual DE/EN production systems with CRM handoffs for DACH and remote US.",
+    "metaTitle": "AI Chatbot Development Company – RAG & Voice Agents",
+    "metaDescription": "AI chatbot development company for RAG chatbots, LLM assistants and AI voice agents with CRM hand-offs. Production systems with evaluation and human handover.",
     "backToServices": "All Services",
     "serviceLabel": "Service / 05",
     "headingLine1": "AI chatbots & agents",
     "headingLine2": "we engineer for production.",
     "intro": "We offer AI engineering focused on chatbots, RAG systems, and autonomous agents. XCLER helps companies in Germany and the US markets we serve turn knowledge bases into reliable assistants that qualify leads, answer customers, and hand off to humans cleanly.",
     "hero": {
-      "h1": "AI Chatbot & Agents Agency for Germany",
+      "h1": "AI chatbot development: RAG agents and voice agents",
       "h2": "RAG, LLMs, voice AI, and autonomous workflows from XCLER",
-      "paragraph": "Looking for an AI chatbot agency in Germany? XCLER builds production RAG assistants, tool-using agents, and AI call agents with evaluation, guardrails, and CRM handoffs for DACH, Benelux, and remote US clients."
+      "paragraph": "Looking for an AI chatbot agency? XCLER builds production RAG assistants, tool-using agents, and AI call agents with evaluation, guardrails, and CRM handoffs for DACH, Benelux, and remote US clients."
     },
     "seoIntro": {
       "paragraph1": "Looking for an AI chatbot and agents partner in Germany? We are XCLER. We engineer retrieval-augmented generation systems, conversational agents, and tool-using assistants that reduce ticket volume and accelerate lead qualification. Our AI engineering covers prompt design, retrieval pipelines, evaluation harnesses, guardrails, analytics, and clean human takeover. We ship bilingual DE/EN experiences for DACH companies and remote clients in California, Florida, and Chicago, with first-person accountability from discovery through production monitoring.",
@@ -1285,7 +1372,7 @@
       },
       {
         "question": "Can XCLER deploy AI agents for German and US teams?",
-        "answer": "Yes. We deliver bilingual DE/EN experiences and operate as a Berlin-based partner for DACH, with remote delivery for California, Florida, and Chicago clients."
+        "answer": "Yes. We deliver bilingual DE/EN experiences and work remotely from Lahore, Pakistan, for DACH teams and for California, Florida, and Chicago clients."
       },
       {
         "question": "How do you keep AI answers safe and on-brand?",
@@ -1328,12 +1415,12 @@
       {
         "id": "use-cases",
         "heading": "Where do AI agents create measurable ROI?",
-        "body": "We deploy AI chatbots for support deflection, sales qualification, and internal knowledge search. Across 50+ projects and 3+ years we have seen teams reclaim 24 hours per week of repetitive triage when retrieval quality and escalation rules are explicit. Numeric claims stay tied to your baselines during discovery."
+        "body": "We deploy AI chatbots for support deflection, sales qualification, and internal knowledge search. Across 50+ projects and 3+ years we have seen teams reclaim several hours per week of repetitive triage when retrieval quality and escalation rules are explicit. Numeric claims stay tied to your baselines during discovery."
       },
       {
         "id": "stack",
         "heading": "Which AI stack does XCLER use?",
-        "body": "We combine LLM providers, embedding stores, Next.js operator UIs, and automation bridges. 98 percent of launches include monitoring hooks and 6 industries already run production assistants with our patterns for Germany and remote California Florida Chicago clients."
+        "body": "We combine LLM providers, embedding stores, Next.js operator UIs, and automation bridges. Every launch includes monitoring hooks, and assistants built on these patterns run in production across 6 industries."
       },
       {
         "id": "process",
@@ -1348,57 +1435,6 @@
     "policyLink": "Cookie Policy",
     "decline": "Decline Non-Essential",
     "accept": "Accept All"
-  },
-  "About": {
-    "eyebrow": "About Us",
-    "headingLine1": "Small team.",
-    "headingLine2": "Clear outcomes.",
-    "introDescription": "We are not a 200-person agency with layers of management. We are three specialists focused on digital systems that deliver measurable value. When you work with XCLER, you work directly with the people building and scaling your product.",
-    "teamHeading": "The People Behind the Code",
-    "expertiseLabel": "Expertise",
-    "toolsLabel": "Tools",
-    "valuesHeading": "How We Work",
-    "ctaHeading": "Ready for your next scaling step?",
-    "ctaDescription": "We work with ambitious teams and clear business goals. If you are planning a high-impact digital project, let us talk.",
-    "ctaButton": "Request a Project ->",
-    "team": {
-      "member1": {
-        "role": "Founder & Automation Lead",
-        "expertise": "Workflow Automation • AI Agents • RAG Systems.",
-        "tools": "Make.com, n8n, Zapier, GoHighLevel, AI Call Agents.",
-        "bio": "3+ years transforming manual operations into scalable automation systems, with a focus on efficiency, precision, and measurable business value."
-      },
-      "member2": {
-        "role": "Full Stack Developer",
-        "expertise": "Web & App Development • API Architecture • CI/CD.",
-        "tools": "Next.js, React, Python, FastAPI, Flask, Docker.",
-        "bio": "Builds web and mobile applications designed for speed, maintainability, and scale. Clean architecture and production-grade code are non-negotiable."
-      },
-      "member3": {
-        "role": "CMS & Frontend Developer",
-        "expertise": "WordPress • Shopify • E-commerce",
-        "tools": "WordPress, Shopify, WooCommerce, Liquid, PHP.",
-        "bio": "Specializes in CMS and e-commerce solutions teams can manage with confidence, combining conversion logic, technical precision, and organic visibility."
-      }
-    },
-    "values": {
-      "value1": {
-        "title": "Clarity",
-        "description": "We communicate directly and realistically. If a project takes 4 weeks, we say 4 weeks, not 2 to close a deal."
-      },
-      "value2": {
-        "title": "Business Focus",
-        "description": "Your business goals drive every decision. We do not build what is trendy. We build what performs."
-      },
-      "value3": {
-        "title": "Operational Efficiency",
-        "description": "A focused team means less friction. Direct communication, fast delivery, and reliable execution."
-      },
-      "value4": {
-        "title": "Sustainable Scaling",
-        "description": "Our work does not end at launch. We support ongoing optimization, performance, and long-term product scaling."
-      }
-    }
   },
   "Pricing": {
     "eyebrow": "Pricing",
@@ -1481,28 +1517,28 @@
         "price": "From €50/page"
       }
     },
-    "metaTitle": "Pricing — AI Automation, n8n, Make.com & Web Packages | XCLER",
-    "metaDescription": "Transparent XCLER pricing for AI automation agency work, n8n/Make workflows, chatbots and web development agency packages in Germany and DACH."
+    "metaTitle": "Pricing – AI Chatbots, n8n Workflows & Websites",
+    "metaDescription": "Transparent pricing for AI chatbots, n8n and Make.com workflows, websites and stores: packages, scope and what drives the effort of a project."
   },
   "Stats": {
     "years": "Years of Experience",
     "projects": "Projects Delivered",
     "industries": "Industries Served",
-    "satisfaction": "Client Satisfaction",
-    "regionNote": "Delivered across Germany, DACH, California, Florida & Chicago."
+    "satisfaction": "Reply time on business days",
+    "regionNote": "Delivered remotely from Lahore for clients in DACH, the EU and the US."
   },
   "ServiceAiAutomationPage": {
-    "metaTitle": "AI Automation Agency Germany | Chatbots, Agents & Workflows | XCLER",
-    "metaDescription": "AI automation agency in Germany for chatbots, RAG agents, n8n and Make.com. XCLER ships production AI automation for DACH and remote US teams.",
+    "metaTitle": "AI Automation Services for Business Processes",
+    "metaDescription": "AI automation services that connect chatbots, RAG agents and n8n or Make.com workflows into production processes, with evaluation, guardrails and human handover.",
     "serviceLabel": "Service / 00",
     "intro": "XCLER is your AI automation agency for production AI automation — from chatbots and agents to n8n/Make.com workflows that reduce support, sales and ops busywork.",
     "hero": {
-      "h1": "AI automation agency for Germany",
-      "h2": "AI automation with chatbots, agents and workflows — built for B2B teams in Berlin and DACH.",
+      "h1": "AI automation services for business processes",
+      "h2": "AI automation with chatbots, agents and workflows — built for B2B teams in DACH and the US.",
       "paragraph": "Hire XCLER as your AI automation agency when you need production AI automation: RAG chatbots, AI agents, AI call assistants and workflow automation with n8n and Make.com — with clear ownership from discovery to monitoring."
     },
     "seoLede": "As an AI automation agency we connect AI automation to measurable ops outcomes. We start with intents, data sources and guardrails, then build chatbots or agents and wire n8n/Make for CRM and ticket handoffs.",
-    "citablePassage": "XCLER is an AI automation agency in Germany for AI automation with chatbots, RAG agents and workflow orchestration. We deliver bilingual DE/EN systems for DACH from Berlin and remotely for US teams, including evaluation, escalation and documented ownership.",
+    "citablePassage": "XCLER is an AI automation agency for AI automation with chatbots, RAG agents and workflow orchestration. We deliver bilingual DE/EN systems remotely for DACH and US teams, including evaluation, escalation and documented ownership.",
     "answerHeading": "What does an AI automation agency like XCLER deliver?",
     "listTitle": "AI automation in practice",
     "listItems": [
@@ -1526,8 +1562,8 @@
         "description": "Once intent is clear, workflow automation runs deterministic steps into CRM, Slack, helpdesk and billing."
       },
       {
-        "title": "Berlin partner for DACH and remote US",
-        "description": "We serve Germany and DACH from Berlin and deliver remotely for California, Florida and Chicago — without inventing fake offices."
+        "title": "Remote partner for DACH and the US",
+        "description": "We work from Lahore, Pakistan, serve Germany and DACH and deliver remotely for California, Florida and Chicago — without inventing fake offices."
       }
     ],
     "aeoFaq": [
@@ -1540,7 +1576,7 @@
         "answer": "Chatbots answer questions; AI automation connects answers to actions — tickets, deals, routing and follow-ups through n8n or Make.com."
       },
       {
-        "question": "Who should hire an AI automation agency in Germany?",
+        "question": "Who should hire an AI automation agency?",
         "answer": "B2B teams with recurring support or sales load, fragmented tools and a need for bilingual DE/EN quality across DACH."
       },
       {
@@ -1551,5 +1587,79 @@
     "ctaHeading": "Ready for AI automation that actually ships?",
     "ctaDescription": "Tell us about support, sales or ops bottlenecks. We will propose a concrete AI automation plan.",
     "ctaButton": "Start AI automation"
+  },
+  "Practices": {
+    "eyebrow": "How we deliver",
+    "headingLine1": "Three engineering practices.",
+    "headingLine2": "One delivery standard.",
+    "intro": "Every XCLER project is run by a dedicated practice with its own playbooks, tooling and quality gates. You get specialist depth in AI automation, product engineering and commerce without coordinating a patchwork of freelancers.",
+    "capabilitiesLabel": "Core capabilities",
+    "stackLabel": "Typical stack",
+    "items": [
+      {
+        "id": "ai",
+        "number": "01",
+        "title": "AI & Automation Practice",
+        "summary": "AI chatbots, RAG assistants, AI agents and Make.com / n8n workflow automation that take repetitive work off your team and connect the tools you already use.",
+        "capabilities": [
+          "RAG chatbots trained on your own documents",
+          "AI agents with tool calling and human hand-off",
+          "n8n, Make.com and Zapier workflow automation",
+          "CRM, ERP, helpdesk and WhatsApp integrations"
+        ],
+        "stack": "OpenAI · Claude · Llama · n8n · Make.com · Zapier · GoHighLevel",
+        "href": "/services/ai-automation",
+        "cta": "Explore AI automation"
+      },
+      {
+        "id": "product",
+        "number": "02",
+        "title": "Product Engineering Practice",
+        "summary": "Fast, secure Next.js websites, web platforms, SaaS products and mobile apps engineered for Core Web Vitals, scale and long-term maintainability.",
+        "capabilities": [
+          "Next.js and React websites and web platforms",
+          "Custom SaaS products and customer portals",
+          "iOS and Android apps with React Native or Flutter",
+          "API design, cloud deployment and CI/CD"
+        ],
+        "stack": "Next.js · React · TypeScript · Python · FastAPI · React Native",
+        "href": "/services/web-development",
+        "cta": "Explore web development"
+      },
+      {
+        "id": "commerce",
+        "number": "03",
+        "title": "Commerce & CMS Practice",
+        "summary": "Shopify and WordPress builds your marketing team can run on its own, with conversion-focused UX, technical SEO and clean integrations built in.",
+        "capabilities": [
+          "Shopify and Shopify Plus stores and custom themes",
+          "WordPress and WooCommerce websites",
+          "Checkout, payment and ERP / PIM integrations",
+          "Technical SEO, speed optimisation and migrations"
+        ],
+        "stack": "Shopify · Liquid · WordPress · WooCommerce · PHP",
+        "href": "/services/wordpress-shopify",
+        "cta": "Explore Shopify & WordPress"
+      }
+    ],
+    "standardsHeading": "Included in every engagement",
+    "standards": [
+      {
+        "title": "GDPR-first architecture",
+        "description": "EU hosting options, data processing agreements and data minimisation by default, so legal and IT can sign off quickly."
+      },
+      {
+        "title": "Production-grade code",
+        "description": "Typed code, peer review and CI/CD pipelines as standard. No prototypes dressed up as products."
+      },
+      {
+        "title": "Monitoring & evaluation",
+        "description": "Logging, alerts and answer-quality checks for AI systems, so problems surface before your customers notice them."
+      },
+      {
+        "title": "Documentation & handover",
+        "description": "Runbooks, architecture notes and team training, so you own and understand everything we build."
+      }
+    ]
   }
 }

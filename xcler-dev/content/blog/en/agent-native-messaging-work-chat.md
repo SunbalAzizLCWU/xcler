@@ -8,7 +8,7 @@ excerpt: "Apps like Ando are challenging Slack with agents in the thread — goa
 seoTitle: "Agent-Native Messaging vs Slack in 2026"
 seoDescription: "Agent-native work chat vs Slack bots: durable jobs in the thread, tool access, GDPR and a hybrid with Teams or Slack you can actually govern."
 publishedAt: "2026-09-21T08:00:00.000Z"
-author: Musharraf Aziz
+author: XCLER Editorial Team
 cover: /blog/blog-agent-messaging-cover.webp
 coverAlt: "Agent-native inbox panes on a dark Signal grid"
 readingTime: 11

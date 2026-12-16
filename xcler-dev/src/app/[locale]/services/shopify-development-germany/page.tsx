@@ -1,6 +1,7 @@
 import type { Metadata } from "next";
-import { getTranslations } from "next-intl/server";
+import { getTranslations, setRequestLocale } from "next-intl/server";
 import { Link } from "@/navigation";
+import { RegionLinks } from "@/components/geo/RegionLinks";
 import { AnimatedSection } from "@/components/ui/AnimatedSection";
 import { SideContactCta } from "@/components/sections/SideContactCta";
 import { JsonLd } from "@/components/seo/JsonLd";
@@ -67,6 +68,7 @@ export default async function ShopifyDevelopmentPage({
   params: Promise<{ locale: string }>;
 }) {
   const { locale } = await params;
+  setRequestLocale(locale);
   const resolvedLocale = locale === "en" ? "en" : "de";
   const tMeta = await getTranslations({ locale, namespace: "ServiceShopifyDevelopmentPage" });
   const t = await getTranslations({ locale, namespace: "ServiceShopifyPage" });
@@ -75,7 +77,7 @@ export default async function ShopifyDevelopmentPage({
   const features = t.raw("coreFeatures") as FeatureItem[];
   const faqItems = t.raw("aeoFaq") as FaqItem[];
   const automationArchitecture = t("automationArchitecture");
-  const backToHubLabel = locale === "de" ? "Zurueck zum E-Commerce & CMS Hub" : "Back to E-Commerce & CMS Hub";
+  const backToHubLabel = locale === "de" ? "Zurück zum E-Commerce & CMS Hub" : "Back to E-Commerce & CMS Hub";
   const faqTitle = locale === "de" ? "FAQ" : "FAQ";
   const contactCtaTitle = locale === "de" ? "Lassen Sie uns Ihr Shopify-Projekt planen" : "Let us plan your Shopify project";
   const contactCtaDescription =
@@ -156,7 +158,7 @@ export default async function ShopifyDevelopmentPage({
             <div className="mt-20 grid grid-cols-1 gap-8 lg:grid-cols-[220px_minmax(0,1fr)]">
               <div className="lg:sticky lg:top-28 h-max rounded-2xl border border-stone/15 bg-white/70 p-5 dark:border-stone-dark/20 dark:bg-richblack/30">
                 <p className="font-mono text-[11px] tracking-[0.25em] uppercase text-richblack/40 dark:text-cream/40">{locale === "de" ? "System-Blueprint" : "System Blueprint"}</p>
-                <p className="mt-3 text-sm leading-relaxed text-richblack/60 dark:text-cream/60">{locale === "de" ? "Technischer Kontext fuer Headless-Architektur, Checkout und Betriebsmodell." : "Technical context for headless architecture, checkout, and operating model."}</p>
+                <p className="mt-3 text-sm leading-relaxed text-richblack/60 dark:text-cream/60">{locale === "de" ? "Technischer Kontext für Headless-Architektur, Checkout und Betriebsmodell." : "Technical context for headless architecture, checkout, and operating model."}</p>
               </div>
 
               <div className="space-y-5">
@@ -210,7 +212,7 @@ export default async function ShopifyDevelopmentPage({
             <div className="mt-20 rounded-3xl border border-stone/15 bg-white/80 p-8 md:p-10 shadow-[0_20px_55px_-40px_rgba(13,13,13,0.5)] dark:border-stone-dark/20 dark:bg-richblack/35">
               <div className="flex items-end justify-between gap-6 border-b border-stone/15 pb-6 dark:border-stone-dark/20">
                 <h2 className="font-heading text-3xl md:text-4xl font-semibold">{faqTitle}</h2>
-                <p className="font-mono text-xs tracking-[0.25em] uppercase text-richblack/40 dark:text-cream/40">{locale === "de" ? "Haeufige Fragen" : "Common Questions"}</p>
+                <p className="font-mono text-xs tracking-[0.25em] uppercase text-richblack/40 dark:text-cream/40">{locale === "de" ? "Häufige Fragen" : "Common Questions"}</p>
               </div>
 
               <div className="mt-8 grid grid-cols-1 gap-4">
@@ -270,6 +272,7 @@ export default async function ShopifyDevelopmentPage({
               buttonLabel={contactCtaButton}
             />
           </div>
+          <RegionLinks locale={locale} />
         </div>
       </section>
     </>

@@ -8,7 +8,7 @@ excerpt: "Eine praxistaugliche Formel und ein durchgerechnetes Beispiel für den
 seoTitle: "ROI KI-Automatisierung berechnen: Formel & Beispiel"
 seoDescription: "ROI von KI- und Workflow-Automatisierung berechnen: einfache Formel, Rechenbeispiel, versteckte Kosten, Amortisationszeit und wie Sie Prozesse mit hohem ROI finden."
 publishedAt: "2026-09-07T08:00:00.000Z"
-author: Musharraf Aziz
+author: XCLER Redaktion
 cover: /blog/blog-ai-automation-roi-cover.webp
 coverAlt: "ROI-Kurve der KI-Automatisierung durchbricht die Break-even-Linie"
 readingTime: 6

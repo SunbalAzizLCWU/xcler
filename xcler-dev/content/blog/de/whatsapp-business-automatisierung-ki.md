@@ -8,7 +8,7 @@ excerpt: "So automatisieren Unternehmen WhatsApp Business mit KI: Terminbuchung,
 seoTitle: "WhatsApp Business Automatisierung mit KI: Leitfaden 2026"
 seoDescription: "WhatsApp Business mit KI automatisieren: Terminbuchung, Bestellstatus, Lead-Qualifizierung und Übergabe über die WhatsApp Business Platform, n8n, Kosten und DSGVO."
 publishedAt: "2026-09-05T08:00:00.000Z"
-author: Mehru Seemab
+author: XCLER Redaktion
 cover: /blog/blog-whatsapp-automation-cover.webp
 coverAlt: "WhatsApp Business Automatisierung mit KI verbindet Chats mit Kalender, CRM und Dokumenten"
 readingTime: 6

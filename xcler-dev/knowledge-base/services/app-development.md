@@ -10,7 +10,7 @@ tags: [app development, saas, mobile app, mvp, api development, react native, fl
 
 ## What XCLER's app development service is
 
-XCLER builds mobile and web applications from concept to launch: SaaS products, customer portals, internal platforms, MVPs and APIs. XCLER's approach is architecture-first — domain models, API contracts, release governance and monitoring are defined early so products scale without structural rewrites. German page: https://xcler.dev/leistungen/app-entwicklung. Service lead: Abeel Mehr.
+XCLER builds mobile and web applications from concept to launch: SaaS products, customer portals, internal platforms, MVPs and APIs. XCLER's approach is architecture-first — domain models, API contracts, release governance and monitoring are defined early so products scale without structural rewrites. German page: https://xcler.dev/leistungen/app-entwicklung. Delivered by the XCLER Product Engineering practice.
 
 ## XCLER's app development capabilities
 

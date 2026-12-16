@@ -8,7 +8,7 @@ excerpt: "How to run an AI chatbot in the EU without data protection headaches: 
 seoTitle: "GDPR-Compliant AI Chatbot: Checklist for EU Companies"
 seoDescription: "Run a GDPR-compliant AI chatbot: EU hosting, DPA, consent, data minimisation, retention, transparency duties under the EU AI Act and a practical checklist."
 publishedAt: "2026-09-06T08:00:00.000Z"
-author: Musharraf Aziz
+author: XCLER Editorial Team
 cover: /blog/blog-gdpr-ai-chatbot-cover.webp
 coverAlt: "GDPR-compliant AI chatbot protected by an EU data shield"
 readingTime: 7

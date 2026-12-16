@@ -28,7 +28,10 @@ function sanitizeQuery(query: string) {
   return query.replace(/[^\p{L}\p{N}\s-]/gu, " ").replace(/\s+/g, " ").trim().slice(0, 500);
 }
 
-function lexicalScore(chunk: LocalChunk, terms: string[]) {
+// Questions about people / the team should surface the company-structure document, not guesses.
+const TEAM_INTENT = /\b(who|team|founder|founders|owner|ceo|employees?|staff|people|engineers?|developers?|wer|gründer|gruender|inhaber|mitarbeiter(?:innen)?|entwickler)\b/i;
+
+function lexicalScore(chunk: LocalChunk, terms: string[], teamIntent = false) {
   const heading = chunk.heading.toLowerCase();
   const title = (chunk.title ?? "").toLowerCase();
   const content = chunk.content.toLowerCase();
@@ -40,6 +43,7 @@ function lexicalScore(chunk: LocalChunk, terms: string[]) {
   }
   if (/what xcler is|about xcler/.test(heading) || /about xcler/.test(title)) score += 6;
   if (/starter package|pricing/.test(heading)) score += 2;
+  if (teamIntent && /engineering practices?/.test(heading)) score += 10;
   return score;
 }
 
@@ -59,7 +63,8 @@ function localLexicalSearch(query: string, matchCount: number) {
   const terms = query.toLowerCase().split(/\s+/).filter((term) => term.length > 2);
   if (terms.length === 0) return CHUNKS.slice(0, matchCount).map((chunk) => toRetrieved(chunk, 0.1));
 
-  return CHUNKS.map((chunk) => ({ chunk, rank: lexicalScore(chunk, terms) }))
+  const teamIntent = TEAM_INTENT.test(query);
+  return CHUNKS.map((chunk) => ({ chunk, rank: lexicalScore(chunk, terms, teamIntent) }))
     .filter((row) => row.rank > 0)
     .sort((a, b) => b.rank - a.rank)
     .slice(0, matchCount)

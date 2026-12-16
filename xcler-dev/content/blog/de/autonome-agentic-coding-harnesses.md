@@ -5,11 +5,11 @@ slug_en: autonomous-agentic-coding-harnesses
 slug_de: autonome-agentic-coding-harnesses
 title: "Agentic-Coding-Harnesses: Wie KI heute eigenen Code schreibt, testet und repariert"
 excerpt: "Entwicklerwerkzeuge sind von Autovervollständigung zu testgetriebenen Agenten-Schleifen gewechselt, die Code schreiben, Befehle ausführen, Compilerfehler lesen und sich selbst korrigieren."
-seoTitle: "Agentic-Coding-Harnesses erklärt: Mehr als KI-Autocomplete"
+seoTitle: "Agentic-Coding-Harnesses: mehr als Autocomplete"
 seoDescription: "So funktionieren Agentic-Coding-Harnesses: Schreiben-Ausführen-Testen-Reparieren, Akzeptanzkriterien, Sandboxing, Kosten und ein sicherer Einführungsplan für Teams."
 publishedAt: "2026-09-18T09:00:00.000Z"
 updatedAt: "2026-09-23T09:00:00.000Z"
-author: Abeel Mehr
+author: XCLER Redaktion
 cover: /blog/blog-agentic-coding-cover.webp
 coverAlt: "Agentic-Coding-Harness-Schleife – Code schreiben, ausführen, testen, reparieren"
 readingTime: 7

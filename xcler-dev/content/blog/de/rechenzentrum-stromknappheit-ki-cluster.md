@@ -9,7 +9,7 @@ seoTitle: "KI-Rechenzentren: Stromknappheit, Netz & Kosten erklärt"
 seoDescription: "Warum KI-Rechenzentren Netze und Wasser belasten, warum Stromkunden sich wehren, warum Hyperscaler auf Kernkraft setzen – und was das für KI-Kosten heißt."
 publishedAt: "2026-09-16T09:00:00.000Z"
 updatedAt: "2026-09-23T09:00:00.000Z"
-author: Mehru Seemab
+author: XCLER Redaktion
 cover: /blog/blog-datacenter-power-cover.webp
 coverAlt: "Stromknappheit bei KI-Rechenzentren – Servertürme vor einem belasteten Stromnetz"
 readingTime: 6

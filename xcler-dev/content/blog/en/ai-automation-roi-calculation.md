@@ -8,7 +8,7 @@ excerpt: "A practical formula and worked example for calculating the return on A
 seoTitle: "AI Automation ROI: Formula, Example & Break-Even"
 seoDescription: "Calculate the ROI of AI and workflow automation: a simple formula, worked example, hidden costs, break-even timeline and how to pick high-ROI processes first."
 publishedAt: "2026-09-07T08:00:00.000Z"
-author: Musharraf Aziz
+author: XCLER Editorial Team
 cover: /blog/blog-ai-automation-roi-cover.webp
 coverAlt: "AI automation ROI curve breaking through the break-even line"
 readingTime: 6

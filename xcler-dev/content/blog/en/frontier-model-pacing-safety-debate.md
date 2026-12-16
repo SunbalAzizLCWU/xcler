@@ -5,11 +5,11 @@ slug_en: frontier-model-pacing-safety-debate
 slug_de: frontier-modell-pacing-sicherheitsdebatte
 title: "Frontier AI Safety and the Pacing Debate: What It Means for Businesses"
 excerpt: "Frontier labs are debating whether to slow or stage capability jumps until safety testing catches up. What pacing is, why it is contested, and what buyers should ask."
-seoTitle: "AI Pacing Debate Explained: Frontier Safety for Businesses"
+seoTitle: "The AI Pacing Debate: Frontier Safety for Business"
 seoDescription: "The frontier AI pacing debate explained: staged releases, safety evaluations, red teaming, the EU AI Act and what companies buying AI should ask their vendors."
 publishedAt: "2026-09-20T09:00:00.000Z"
 updatedAt: "2026-09-23T09:00:00.000Z"
-author: Musharraf Aziz
+author: XCLER Editorial Team
 cover: /blog/blog-frontier-pacing-cover.webp
 coverAlt: "Frontier AI pacing debate — capability steps with safety evaluation gates"
 readingTime: 8

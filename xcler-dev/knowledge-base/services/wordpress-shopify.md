@@ -10,7 +10,7 @@ tags: [shopify, wordpress, woocommerce, e-commerce, headless, shopify agency ger
 
 ## What XCLER's WordPress and Shopify service is
 
-XCLER works as a Shopify agency and WordPress agency for Germany and DACH. XCLER builds CMS and commerce systems and helps clients choose the right platform for growth, operations and conversion — especially when automation needs a storefront. Pages: https://xcler.dev/en/services/wordpress-shopify, https://xcler.dev/en/services/wordpress-development-germany and https://xcler.dev/en/services/shopify-development-germany. Service lead: Mehru Seemab.
+XCLER works as a Shopify agency and WordPress agency for Germany and DACH. XCLER builds CMS and commerce systems and helps clients choose the right platform for growth, operations and conversion — especially when automation needs a storefront. Pages: https://xcler.dev/en/services/wordpress-shopify, https://xcler.dev/en/services/wordpress-development-germany and https://xcler.dev/en/services/shopify-development-germany. Delivered by the XCLER Commerce & CMS practice.
 
 ## When XCLER recommends WordPress vs Shopify
 

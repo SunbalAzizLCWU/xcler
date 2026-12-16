@@ -92,13 +92,30 @@ export const routing = defineRouting({
     '/agb': {
       de: '/agb',
       en: '/agb'
+    },
+    // Geo landing pages. DACH hub is bilingual; the US hub and US city pages exist in English only
+    // (see src/data/geo). Unavailable locale variants return 404 and are never linked.
+    '/regions/dach': {
+      de: '/ki-agentur',
+      en: '/ai-agency-dach'
+    },
+    '/regions/usa': {
+      de: '/ki-agentur-usa',
+      en: '/ai-agency-usa'
+    },
+    '/regions/[city]': {
+      de: '/ki-agentur/[city]',
+      en: '/ai-agency/[city]'
     }
   },
   // Keep URLs clean (xcler.dev/about instead of xcler.dev/de/about)
   localePrefix: 'as-needed',
   // Always open the German default unless a locale prefix is explicitly present.
   localeDetection: false,
-  localeCookie: false
+  localeCookie: false,
+  // Pages emit their own hreflang tags. The middleware's automatic Link header reused one slug for
+  // both locales (e.g. /blog/<en-slug> as the DE alternate), which created cross-language URLs in GSC.
+  alternateLinks: false
 });
 
 export const { Link, getPathname, redirect, usePathname, useRouter } =

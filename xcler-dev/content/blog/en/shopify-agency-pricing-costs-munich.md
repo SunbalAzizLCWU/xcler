@@ -9,7 +9,7 @@ seoTitle: "What Does a Shopify Agency Cost? Pricing & ROI 2026"
 seoDescription: "Shopify agency pricing from €1,500 to €80,000+. Why the gap? Templates vs custom and headless builds, GDPR, integrations, payments and ROI for DACH companies."
 publishedAt: "2026-04-17T07:42:00.000Z"
 updatedAt: "2026-09-23T09:00:00.000Z"
-author: Mehru Seemab
+author: XCLER Editorial Team
 cover: /blog/shopify-agency-pricing-costs-munich-cover.webp
 coverAlt: "Shopify agency pricing and costs 2026 — enterprise Shopify development in Germany"
 readingTime: 9

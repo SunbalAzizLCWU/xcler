@@ -1,9 +1,8 @@
-import { getPathname } from "@/navigation";
-import { toAbsoluteUrl } from "@/lib/canonical";
+import { toAbsoluteUrl, toLocalizedPath } from "@/lib/canonical";
 
 const BASE_URL = "https://xcler.dev";
 export const ORG_ID = `${BASE_URL}#organization`;
-export const BUSINESS_ID = `${BASE_URL}#localbusiness`;
+export const BUSINESS_ID = `${BASE_URL}#business`;
 export const WEBSITE_ID = `${BASE_URL}#website`;
 
 export type Locale = "en" | "de";
@@ -37,13 +36,15 @@ type BreadcrumbItem = {
 };
 
 function localizedPath(locale: Locale, href: string) {
-  return getPathname({ locale, href: href as never });
+  // Handles dynamic routes (/work/[slug], /blog/[slug], /regions/[city]) as well as static keys.
+  return toLocalizedPath(locale, href);
 }
 
 function absoluteLocalized(locale: Locale, href: string) {
   return toAbsoluteUrl(localizedPath(locale, href));
 }
 
+// Remote delivery from Lahore: DACH is the primary market, the US the second, and other regions are served worldwide.
 const AREA_SERVED = [
   { "@type": "Country", name: "Germany" },
   { "@type": "Country", name: "Austria" },
@@ -51,50 +52,28 @@ const AREA_SERVED = [
   { "@type": "Country", name: "Netherlands" },
   { "@type": "Country", name: "Belgium" },
   { "@type": "Country", name: "United States" },
-  { "@type": "AdministrativeArea", name: "California" },
-  { "@type": "AdministrativeArea", name: "Florida" },
-  { "@type": "City", name: "Berlin" },
-  { "@type": "City", name: "Munich" },
-  { "@type": "City", name: "Hamburg" },
-  { "@type": "City", name: "Frankfurt" },
-  { "@type": "City", name: "Cologne" },
-  { "@type": "City", name: "Düsseldorf" },
-  { "@type": "City", name: "Stuttgart" },
-  { "@type": "City", name: "Amsterdam" },
-  { "@type": "City", name: "Rotterdam" },
-  { "@type": "City", name: "Utrecht" },
-  { "@type": "City", name: "The Hague" },
-  { "@type": "City", name: "Brussels" },
-  { "@type": "City", name: "Vienna" },
-  { "@type": "City", name: "Zurich" },
-  { "@type": "City", name: "Chicago" },
+  { "@type": "Place", name: "Worldwide" },
 ];
 
+// Topics, not keyword lists: knowsAbout should name subjects the organization has expertise in.
 const KNOWS_ABOUT = [
-  "KI-Automatisierungsagentur",
-  "KI Automatisierung Agentur",
-  "KI-Chatbot Agentur",
-  "n8n Agentur Deutschland",
-  "Make.com Agentur",
-  "Workflow Automatisierung",
-  "Prozessautomatisierung",
-  "Webentwicklung Agentur Berlin",
-  "Shopify Agentur Deutschland",
-  "WordPress Agentur Deutschland",
-  "AI automation agency",
-  "AI chatbot agency",
-  "n8n automation agency",
-  "Make.com agency",
-  "RAG systems",
+  "AI automation",
+  "AI chatbots",
+  "Retrieval-augmented generation",
   "AI agents",
-  "Next.js development",
+  "Voice AI agents",
+  "Workflow automation",
+  "n8n",
+  "Make.com",
+  "Zapier",
+  "Next.js",
+  "Shopify",
+  "WordPress",
+  "GDPR-compliant AI",
 ];
 
 export function getGlobalSchema(locale: Locale) {
   const inLanguage = locale === "de" ? "de-DE" : "en-US";
-  const siteUrl = absoluteLocalized(locale, "/");
-  const published = "2024-01-15";
-  const modified = new Date().toISOString().slice(0, 10);
 
   return {
     "@context": "https://schema.org",
@@ -125,18 +104,20 @@ export function getGlobalSchema(locale: Locale) {
             telephone: "+923154823517",
             contactType: "sales",
             url: `${BASE_URL}/kontakt`,
-            areaServed: ["DE", "AT", "CH", "NL", "BE", "US"],
+            areaServed: ["DE", "AT", "CH", "NL", "BE", "US", "Worldwide"],
             availableLanguage: ["English", "German"],
           },
         ],
         knowsAbout: KNOWS_ABOUT,
         slogan:
           locale === "de"
-            ? "KI-Automatisierungsagentur fuer Chatbots, n8n und Make.com aus Berlin"
-            : "AI automation agency for chatbots, n8n and Make.com from Berlin",
+            ? "KI-Automatisierungsagentur für Chatbots, n8n und Make.com – remote für DACH und die USA"
+            : "AI automation agency for chatbots, n8n and Make.com – remote for DACH and the US",
       },
       {
-        "@type": ["LocalBusiness", "ProfessionalService"],
+        // XCLER operates remotely from Lahore, Pakistan (owner-confirmed). City/region/country only:
+        // no street address and no geo coordinates. No office in Germany is claimed.
+        "@type": "ProfessionalService",
         "@id": BUSINESS_ID,
         name: "XCLER",
         image: [`${BASE_URL}/og-image-v2.webp`, { "@id": `${BASE_URL}#logo` }],
@@ -144,22 +125,18 @@ export function getGlobalSchema(locale: Locale) {
         telephone: "+923154823517",
         address: {
           "@type": "PostalAddress",
-          addressLocality: "Berlin",
-          addressCountry: "DE",
+          addressLocality: "Lahore",
+          addressRegion: "Punjab",
+          addressCountry: "PK",
         },
         areaServed: AREA_SERVED,
         priceRange: "€€",
         parentOrganization: { "@id": ORG_ID },
         description:
           locale === "de"
-            ? "XCLER ist eine KI-Automatisierungsagentur in Berlin. Wir bieten KI-Chatbots, RAG-Agenten, n8n- und Make.com-Workflow-Automatisierung sowie Webentwicklung fuer Deutschland, DACH, Benelux und remote US."
-            : "XCLER is an AI automation agency based in Berlin. We offer AI chatbots, RAG agents, n8n and Make.com workflow automation, plus web development for Germany, DACH, Benelux and remote US including California, Florida and Chicago.",
-        knowsAbout: [
-          ...KNOWS_ABOUT,
-          "AI agency Berlin",
-          "KI Agentur Muenchen",
-          "web development agency Germany",
-        ],
+            ? "XCLER ist eine KI-Automatisierungsagentur, die remote von Lahore (Pakistan) aus arbeitet. Wir bieten KI-Chatbots, RAG-Agenten, n8n- und Make.com-Workflow-Automatisierung sowie Webentwicklung für Deutschland, DACH, Benelux, die USA und weltweit."
+            : "XCLER is an AI automation agency operating remotely from Lahore, Pakistan. We offer AI chatbots, RAG agents, n8n and Make.com workflow automation, plus web development for Germany, DACH, Benelux, the United States and clients worldwide.",
+        knowsAbout: KNOWS_ABOUT,
       },
       {
         "@type": "WebSite",
@@ -167,16 +144,38 @@ export function getGlobalSchema(locale: Locale) {
         url: BASE_URL,
         name: "XCLER",
         inLanguage,
-        datePublished: published,
-        dateModified: modified,
         publisher: { "@id": ORG_ID },
-        potentialAction: {
-          "@type": "SearchAction",
-          target: `${siteUrl}?q={search_term_string}`,
-          "query-input": "required name=search_term_string",
-        },
       },
     ],
+  };
+}
+
+type GeoServiceSchemaInput = {
+  locale: Locale;
+  /** Absolute canonical URL of the geo page. */
+  url: string;
+  name: string;
+  description: string;
+  area: { type: string; name: string; containedIn: { type: string; name: string } };
+  serviceTypes: string[];
+};
+
+/** Service node for a geo landing page: areaServed only, never a local address. */
+export function getGeoServiceSchema({ locale, url, name, description, area, serviceTypes }: GeoServiceSchemaInput) {
+  return {
+    "@type": "Service",
+    "@id": `${url}#service`,
+    name,
+    description,
+    serviceType: serviceTypes,
+    provider: { "@id": ORG_ID },
+    areaServed: {
+      "@type": area.type,
+      name: area.name,
+      containedInPlace: { "@type": area.containedIn.type, name: area.containedIn.name },
+    },
+    availableLanguage: locale === "de" ? ["de", "en"] : ["en"],
+    url,
   };
 }
 

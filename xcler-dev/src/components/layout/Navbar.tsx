@@ -4,15 +4,22 @@ import type { ComponentProps } from "react";
 import { useState, useEffect } from "react";
 import { motion, AnimatePresence } from "framer-motion";
 import { MagneticButton } from "@/components/ui/MagneticButton";
-import { LanguageSwitcher } from "@/components/ui/LanguageSwitcher";
+import { LanguageSwitcher, type BlogSlugPairs, type GeoLocaleMap } from "@/components/ui/LanguageSwitcher";
 import { cn } from "@/lib/utils";
 import { Link, usePathname } from "@/navigation";
-import { useTranslations } from "next-intl";
+import { useLocale, useTranslations } from "next-intl";
 
 type LocalizedHref = ComponentProps<typeof Link>["href"];
 
-export function Navbar() {
+export function Navbar({
+  blogSlugPairs = {},
+  geoLocales = {},
+}: {
+  blogSlugPairs?: BlogSlugPairs;
+  geoLocales?: GeoLocaleMap;
+}) {
   const t = useTranslations("Navigation");
+  const locale = useLocale();
   const pathname = usePathname();
   const [isOpen, setIsOpen] = useState(false);
   const [scrolled, setScrolled] = useState(false);
@@ -23,6 +30,8 @@ export function Navbar() {
     { href: "/work", label: t("work") },
     { href: "/about", label: t("about") },
     { href: "/blog", label: t("blog") },
+    // DE audience → DACH hub, EN audience → US hub (both hubs link to each other's markets).
+    { href: locale === "en" ? "/regions/usa" : "/regions/dach", label: t("regions") },
     { href: "/pricing", label: t("pricing") },
   ];
 
@@ -89,14 +98,14 @@ export function Navbar() {
           </div>
 
           <div className="hidden items-center gap-3 lg:flex">
-            <LanguageSwitcher />
+            <LanguageSwitcher blogSlugPairs={blogSlugPairs} geoLocales={geoLocales} />
             <MagneticButton href="/contact" variant="primary" size="sm">
               {t("contactBtn")}
             </MagneticButton>
           </div>
 
           <div className="flex shrink-0 items-center gap-2 sm:gap-3 lg:hidden">
-            <LanguageSwitcher />
+            <LanguageSwitcher blogSlugPairs={blogSlugPairs} geoLocales={geoLocales} />
             <button
               type="button"
               onClick={() => setIsOpen((open) => !open)}

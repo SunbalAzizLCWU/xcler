@@ -59,7 +59,7 @@ export function HeroExperience({
       <div className="container-custom relative z-10 flex min-h-[100svh] min-w-0 flex-col justify-center pb-16 pt-24 md:pb-20 md:pt-28">
         <div className="mb-8 flex flex-col gap-3 border-b border-cream/10 pb-5 sm:mb-10 sm:flex-row sm:items-end sm:justify-between sm:gap-4 md:gap-6 md:pb-6">
           <div className="min-w-0 font-mono text-[9px] uppercase tracking-[0.18em] text-stone-light sm:text-[10px] sm:tracking-[0.28em] md:tracking-[0.35em]">
-            Berlin · DACH · Benelux · Remote US
+            Lahore · Remote for DACH · Benelux · US
           </div>
           <div className="min-w-0 sm:max-w-[55%] sm:text-right">
             <div className="break-words font-mono text-[9px] uppercase tracking-[0.16em] text-sage sm:tracking-[0.22em] md:text-[10px] md:tracking-[0.3em]">
@@ -105,8 +105,8 @@ export function HeroExperience({
           </div>
 
           <motion.div
-            initial={reduceMotion ? false : { opacity: 0, y: 12 }}
-            animate={{ opacity: 1, y: 0 }}
+            initial={reduceMotion ? false : { y: 12 }}
+            animate={{ y: 0 }}
             transition={{ duration: 0.5, delay: 0.15, ease: [0.16, 1, 0.3, 1] }}
             className="group"
           >

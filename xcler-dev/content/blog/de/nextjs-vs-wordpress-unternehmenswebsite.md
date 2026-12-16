@@ -8,7 +8,7 @@ excerpt: "Praxisvergleich von Next.js und WordPress für Unternehmenswebsites: P
 seoTitle: "Next.js vs. WordPress 2026: Was passt für Unternehmen?"
 seoDescription: "Next.js oder WordPress für die Firmenwebsite? Core Web Vitals, SEO, Sicherheit, Redaktion, Kosten und wann Headless WordPress mit Next.js die beste Wahl ist."
 publishedAt: "2026-09-09T08:00:00.000Z"
-author: Abeel Mehr
+author: XCLER Redaktion
 cover: /blog/blog-nextjs-vs-wordpress-cover.webp
 coverAlt: "Next.js vs. WordPress Vergleich für Unternehmenswebsites"
 readingTime: 5

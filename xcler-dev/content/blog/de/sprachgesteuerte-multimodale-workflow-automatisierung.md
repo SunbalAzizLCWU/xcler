@@ -8,7 +8,7 @@ excerpt: "ChatGPT-Voice-Workflows, Gemini-TTS, UiPath-Echtzeit-Voice und günsti
 seoTitle: "Sprach- und multimodale Workflow-Automatisierung 2026"
 seoDescription: "Sprach- und Multimodal-KI-Agenten für Support und Ops: STT, TTS, Tools, DSGVO, Kosten pro Minute und wann ein Mensch das Gespräch übernimmt."
 publishedAt: "2026-09-23T08:00:00.000Z"
-author: Musharraf Aziz
+author: XCLER Redaktion
 cover: /blog/blog-voice-multimodal-cover.webp
 coverAlt: "Sage-Sprachwelle geht in einen Workflow-Graphen über"
 readingTime: 12

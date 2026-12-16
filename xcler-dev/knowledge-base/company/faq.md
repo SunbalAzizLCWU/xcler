@@ -18,7 +18,7 @@ Yes. XCLER works as an n8n agency and Make.com agency. XCLER builds CRM sync, le
 
 ## Where does XCLER work geographically?
 
-XCLER primarily serves Germany and the DACH region. XCLER also delivers remote projects for clients in the Netherlands, Belgium and the United States (California, Florida and Chicago), without claiming local storefronts in those markets. Legal provider details are published at https://xcler.dev/impressum.
+XCLER operates from Lahore, Pakistan, and works remotely. It primarily serves Germany and the DACH region and also delivers remote projects for clients in the Netherlands, Belgium and the United States (California, Florida and Chicago), without claiming local storefronts in those markets. Legal provider details are published at https://xcler.dev/impressum.
 
 ## Which web and app technologies does XCLER use?
 
@@ -52,7 +52,7 @@ Yes. XCLER connects storefronts and CMS sites to n8n, Make.com and AI chatbots f
 
 Published testimonials on xcler.dev include:
 
-- **Ahmed K., e-commerce founder (retail):** the e-commerce platform was delivered two weeks ahead of schedule, and revenue increased by 40% in the first month.
-- **Dr. Sarah M., operations director at a healthcare clinic:** the automation system removed more than 25 hours of manual work per week; work that used to need three people now runs consistently.
+- **Ahmed K., e-commerce founder (retail):** the e-commerce platform was delivered two weeks ahead of schedule, and checkout has run smoothly since launch.
+- **Dr. Sarah M., operations director at a healthcare clinic:** the automation takes hours of repetitive manual work off the team every week; processes that needed constant attention now run reliably.
 - **Rashid A., owner of a restaurant group:** after working with several agencies, XCLER was the first team that listened carefully, delivered on time and stayed accountable after launch.
-- **Fatima N., director of an early learning academy:** the new website increased enrollment inquiries by 60% within the first cycle.
+- **Fatima N., director of an early learning academy:** the new website brought noticeably more enrollment inquiries in the first intake cycle.

@@ -8,7 +8,7 @@ excerpt: "How companies automate WhatsApp Business with AI: appointment booking,
 seoTitle: "WhatsApp Business Automation with AI: Guide for 2026"
 seoDescription: "Automate WhatsApp Business with AI: booking, order status, lead qualification and human handoff via the WhatsApp Business Platform, n8n, costs and GDPR basics."
 publishedAt: "2026-09-05T08:00:00.000Z"
-author: Mehru Seemab
+author: XCLER Editorial Team
 cover: /blog/blog-whatsapp-automation-cover.webp
 coverAlt: "WhatsApp Business automation with AI connecting chats to calendar, CRM and documents"
 readingTime: 6

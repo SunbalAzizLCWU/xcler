@@ -113,6 +113,8 @@ export async function transcribeAudio(file: Blob, filename: string, language?: "
   form.set("model", STT_MODEL);
   form.set("response_format", "json");
   if (language) form.set("language", language);
+  // Vocabulary hint so Whisper spells brand and tool names correctly.
+  form.set("prompt", "XCLER, n8n, Make.com, Zapier, GoHighLevel, Shopify, WordPress, WooCommerce, Next.js, RAG, KI-Automatisierung");
 
   const timeout = abortAfter(20_000);
   try {
@@ -129,7 +131,7 @@ export async function transcribeAudio(file: Blob, filename: string, language?: "
     }
 
     const json = (await response.json()) as { text?: string };
-    return (json.text ?? "").trim();
+    return normalizeBrandName((json.text ?? "").trim());
   } finally {
     timeout.dispose();
   }
@@ -215,4 +217,11 @@ export async function* readSseTokens(stream: ReadableStream<Uint8Array>) {
       }
     }
   }
+}
+
+/** Whisper often hears "XCLER" as "CLER", "Clir", "Ex-Cler" or "X Clear". Map those back to the brand name. */
+const BRAND_MISHEARINGS = /\b(?:e?x[\s-]?)?(?:cler|clir|klerr?|kler|clair|clare)\b/gi;
+
+export function normalizeBrandName(text: string): string {
+  return text.replace(BRAND_MISHEARINGS, "XCLER");
 }

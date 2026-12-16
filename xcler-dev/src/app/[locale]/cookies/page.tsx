@@ -1,6 +1,5 @@
 import type { Metadata } from "next";
-import { useTranslations } from "next-intl";
-import { getTranslations } from "next-intl/server";
+import { getTranslations, setRequestLocale } from "next-intl/server";
 import { getCanonicalPath, getLanguageAlternates } from "@/lib/canonical";
 
 export async function generateMetadata({
@@ -28,12 +27,18 @@ export async function generateMetadata({
   };
 }
 
-export default function CookiesPage() {
-  const t = useTranslations("Cookies");
+export default async function CookiesPage({
+  params,
+}: {
+  params: Promise<{ locale: string }>;
+}) {
+  const { locale } = await params;
+  setRequestLocale(locale);
+  const t = await getTranslations({ locale, namespace: "Cookies" });
 
   return (
-    <main className="min-h-screen bg-richblack text-cream">
-      <section className="section-padding">
+    <div className="min-h-screen bg-richblack text-cream">
+      <section className="section-padding pt-32">
         <div className="container-custom max-w-3xl">
           <header className="mb-10 border-b border-stone-dark/30 pb-6">
             <p className="font-mono text-xs uppercase tracking-[0.28em] text-cream/50">
@@ -75,6 +80,6 @@ export default function CookiesPage() {
           </article>
         </div>
       </section>
-    </main>
+    </div>
   );
 }

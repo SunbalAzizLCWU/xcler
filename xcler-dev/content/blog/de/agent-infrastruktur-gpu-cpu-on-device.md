@@ -8,7 +8,7 @@ excerpt: "CPU-Deals in Anthropic-Größe, GPU-Auslastung, On-Device-Modelle für
 seoTitle: "KI-Agent-Infrastruktur: GPU vs. CPU vs. On-Device"
 seoDescription: "Wo KI-Agenten 2026 laufen: GPU-Reasoning, CPU-Retrieval und Tools, On-Device-Calls — Auslastung, Kosten und DSGVO für DACH-Produktion."
 publishedAt: "2026-09-20T08:00:00.000Z"
-author: Musharraf Aziz
+author: XCLER Redaktion
 cover: /blog/blog-agent-infra-cover.webp
 coverAlt: "GPU-, CPU- und On-Device-Schichten für Agent-Tool-Calls"
 readingTime: 11

@@ -8,7 +8,7 @@ excerpt: "Large enterprises are moving from chatbots to multi-agent systems that
 seoTitle: "Enterprise Multi-Agent Systems 2026: Production Guide"
 seoDescription: "How large enterprises scale multi-agent AI in 2026: Agentforce, Copilot Studio, Vertex, guardrails, cost and a hybrid pattern that survives production."
 publishedAt: "2026-09-25T08:00:00.000Z"
-author: Musharraf Aziz
+author: XCLER Editorial Team
 cover: /blog/blog-enterprise-multi-agent-cover.webp
 coverAlt: "Multi-agent mesh orchestrating enterprise workflows on a dark Signal grid"
 readingTime: 12

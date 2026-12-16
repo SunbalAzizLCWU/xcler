@@ -5,11 +5,11 @@ slug_en: open-weight-frontier-parity-distillation
 slug_de: open-weight-frontier-paritaet-durch-distillation
 title: "Open-Weight Models Are Catching Up: Frontier Parity Through Distillation"
 excerpt: "How on-policy, token-level distillation lets open-weight models approach closed frontier APIs at a fraction of the compute — and how to judge parity for your own use case."
-seoTitle: "Open-Weight Models & Distillation: Frontier Parity Explained"
+seoTitle: "Open-Weight Models & Distillation Explained"
 seoDescription: "How distillation brings open-weight LLMs close to frontier models: on-policy distillation, MiMo releases, licences, costs and when to self-host in the EU."
 publishedAt: "2026-09-19T09:00:00.000Z"
 updatedAt: "2026-09-23T09:00:00.000Z"
-author: Abeel Mehr
+author: XCLER Editorial Team
 cover: /blog/blog-open-weight-distillation-cover.webp
 coverAlt: "Knowledge distillation from a large frontier model into a smaller open-weight model"
 readingTime: 7

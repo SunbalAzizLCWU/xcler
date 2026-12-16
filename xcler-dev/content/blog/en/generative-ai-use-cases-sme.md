@@ -8,7 +8,7 @@ excerpt: "Twelve practical generative AI use cases for small and mid-sized compa
 seoTitle: "12 Generative AI Use Cases for SMEs (2026 Guide)"
 seoDescription: "Practical generative AI use cases for small and mid-sized businesses: quotes, support, product texts, contracts, recruiting and reporting, with effort, risk and ROI."
 publishedAt: "2026-09-10T08:00:00.000Z"
-author: Mehru Seemab
+author: XCLER Editorial Team
 cover: /blog/blog-genai-mittelstand-cover.webp
 coverAlt: "Generative AI use cases for small and mid-sized companies"
 readingTime: 6

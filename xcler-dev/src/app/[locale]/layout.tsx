@@ -9,6 +9,9 @@ import { SiteMotionChrome } from "@/components/ui/SiteMotionChrome";
 import { JsonLd } from "@/components/seo/JsonLd";
 import { getCanonicalPath, getLanguageAlternates } from "@/lib/canonical";
 import { getGlobalSchema } from "@/lib/structuredData";
+import { getAllBlogMetas } from "@/lib/blog";
+import { getGeoLocaleMap } from "@/data/geo";
+import { clampDescription } from "@/lib/seoMeta";
 import "../globals.css";
 
 const WhatsAppButton = dynamic(
@@ -49,6 +52,18 @@ const ibmPlexMono = IBM_Plex_Mono({
 });
 
 // This tells Next.js to pre-build both the /en and /de versions of the site
+/** Blog slugs differ per language; the language switcher needs both to link straight to the counterpart post. */
+function getBlogSlugPairs(): Record<string, { en: string; de: string }> {
+  const pairs: Record<string, { en: string; de: string }> = {};
+  for (const meta of getAllBlogMetas("en")) {
+    if (!meta.slugEn || !meta.slugDe) continue;
+    const pair = { en: meta.slugEn, de: meta.slugDe };
+    pairs[meta.slugEn] = pair;
+    pairs[meta.slugDe] = pair;
+  }
+  return pairs;
+}
+
 export function generateStaticParams() {
   return [{ locale: "en" }, { locale: "de" }];
 }
@@ -61,7 +76,7 @@ export async function generateMetadata({
   const { locale } = await params;
   const t = await getTranslations({ locale, namespace: "Metadata" });
   const pageTitle = t("pageTitle");
-  const pageDescription = t("pageDescription");
+  const pageDescription = clampDescription(t("pageDescription"));
 
   return {
     metadataBase: new URL("https://xcler.dev"),
@@ -82,13 +97,13 @@ export async function generateMetadata({
     keywords: [
       "KI-Automatisierungsagentur Deutschland",
       "KI Automatisierung Agentur",
-      "KI Chatbot Agentur Berlin",
+      "KI Chatbot Agentur",
       "KI Agenten RAG Deutschland",
       "n8n Agentur Deutschland",
       "Make.com Agentur Deutschland",
       "Workflow Automatisierung Agentur",
       "Prozessautomatisierung Agentur",
-      "Webentwicklung Agentur Berlin",
+      "Webentwicklung Agentur",
       "Shopify Agentur Deutschland",
       "WordPress Agentur Deutschland",
       "AI automation agency Germany",
@@ -304,15 +319,9 @@ export default async function RootLayout({
           }}
         />
         <JsonLd id={`global-graph-${locale}`} data={getGlobalSchema(locale === "en" ? "en" : "de")} />
-        <meta property="article:published_time" content="2024-01-15" />
-        <meta property="article:modified_time" content={new Date().toISOString().slice(0, 10)} />
         <link rel="icon" href="/favicon.ico" />
         <link rel="apple-touch-icon" href="/apple-touch-icon.png" />
         <link rel="manifest" href="/manifest.json" />
-        <meta
-          name="robots"
-          content="index, follow, max-image-preview:large, max-snippet:-1, max-video-preview:-1"
-        />
       </head>
       <body className="font-body antialiased text-cream bg-richblack" suppressHydrationWarning>
         <div className="site-atmosphere" aria-hidden="true" />
@@ -333,7 +342,7 @@ export default async function RootLayout({
           </a>
           <div className="site-shell relative z-10 max-w-[100vw] overflow-x-clip">
             <SiteMotionChrome />
-            <Navbar />
+            <Navbar blogSlugPairs={getBlogSlugPairs()} geoLocales={getGeoLocaleMap()} />
             <main id="main-content">{children}</main>
             <Footer locale={locale} />
             <AssistantWidget />

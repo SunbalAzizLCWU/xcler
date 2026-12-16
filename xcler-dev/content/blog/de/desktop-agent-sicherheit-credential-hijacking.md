@@ -5,11 +5,11 @@ slug_en: desktop-agent-security-credential-hijacking
 slug_de: desktop-agent-sicherheit-credential-hijacking
 title: "Sicherheit von Desktop-KI-Agenten: Dauerhaftes Credential-Hijacking verhindern"
 excerpt: "KI-Agenten mit Bildschirmzugriff, Shell-Ausführung und gespeicherten Logins sind eine neue Angriffsfläche. Wie Credential-Hijacking funktioniert und wie Sandboxing und minimale Rechte es stoppen."
-seoTitle: "Desktop-KI-Agenten absichern: Credential-Hijacking stoppen"
+seoTitle: "Desktop-KI-Agenten vor Credential-Hijacking schützen"
 seoDescription: "Wie Angreifer Desktop-KI-Agenten über gespeicherte Tokens und Prompt Injection kapern – und wie Sandboxing, minimale Rechte und Tresore das verhindern."
 publishedAt: "2026-09-15T09:00:00.000Z"
 updatedAt: "2026-09-23T09:00:00.000Z"
-author: Musharraf Aziz
+author: XCLER Redaktion
 cover: /blog/blog-desktop-agent-security-cover.webp
 coverAlt: "Sicherheit von Desktop-KI-Agenten – Sandbox-Grenze schützt Zugangsdaten vor Übernahme"
 readingTime: 7

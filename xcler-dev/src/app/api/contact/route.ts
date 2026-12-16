@@ -202,7 +202,7 @@ function buildCustomerConfirmationHtml({
                 XCLER — AI automation for chatbots, agents &amp; workflows
               </p>
               <p style="margin:0 0 10px 0;font-size:12px;line-height:1.55;color:${C.creamMuted};">
-                Berlin · DACH · Benelux · Remote US
+                Lahore · Remote for DACH · Benelux · US
               </p>
               <p style="margin:0;font-size:12px;line-height:1.55;">
                 <a href="${siteUrl}" style="color:${C.cream};text-decoration:underline;">xcler.dev</a>

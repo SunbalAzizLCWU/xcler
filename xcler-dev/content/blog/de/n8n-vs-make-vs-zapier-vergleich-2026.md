@@ -8,7 +8,7 @@ excerpt: "Ehrlicher Vergleich 2026 von n8n, Make.com und Zapier für B2B-Teams: 
 seoTitle: "n8n vs. Make vs. Zapier 2026: Kosten, DSGVO & Einsatz"
 seoDescription: "n8n, Make.com und Zapier im Vergleich 2026: Abrechnung pro Schritt, Self-Hosting, DSGVO, KI-Agenten-Nodes und Entscheidungsmatrix für DACH-Teams."
 publishedAt: "2026-09-14T08:00:00.000Z"
-author: Musharraf Aziz
+author: XCLER Redaktion
 cover: /blog/blog-n8n-make-zapier-cover.webp
 coverAlt: "n8n vs. Make vs. Zapier Vergleich 2026 – Plattformen für Workflow-Automatisierung"
 readingTime: 8

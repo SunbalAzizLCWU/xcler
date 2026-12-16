@@ -1,5 +1,6 @@
 import type { Metadata } from "next";
-import { getTranslations } from "next-intl/server";
+import { PageGuide } from "@/components/sections/PageGuide";
+import { getTranslations, setRequestLocale } from "next-intl/server";
 import { Link } from "@/navigation";
 import { AnimatedSection } from "@/components/ui/AnimatedSection";
 import Image from "next/image";
@@ -36,6 +37,7 @@ export default async function WorkPage({
   params: Promise<{ locale: string }>;
 }) {
   const { locale } = await params;
+  setRequestLocale(locale);
   const t = await getTranslations({ locale, namespace: "WorkPage" });
   const projects = t.raw("projects") as ProjectItem[];
   const projectImages: Record<string, string> = {
@@ -114,6 +116,8 @@ export default async function WorkPage({
             </AnimatedSection>
           ))}
         </div>
+
+        <PageGuide page="work" locale={locale} />
 
         <AnimatedSection>
           <div className="mt-20 text-center">

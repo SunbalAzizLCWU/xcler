@@ -1,13 +1,3 @@
-function required(name: string, fallbackNames: string[] = []) {
-  const value = [name, ...fallbackNames]
-    .map((key) => process.env[key]?.trim())
-    .find(Boolean);
-  if (!value) {
-    throw new Error(`Missing environment variable ${name}`);
-  }
-  return value;
-}
-
 export function getGroqApiKey() {
   return process.env.GROQ_API_KEY?.trim() || "";
 }
@@ -44,6 +34,6 @@ export function getSessionSecret() {
   );
 }
 
-export function useRemoteSupabaseRag() {
+export function isRemoteSupabaseRagEnabled() {
   return process.env.RAG_USE_SUPABASE === "1";
 }

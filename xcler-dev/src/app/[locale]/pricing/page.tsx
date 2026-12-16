@@ -1,4 +1,5 @@
 import type { Metadata } from "next";
+import { PageGuide } from "@/components/sections/PageGuide";
 import { getTranslations, setRequestLocale } from "next-intl/server";
 import { Pricing } from "@/components/sections/Pricing";
 import { buildPageMetadata } from "@/lib/seoMeta";
@@ -27,5 +28,14 @@ export default async function PricingPage({
   const { locale } = await params;
   setRequestLocale(locale);
 
-  return <Pricing locale={locale} />;
+  return (
+    <>
+      <Pricing locale={locale} />
+      <section className="section-padding pt-0">
+        <div className="container-custom">
+          <PageGuide page="pricing" locale={locale} />
+        </div>
+      </section>
+    </>
+  );
 }

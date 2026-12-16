@@ -1,5 +1,6 @@
 // src/app/api/admin/leads/route.ts
 import { NextResponse } from "next/server";
+import { requireAdmin } from "@/lib/admin-auth";
 import fs from "fs";
 import path from "path";
 
@@ -11,7 +12,11 @@ type LeadRecord = {
   [key: string]: unknown;
 };
 
-export async function GET() {
+export const dynamic = "force-dynamic";
+
+export async function GET(request: Request) {
+  const denied = requireAdmin(request);
+  if (denied) return denied;
   try {
     const leadsFile = path.join(process.cwd(), "data", "leads.json");
 
@@ -29,6 +34,8 @@ export async function GET() {
 }
 
 export async function PUT(request: Request) {
+  const denied = requireAdmin(request);
+  if (denied) return denied;
   try {
     const { id, status } = (await request.json()) as { id?: string; status?: LeadStatus };
     const leadsFile = path.join(process.cwd(), "data", "leads.json");
@@ -62,6 +69,8 @@ export async function PUT(request: Request) {
 }
 
 export async function DELETE(request: Request) {
+  const denied = requireAdmin(request);
+  if (denied) return denied;
   try {
     const { id } = (await request.json()) as { id?: string };
     const leadsFile = path.join(process.cwd(), "data", "leads.json");

@@ -8,7 +8,7 @@ excerpt: "Konzerne wechseln von Chatbots zu Multi-Agenten-Systemen für Vertrieb
 seoTitle: "Enterprise-Multi-Agenten 2026: Leitfaden für Produktion"
 seoDescription: "So skalieren Konzerne Multi-Agenten-KI 2026: Agentforce, Copilot Studio, Vertex, Guardrails, Kosten und ein Hybridmuster, das Produktion übersteht."
 publishedAt: "2026-09-25T08:00:00.000Z"
-author: Musharraf Aziz
+author: XCLER Redaktion
 cover: /blog/blog-enterprise-multi-agent-cover.webp
 coverAlt: "Multi-Agenten-Netz orchestriert Enterprise-Workflows auf dunklem Signal-Raster"
 readingTime: 12

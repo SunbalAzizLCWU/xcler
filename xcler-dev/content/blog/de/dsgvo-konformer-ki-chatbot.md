@@ -8,7 +8,7 @@ excerpt: "So betreiben Sie einen KI-Chatbot in der EU ohne Datenschutzprobleme: 
 seoTitle: "DSGVO-konformer KI-Chatbot: Checkliste für Unternehmen"
 seoDescription: "KI-Chatbot DSGVO-konform betreiben: EU-Hosting, AVV, Einwilligung, Datenminimierung, Löschkonzept, Transparenzpflichten nach EU AI Act und praktische Checkliste."
 publishedAt: "2026-09-06T08:00:00.000Z"
-author: Musharraf Aziz
+author: XCLER Redaktion
 cover: /blog/blog-gdpr-ai-chatbot-cover.webp
 coverAlt: "DSGVO-konformer KI-Chatbot geschützt durch EU-Datenschutzschild"
 readingTime: 6

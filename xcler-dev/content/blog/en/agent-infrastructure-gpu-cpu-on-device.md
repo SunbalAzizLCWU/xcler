@@ -8,7 +8,7 @@ excerpt: "Anthropic-scale CPU deals, GPU utilisation, on-device models for tool 
 seoTitle: "AI Agent Infrastructure: GPU vs CPU vs On-Device"
 seoDescription: "Where to run AI agents in 2026: GPU reasoning, CPU retrieval and tools, on-device calls — utilisation, cost and GDPR for DACH production systems."
 publishedAt: "2026-09-20T08:00:00.000Z"
-author: Musharraf Aziz
+author: XCLER Editorial Team
 cover: /blog/blog-agent-infra-cover.webp
 coverAlt: "GPU, CPU and on-device layers for agent tool calls"
 readingTime: 11

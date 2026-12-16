@@ -8,8 +8,19 @@ const BASE_URL = "https://xcler.dev";
  * Resolve localized public paths, including dynamic /work/[slug] and /blog/[slug].
  * Plain string hrefs for dynamic routes can omit the /en prefix and break hreflang.
  */
-function toLocalizedPath(locale: Locale, path: string) {
+export function toLocalizedPath(locale: Locale, path: string) {
   const normalizedPath = path.startsWith("/") ? path : `/${path}`;
+
+  const regionMatch = normalizedPath.match(/^\/regions\/([^/]+)\/?$/);
+  if (regionMatch && regionMatch[1] !== "dach" && regionMatch[1] !== "usa") {
+    return getPathname({
+      locale,
+      href: {
+        pathname: "/regions/[city]",
+        params: { city: regionMatch[1] },
+      },
+    });
+  }
 
   const workMatch = normalizedPath.match(/^\/work\/([^/]+)\/?$/);
   if (workMatch) {
@@ -62,10 +73,20 @@ export function getLanguageAlternates(
     enPath?: string;
     dePath?: string;
     xDefaultLocale?: "en" | "de";
+    /** Locales the page actually exists in. Monolingual pages only reference themselves. */
+    locales?: Locale[];
   }
 ) {
   const enPath = options?.enPath ?? path;
   const dePath = options?.dePath ?? path;
+  const available = options?.locales ?? ["en", "de"];
+
+  if (available.length === 1) {
+    const only = available[0];
+    const href = toAbsoluteUrl(toLocalizedPath(only, only === "en" ? enPath : dePath));
+    return { [only]: href, "x-default": href } as Record<string, string>;
+  }
+
   const xDefaultLocale = options?.xDefaultLocale ?? "de";
   const xDefaultPath = xDefaultLocale === "de" ? dePath : enPath;
 

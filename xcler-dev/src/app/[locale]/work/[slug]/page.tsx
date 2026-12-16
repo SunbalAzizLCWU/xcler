@@ -1,3 +1,4 @@
+import { setRequestLocale } from "next-intl/server";
 import type { Metadata } from "next";
 import type { ComponentProps } from "react";
 import Image from "next/image";
@@ -5,6 +6,12 @@ import { notFound } from "next/navigation";
 import { Link } from "@/navigation";
 import { caseStudies, getCaseStudyBySlug } from "@/data/caseStudies";
 import { getCanonicalPath, getLanguageAlternates } from "@/lib/canonical";
+import { clampDescription, fitTitle } from "@/lib/seoMeta";
+import { JsonLd } from "@/components/seo/JsonLd";
+import { buildPageLinkedDataGraph } from "@/lib/pageLinkedData";
+import { getAbsoluteCanonical, toAbsoluteUrl } from "@/lib/canonical";
+import { ORG_ID } from "@/lib/structuredData";
+import { CASE_STUDIES_LAST_MODIFIED } from "@/data/pageDates";
 
 type RouteParams = {
   locale: "en" | "de";
@@ -27,7 +34,7 @@ export async function generateMetadata({
 
   if (!study) {
     return {
-      title: locale === "de" ? "Fallstudie nicht gefunden | XCLER" : "Case Study Not Found | XCLER",
+      title: locale === "de" ? "Fallstudie nicht gefunden" : "Case Study Not Found",
       alternates: {
         canonical: getCanonicalPath(locale, `/work/${slug}`),
         languages: getLanguageAlternates(`/work/${slug}`),
@@ -35,11 +42,13 @@ export async function generateMetadata({
     };
   }
 
-  const title = `${study.title[locale]} | XCLER`;
-  const description = study.summary[locale];
+  const title = study.title[locale];
+  const description = clampDescription(study.summary[locale]);
+  // "AegisFlow (InvoiceIQ)" alone says nothing in a SERP; add what the page is.
+  const seoTitle = `${title} – ${locale === "de" ? "KI-Fallstudie" : "AI Case Study"}`;
 
   return {
-    title,
+    title: fitTitle(seoTitle),
     description,
     keywords: study.keywords[locale],
     alternates: {
@@ -66,6 +75,7 @@ export default async function WorkCaseStudyPage({
   params: Promise<RouteParams>;
 }) {
   const { locale, slug } = await params;
+  setRequestLocale(locale);
   const study = getCaseStudyBySlug(slug);
 
   if (!study) {
@@ -77,7 +87,7 @@ export default async function WorkCaseStudyPage({
   const labels = {
     backToWork: isGerman ? "Alle Projekte" : "All Projects",
     challenge: isGerman ? "Ausgangslage" : "Challenge",
-    solution: isGerman ? "Loesung" : "Solution",
+    solution: isGerman ? "Lösung" : "Solution",
     stack: isGerman ? "Technologie und Architektur" : "Tech Stack and Architecture",
     phases: isGerman ? "Engineering-Phasen" : "Engineering Phases",
     debug: isGerman ? "System-Debugging Highlights" : "Debugging Highlights",
@@ -86,11 +96,47 @@ export default async function WorkCaseStudyPage({
     cta: isGerman ? "Projekt mit uns starten" : "Start Your Project With Us",
     ctaButton: isGerman ? "Kontakt aufnehmen" : "Contact Us",
     soon: isGerman
-      ? "Die vollstaendige Fallstudie wird aktuell aufbereitet."
+      ? "Die vollständige Fallstudie wird aktuell aufbereitet."
       : "The full case study content is currently being prepared.",
   };
 
+  const path = `/work/${slug}`;
+  const pageUrl = getAbsoluteCanonical(locale, path);
+  const imageUrl = toAbsoluteUrl(study.heroImage);
+  const pageGraph = buildPageLinkedDataGraph({
+    locale,
+    path,
+    name: `${study.title[locale]} – ${isGerman ? "KI-Fallstudie" : "AI Case Study"}`,
+    description: clampDescription(study.summary[locale]),
+    primaryImageUrl: imageUrl,
+    dateModified: CASE_STUDIES_LAST_MODIFIED,
+    breadcrumbs: [
+      { name: "XCLER", path: "/" },
+      { name: isGerman ? "Projekte" : "Work", path: "/work" },
+      { name: study.title[locale], path },
+    ],
+    entities: [
+      {
+        "@type": "Article",
+        "@id": `${pageUrl}#article`,
+        headline: `${study.title[locale]}: ${study.subtitle[locale]}`.slice(0, 110),
+        description: clampDescription(study.summary[locale]),
+        image: imageUrl,
+        about: study.category[locale],
+        genre: isGerman ? "Fallstudie" : "Case study",
+        keywords: study.keywords[locale].join(", "),
+        inLanguage: isGerman ? "de-DE" : "en-US",
+        author: { "@id": ORG_ID },
+        publisher: { "@id": ORG_ID },
+        dateModified: CASE_STUDIES_LAST_MODIFIED,
+        mainEntityOfPage: { "@id": `${pageUrl}#webpage` },
+      },
+    ],
+  });
+
   return (
+    <>
+    <JsonLd id={`page-graph-work-${slug}-${locale}`} data={pageGraph} />
     <section className="section-padding pt-32">
       <article className="container-custom max-w-5xl">
         <Link
@@ -107,9 +153,10 @@ export default async function WorkCaseStudyPage({
             alt={`${study.title[locale]} — XCLER AI automation case study`}
             width={1600}
             height={1067}
-            sizes="(max-width: 1280px) 100vw, 1200px"
+            sizes="(max-width: 768px) 94vw, (max-width: 1280px) 90vw, 1100px"
             className="mx-auto block h-auto w-full object-contain"
             priority
+            fetchPriority="high"
           />
         </div>
 
@@ -213,5 +260,6 @@ export default async function WorkCaseStudyPage({
         </section>
       </article>
     </section>
+    </>
   );
 }

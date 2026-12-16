@@ -308,6 +308,32 @@
     --tw-prose-links: var(--color-terracotta-light);
     --tw-prose-bold: var(--color-cream);
     --tw-prose-quotes: var(--color-stone-light);
+    --tw-prose-code: var(--color-sage);
+    --tw-prose-pre-code: var(--color-cream);
+    --tw-prose-pre-bg: var(--color-richblack);
+    --tw-prose-invert-code: var(--color-sage);
+    --tw-prose-invert-pre-code: var(--color-cream);
+    --tw-prose-invert-pre-bg: var(--color-richblack);
+  }
+
+  .prose :where(pre):not(:where([class~="not-prose"] *)) {
+    border: 1px solid color-mix(in oklab, var(--color-cream) 12%, transparent);
+    border-radius: 1rem;
+    font-family: var(--font-mono, ui-monospace, monospace);
+    font-size: 0.875rem;
+    line-height: 1.7;
+  }
+
+  .prose :where(:not(pre) > code):not(:where([class~="not-prose"] *)) {
+    background: color-mix(in oklab, var(--color-sage) 10%, transparent);
+    border-radius: 0.375rem;
+    padding: 0.125rem 0.375rem;
+    font-weight: 500;
+  }
+
+  .prose :where(:not(pre) > code):not(:where([class~="not-prose"] *))::before,
+  .prose :where(:not(pre) > code):not(:where([class~="not-prose"] *))::after {
+    content: none;
   }
 
   .blog-table-wrap {

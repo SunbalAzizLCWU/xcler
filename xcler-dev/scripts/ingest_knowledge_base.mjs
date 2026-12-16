@@ -158,19 +158,27 @@ async function embedPassages(texts) {
   for (let i = 0; i < texts.length; i += 16) {
     const batch = texts.slice(i, i + 16);
     process.stdout.write(`Embedding ${i + 1}–${i + batch.length} of ${texts.length}\n`);
-    const response = await fetch(JINA_URL, {
-      method: "POST",
-      headers: {
-        Authorization: `Bearer ${JINA_API_KEY}`,
-        "Content-Type": "application/json",
-      },
-      body: JSON.stringify({
-        model: "jina-embeddings-v3",
-        task: "retrieval.passage",
-        dimensions: 1024,
-        input: batch,
-      }),
-    });
+    let response;
+    // The free Jina tier allows ~100k tokens per minute; back off and retry on 429.
+    for (let attempt = 0; attempt < 6; attempt += 1) {
+      response = await fetch(JINA_URL, {
+        method: "POST",
+        headers: {
+          Authorization: `Bearer ${JINA_API_KEY}`,
+          "Content-Type": "application/json",
+        },
+        body: JSON.stringify({
+          model: "jina-embeddings-v3",
+          task: "retrieval.passage",
+          dimensions: 1024,
+          input: batch,
+        }),
+      });
+      if (response.status !== 429) break;
+      const waitMs = 20000 * (attempt + 1);
+      process.stdout.write(`Rate limited, waiting ${waitMs / 1000}s\n`);
+      await new Promise((resolve) => setTimeout(resolve, waitMs));
+    }
     if (!response.ok) {
       throw new Error(`Jina failed (${response.status}): ${(await response.text()).slice(0, 400)}`);
     }

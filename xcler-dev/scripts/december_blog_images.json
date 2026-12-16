@@ -1,0 +1,290 @@
+[
+  {
+    "name": "blog-eu-ai-act-chatbot",
+    "cover": { "word": "AI ACT", "sub": "Article 50 · chatbot transparency", "motif": "shield", "motifArg": "ART. 50", "seed": 11 },
+    "diagrams": [
+      { "suffix": "timeline-en", "label": "EU AI Act · what applies when", "cards": [
+        { "title": "Already live", "items": ["Feb 2025: prohibited practices", "Feb 2025: AI literacy duty", "Aug 2025: general-purpose model rules"] },
+        { "title": "Live since 2 Aug 2026", "highlight": true, "color": "sage", "items": ["Article 50 transparency", "Tell users they talk to AI", "Mark synthetic audio, image, video, text", "Fines up to €15m or 3% of turnover"] },
+        { "title": "Moved by the Omnibus", "color": "terra", "items": ["High-risk (Annex III): 2 Dec 2027", "AI in regulated products (Annex I): 2 Aug 2028", "Regulation (EU) 2026/1744"] }
+      ], "footer": "Most chatbots and voice agents are not high-risk. Their duty is transparency, and it applies now." },
+      { "suffix": "timeline-de", "label": "EU AI Act · was wann gilt", "cards": [
+        { "title": "Bereits in Kraft", "items": ["Feb 2025: verbotene Praktiken", "Feb 2025: KI-Kompetenzpflicht", "Aug 2025: Regeln für GPAI-Modelle"] },
+        { "title": "Seit 2. Aug 2026", "highlight": true, "color": "sage", "items": ["Artikel 50 Transparenz", "Nutzer erfahren, dass sie mit KI sprechen", "Synthetische Inhalte kennzeichnen", "Bußgelder bis 15 Mio. € oder 3 %"] },
+        { "title": "Durch Omnibus verschoben", "color": "terra", "items": ["Hochrisiko (Anhang III): 2. Dez 2027", "KI in regulierten Produkten (Anhang I): 2. Aug 2028", "Verordnung (EU) 2026/1744"] }
+      ], "footer": "Die meisten Chatbots und Voice-Agenten sind kein Hochrisiko. Ihre Pflicht ist Transparenz – und die gilt jetzt." },
+      { "suffix": "checklist-en", "label": "Article 50 · chatbot checklist", "cards": [
+        { "title": "Disclose", "step": "01", "items": ["First message says it is AI", "Voice: say it in the greeting", "Visible label in the widget"] },
+        { "title": "Mark", "step": "02", "color": "terra", "items": ["Machine-readable marks on generated media", "Label deepfake-style content", "Keep generator metadata"] },
+        { "title": "Log", "step": "03", "color": "sage", "items": ["Which model, which version", "Where disclosure is shown", "Escalation to a human"] },
+        { "title": "Review", "step": "04", "color": "cream", "items": ["Check after every release", "Owner per assistant", "Document for the DPO"] }
+      ] },
+      { "suffix": "checklist-de", "label": "Artikel 50 · Chatbot-Checkliste", "cards": [
+        { "title": "Offenlegen", "step": "01", "items": ["Erste Nachricht nennt KI", "Voice: Hinweis in der Begrüßung", "Sichtbares Label im Widget"] },
+        { "title": "Kennzeichnen", "step": "02", "color": "terra", "items": ["Maschinenlesbare Markierung", "Deepfake-artige Inhalte labeln", "Generator-Metadaten behalten"] },
+        { "title": "Protokollieren", "step": "03", "color": "sage", "items": ["Welches Modell, welche Version", "Wo der Hinweis erscheint", "Übergabe an einen Menschen"] },
+        { "title": "Prüfen", "step": "04", "color": "cream", "items": ["Nach jedem Release testen", "Verantwortliche pro Assistent", "Dokumentation für den DSB"] }
+      ] }
+    ]
+  },
+  {
+    "name": "blog-n8n-3",
+    "cover": { "word": "n8n 3", "sub": "upgrade guide", "motif": "flow", "motifArg": ["Trigger", "AI Agent", "Approve", "CRM", "Notify"], "seed": 23 },
+    "diagrams": [
+      { "suffix": "whats-new-en", "label": "n8n 3 · what changed", "cards": [
+        { "title": "Stable release", "items": ["3.4.1 default on Cloud, Docker, GitHub since 1 Dec 2026", "2.x: security fixes only until at least Dec 2027"] },
+        { "title": "Agent channels", "color": "sage", "highlight": true, "items": ["Microsoft Teams", "WhatsApp Business Platform", "API for custom apps", "Agents themselves still preview"] },
+        { "title": "Self-healing", "color": "terra", "items": ["Assistant investigates failed runs", "Proposes a fix", "Publishes only after approval", "Preview, not on Enterprise"] },
+        { "title": "Enterprise", "color": "cream", "items": ["SCIM 2.0 provisioning", "Users follow your identity provider"] }
+      ] },
+      { "suffix": "whats-new-de", "label": "n8n 3 · was sich ändert", "cards": [
+        { "title": "Stabiles Release", "items": ["3.4.1 Standard auf Cloud, Docker, GitHub seit 1. Dez 2026", "2.x: nur Sicherheitsfixes bis mind. Dez 2027"] },
+        { "title": "Agent-Kanäle", "color": "sage", "highlight": true, "items": ["Microsoft Teams", "WhatsApp Business Platform", "API für eigene Apps", "Agents selbst noch Preview"] },
+        { "title": "Self-Healing", "color": "terra", "items": ["Assistent analysiert Fehlläufe", "Schlägt einen Fix vor", "Live erst nach Freigabe", "Preview, nicht in Enterprise"] },
+        { "title": "Enterprise", "color": "cream", "items": ["SCIM-2.0-Provisioning", "Nutzer folgen Ihrem Identity Provider"] }
+      ] },
+      { "suffix": "migration-en", "label": "n8n 2 → 3 · migration path", "cards": [
+        { "title": "Inventory", "step": "01", "items": ["Export all workflows", "List community nodes", "Note credentials and webhooks"] },
+        { "title": "Staging", "step": "02", "color": "terra", "items": ["Clone production DB", "Run 3.x side by side", "Same env vars, new URL"] },
+        { "title": "Test", "step": "03", "color": "sage", "highlight": true, "items": ["Replay real payloads", "Compare outputs", "Watch AI node changes"] },
+        { "title": "Cut over", "step": "04", "color": "cream", "items": ["Quiet window", "Switch webhooks", "Keep 2.x warm for rollback"] }
+      ] },
+      { "suffix": "migration-de", "label": "n8n 2 → 3 · Migrationspfad", "cards": [
+        { "title": "Inventur", "step": "01", "items": ["Alle Workflows exportieren", "Community-Nodes auflisten", "Credentials und Webhooks notieren"] },
+        { "title": "Staging", "step": "02", "color": "terra", "items": ["Produktions-DB klonen", "3.x parallel betreiben", "Gleiche Env-Variablen, neue URL"] },
+        { "title": "Testen", "step": "03", "color": "sage", "highlight": true, "items": ["Echte Payloads abspielen", "Ergebnisse vergleichen", "Änderungen an KI-Nodes prüfen"] },
+        { "title": "Umschalten", "step": "04", "color": "cream", "items": ["Ruhiges Zeitfenster", "Webhooks umstellen", "2.x für Rollback bereithalten"] }
+      ] }
+    ]
+  },
+  {
+    "name": "blog-ai-receptionist",
+    "cover": { "word": "VOICE", "sub": "AI receptionist for SMEs", "motif": "wave", "seed": 31 },
+    "diagrams": [
+      { "suffix": "call-flow-en", "label": "AI receptionist · call flow", "cards": [
+        { "title": "Answer", "step": "01", "items": ["Every call, 24/7", "Discloses it is AI", "Greets in under a second"] },
+        { "title": "Understand", "step": "02", "color": "terra", "items": ["Intent: book, ask, complain", "Pulls facts from your knowledge base", "Checks opening hours, prices"] },
+        { "title": "Act", "step": "03", "color": "sage", "highlight": true, "items": ["Books in the calendar", "Creates a CRM lead", "Sends SMS or email summary"] },
+        { "title": "Hand off", "step": "04", "color": "cream", "items": ["Urgent: transfer live", "Complex: callback task", "Full transcript to the team"] }
+      ] },
+      { "suffix": "call-flow-de", "label": "KI-Telefonassistent · Anrufablauf", "cards": [
+        { "title": "Annehmen", "step": "01", "items": ["Jeder Anruf, rund um die Uhr", "Sagt, dass es KI ist", "Begrüßung in unter 1 Sekunde"] },
+        { "title": "Verstehen", "step": "02", "color": "terra", "items": ["Anliegen: Termin, Frage, Reklamation", "Fakten aus der Wissensbasis", "Öffnungszeiten, Preise prüfen"] },
+        { "title": "Handeln", "step": "03", "color": "sage", "highlight": true, "items": ["Bucht im Kalender", "Legt Lead im CRM an", "Sendet SMS- oder E-Mail-Zusammenfassung"] },
+        { "title": "Übergeben", "step": "04", "color": "cream", "items": ["Dringend: live durchstellen", "Komplex: Rückrufaufgabe", "Transkript ans Team"] }
+      ] },
+      { "suffix": "options-en", "label": "Front desk options · compared", "cards": [
+        { "title": "Human front desk", "items": ["Best empathy and judgement", "Fixed salary plus cover", "Misses calls in peaks and after hours"] },
+        { "title": "Answering service", "color": "terra", "items": ["Takes messages", "Rarely books or updates systems", "Per-call or monthly fee"] },
+        { "title": "AI receptionist", "color": "sage", "highlight": true, "items": ["Answers every call at once", "Books, qualifies, logs", "Usage-based cost", "Needs a clear handoff rule"] }
+      ], "footer": "Best setup for most SMEs: AI answers first, humans handle exceptions and VIP callers." },
+      { "suffix": "options-de", "label": "Empfang · Optionen im Vergleich", "cards": [
+        { "title": "Mitarbeiter am Empfang", "items": ["Beste Empathie und Urteilskraft", "Festes Gehalt plus Vertretung", "Verpasst Anrufe in Spitzen und abends"] },
+        { "title": "Telefonservice", "color": "terra", "items": ["Nimmt Nachrichten auf", "Bucht selten, pflegt keine Systeme", "Gebühr pro Anruf oder Monat"] },
+        { "title": "KI-Telefonassistent", "color": "sage", "highlight": true, "items": ["Nimmt jeden Anruf sofort an", "Bucht, qualifiziert, protokolliert", "Nutzungsbasierte Kosten", "Braucht klare Übergaberegel"] }
+      ], "footer": "Für die meisten KMU ideal: KI nimmt zuerst an, Menschen übernehmen Ausnahmen und VIP-Anrufer." }
+    ]
+  },
+  {
+    "name": "blog-geo-ai-search",
+    "cover": { "word": "GEO", "sub": "AI Overviews · AI Mode · ChatGPT", "motif": "search", "seed": 41 },
+    "diagrams": [
+      { "suffix": "seo-vs-geo-en", "label": "SEO vs GEO · what each needs", "cards": [
+        { "title": "Classic SEO", "items": ["Crawlable, indexable pages", "Keyword-matched titles", "Backlinks and authority", "Fast, mobile-friendly"] },
+        { "title": "GEO", "color": "sage", "highlight": true, "items": ["Answer in the first 2 sentences", "Facts with numbers and dates", "Clear entity: who, where, what", "Mentioned on trusted third-party sites"] },
+        { "title": "Both", "color": "terra", "items": ["Structured data", "Original data and examples", "Updated content", "One page per intent"] }
+      ], "footer": "GEO is a layer on top of SEO, not a replacement. Pages that are not indexed cannot be cited." },
+      { "suffix": "seo-vs-geo-de", "label": "SEO vs GEO · was beides braucht", "cards": [
+        { "title": "Klassisches SEO", "items": ["Crawlbare, indexierbare Seiten", "Keyword-passende Titel", "Backlinks und Autorität", "Schnell und mobilfreundlich"] },
+        { "title": "GEO", "color": "sage", "highlight": true, "items": ["Antwort in den ersten 2 Sätzen", "Fakten mit Zahlen und Datum", "Klare Entität: wer, wo, was", "Erwähnungen auf vertrauten Drittseiten"] },
+        { "title": "Beides", "color": "terra", "items": ["Strukturierte Daten", "Eigene Daten und Beispiele", "Aktuelle Inhalte", "Eine Seite pro Suchintention"] }
+      ], "footer": "GEO ist eine Schicht über SEO, kein Ersatz. Was nicht indexiert ist, kann nicht zitiert werden." },
+      { "suffix": "citable-page-en", "label": "Anatomy of a citable page", "cards": [
+        { "title": "Answer first", "step": "01", "items": ["Question as H2", "40–60 word direct answer", "Then the detail"] },
+        { "title": "Evidence", "step": "02", "color": "terra", "items": ["Numbers with a source and date", "Worked example", "Price ranges, not 'it depends'"] },
+        { "title": "Structure", "step": "03", "color": "sage", "highlight": true, "items": ["Tables and lists", "FAQ and Article schema", "One topic per section"] },
+        { "title": "Entity", "step": "04", "color": "cream", "items": ["Consistent name and address", "About page with facts", "sameAs to real profiles"] }
+      ] },
+      { "suffix": "citable-page-de", "label": "Anatomie einer zitierfähigen Seite", "cards": [
+        { "title": "Antwort zuerst", "step": "01", "items": ["Frage als H2", "Direkte Antwort in 40–60 Wörtern", "Danach die Details"] },
+        { "title": "Belege", "step": "02", "color": "terra", "items": ["Zahlen mit Quelle und Datum", "Durchgerechnetes Beispiel", "Preisspannen statt 'kommt drauf an'"] },
+        { "title": "Struktur", "step": "03", "color": "sage", "highlight": true, "items": ["Tabellen und Listen", "FAQ- und Article-Schema", "Ein Thema pro Abschnitt"] },
+        { "title": "Entität", "step": "04", "color": "cream", "items": ["Einheitlicher Name und Adresse", "Über-uns-Seite mit Fakten", "sameAs zu echten Profilen"] }
+      ] }
+    ]
+  },
+  {
+    "name": "blog-mcp-business",
+    "cover": { "word": "MCP", "sub": "connect agents to your systems", "motif": "plugs", "seed": 53 },
+    "diagrams": [
+      { "suffix": "architecture-en", "label": "MCP · how the pieces fit", "cards": [
+        { "title": "Host", "step": "01", "items": ["The AI app or agent", "Claude, ChatGPT, Copilot, n8n, your app"] },
+        { "title": "MCP client", "step": "02", "color": "terra", "items": ["Speaks the protocol", "Lists tools and resources", "Sends tool calls"] },
+        { "title": "MCP server", "step": "03", "color": "sage", "highlight": true, "items": ["Your adapter", "Exposes a few named tools", "Checks auth and scope"] },
+        { "title": "Your system", "step": "04", "color": "cream", "items": ["CRM, ERP, shop, database", "Never exposed directly"] }
+      ], "footer": "Build the server once; every MCP-capable agent can then use the same tools under the same rules." },
+      { "suffix": "architecture-de", "label": "MCP · wie die Teile zusammenspielen", "cards": [
+        { "title": "Host", "step": "01", "items": ["Die KI-App oder der Agent", "Claude, ChatGPT, Copilot, n8n, Ihre App"] },
+        { "title": "MCP-Client", "step": "02", "color": "terra", "items": ["Spricht das Protokoll", "Listet Tools und Ressourcen", "Sendet Tool-Aufrufe"] },
+        { "title": "MCP-Server", "step": "03", "color": "sage", "highlight": true, "items": ["Ihr Adapter", "Stellt wenige benannte Tools bereit", "Prüft Auth und Berechtigungen"] },
+        { "title": "Ihr System", "step": "04", "color": "cream", "items": ["CRM, ERP, Shop, Datenbank", "Nie direkt freigegeben"] }
+      ], "footer": "Server einmal bauen – danach nutzt jeder MCP-fähige Agent dieselben Tools nach denselben Regeln." },
+      { "suffix": "security-en", "label": "MCP server · security baseline", "cards": [
+        { "title": "Authenticate", "items": ["OAuth or enterprise SSO", "No server on the open internet without auth", "Short-lived tokens"] },
+        { "title": "Scope", "color": "terra", "items": ["Read tools separate from write tools", "Small, named actions", "No generic SQL or shell"] },
+        { "title": "Audit", "color": "sage", "highlight": true, "items": ["Log every call with user and agent", "Alert on unusual volume", "Keep 30–90 days"] },
+        { "title": "Isolate", "color": "cream", "items": ["Run in its own container", "Pin and review dependencies", "Patch CVEs quickly"] }
+      ] },
+      { "suffix": "security-de", "label": "MCP-Server · Sicherheits-Basis", "cards": [
+        { "title": "Authentifizieren", "items": ["OAuth oder Enterprise-SSO", "Kein Server ohne Auth im offenen Netz", "Kurzlebige Tokens"] },
+        { "title": "Begrenzen", "color": "terra", "items": ["Lese- und Schreib-Tools trennen", "Kleine, benannte Aktionen", "Kein generisches SQL oder Shell"] },
+        { "title": "Protokollieren", "color": "sage", "highlight": true, "items": ["Jeden Aufruf mit Nutzer und Agent loggen", "Alarm bei ungewöhnlichem Volumen", "30–90 Tage aufbewahren"] },
+        { "title": "Isolieren", "color": "cream", "items": ["Eigener Container", "Abhängigkeiten pinnen und prüfen", "CVEs schnell patchen"] }
+      ] }
+    ]
+  },
+  {
+    "name": "blog-wordpress-7-ai",
+    "cover": { "word": "WP 7", "sub": "AI in WordPress core", "motif": "layers", "seed": 61 },
+    "diagrams": [
+      { "suffix": "apis-en", "label": "WordPress 7.0 · the AI building blocks", "cards": [
+        { "title": "AI Client", "items": ["Provider-agnostic PHP interface in core", "Plugins call one API, any model"] },
+        { "title": "Connectors", "color": "terra", "items": ["One screen for AI provider keys", "Plugins stop asking for their own keys"] },
+        { "title": "Abilities API", "color": "sage", "highlight": true, "items": ["Site declares what can be done", "Create post, update product, read orders"] },
+        { "title": "MCP Adapter", "color": "cream", "items": ["External agents use those abilities", "Respects WordPress roles"] }
+      ], "footer": "Opt out site-wide with define( 'WP_AI_SUPPORT', false ); in wp-config.php." },
+      { "suffix": "apis-de", "label": "WordPress 7.0 · die KI-Bausteine", "cards": [
+        { "title": "AI Client", "items": ["Anbieterunabhängige PHP-Schnittstelle im Core", "Plugins nutzen eine API, jedes Modell"] },
+        { "title": "Connectors", "color": "terra", "items": ["Ein Screen für KI-Anbieter-Keys", "Plugins brauchen keine eigenen Keys"] },
+        { "title": "Abilities API", "color": "sage", "highlight": true, "items": ["Website beschreibt, was möglich ist", "Beitrag anlegen, Produkt ändern, Bestellungen lesen"] },
+        { "title": "MCP Adapter", "color": "cream", "items": ["Externe Agenten nutzen diese Abilities", "Respektiert WordPress-Rollen"] }
+      ], "footer": "Komplett abschalten mit define( 'WP_AI_SUPPORT', false ); in der wp-config.php." },
+      { "suffix": "decision-en", "label": "Your WordPress site · three paths", "cards": [
+        { "title": "Stay classic", "items": ["Brochure site, few editors", "Update to 7.x, keep AI off", "Focus on speed and security"] },
+        { "title": "Add AI workflows", "color": "sage", "highlight": true, "items": ["Content-heavy sites, WooCommerce", "Connectors + Abilities", "Agents draft, humans publish"] },
+        { "title": "Go headless", "color": "terra", "items": ["Performance and SEO limits reached", "WordPress as CMS, Next.js front end", "Higher build cost, lower running pain"] }
+      ] },
+      { "suffix": "decision-de", "label": "Ihre WordPress-Seite · drei Wege", "cards": [
+        { "title": "Klassisch bleiben", "items": ["Visitenkarten-Seite, wenige Redakteure", "Auf 7.x updaten, KI aus", "Fokus auf Tempo und Sicherheit"] },
+        { "title": "KI-Workflows ergänzen", "color": "sage", "highlight": true, "items": ["Content-starke Seiten, WooCommerce", "Connectors + Abilities", "Agenten entwerfen, Menschen veröffentlichen"] },
+        { "title": "Headless gehen", "color": "terra", "items": ["Performance- und SEO-Grenzen erreicht", "WordPress als CMS, Next.js-Frontend", "Höhere Baukosten, weniger Betriebsärger"] }
+      ] }
+    ]
+  },
+  {
+    "name": "blog-nextjs-cache-components",
+    "cover": { "word": "CACHE", "sub": "Next.js 16.4 · cache components", "motif": "blocks", "seed": 71 },
+    "diagrams": [
+      { "suffix": "model-en", "label": "Cache Components · one page, three speeds", "cards": [
+        { "title": "Static shell", "items": ["Layout, nav, hero, copy", "Prerendered at build", "Served instantly from the edge"] },
+        { "title": "Cached data", "color": "sage", "highlight": true, "items": ["'use cache' on functions or components", "cacheLife: minutes, hours, days", "cacheTag + revalidateTag on update"] },
+        { "title": "Dynamic holes", "color": "terra", "items": ["Cart, user, prices per region", "Wrapped in Suspense", "Streamed after the shell"] }
+      ], "footer": "Recommended default for new apps in 16.4 and planned as the framework default in Next.js 17." },
+      { "suffix": "model-de", "label": "Cache Components · eine Seite, drei Tempi", "cards": [
+        { "title": "Statische Hülle", "items": ["Layout, Navigation, Hero, Texte", "Beim Build vorgerendert", "Sofort vom Edge ausgeliefert"] },
+        { "title": "Gecachte Daten", "color": "sage", "highlight": true, "items": ["'use cache' für Funktionen oder Komponenten", "cacheLife: Minuten, Stunden, Tage", "cacheTag + revalidateTag bei Updates"] },
+        { "title": "Dynamische Lücken", "color": "terra", "items": ["Warenkorb, Nutzer, Regionalpreise", "In Suspense gekapselt", "Nach der Hülle gestreamt"] }
+      ], "footer": "In 16.4 empfohlener Standard für neue Apps, in Next.js 17 als Framework-Standard geplant." },
+      { "suffix": "migration-en", "label": "Adopting Cache Components · four steps", "cards": [
+        { "title": "Enable", "step": "01", "items": ["cacheComponents: true", "Upgrade to 16.4", "Read the build output"] },
+        { "title": "Find blockers", "step": "02", "color": "terra", "items": ["Dev warnings show what blocks the shell", "cookies(), headers(), uncached fetch"] },
+        { "title": "Cache or stream", "step": "03", "color": "sage", "highlight": true, "items": ["Stable data: 'use cache'", "Per-user data: Suspense", "Tag what the CMS updates"] },
+        { "title": "Measure", "step": "04", "color": "cream", "items": ["LCP and TTFB in field data", "Search Console CWV report", "Compare before and after"] }
+      ] },
+      { "suffix": "migration-de", "label": "Cache Components einführen · vier Schritte", "cards": [
+        { "title": "Aktivieren", "step": "01", "items": ["cacheComponents: true", "Auf 16.4 updaten", "Build-Ausgabe lesen"] },
+        { "title": "Blocker finden", "step": "02", "color": "terra", "items": ["Dev-Warnungen zeigen, was die Hülle blockiert", "cookies(), headers(), ungecachtes fetch"] },
+        { "title": "Cachen oder streamen", "step": "03", "color": "sage", "highlight": true, "items": ["Stabile Daten: 'use cache'", "Nutzerdaten: Suspense", "CMS-Updates mit Tags"] },
+        { "title": "Messen", "step": "04", "color": "cream", "items": ["LCP und TTFB in Felddaten", "Core-Web-Vitals-Bericht der Search Console", "Vorher und nachher vergleichen"] }
+      ] }
+    ]
+  },
+  {
+    "name": "blog-shopify-agentic-storefronts",
+    "cover": { "word": "AGENTIC", "sub": "Shopify storefronts in AI chat", "motif": "store", "seed": 83 },
+    "diagrams": [
+      { "suffix": "path-en", "label": "From catalog to AI chat checkout", "cards": [
+        { "title": "Catalog", "step": "01", "items": ["Products, variants, prices", "Stock and shipping rules", "Structured attributes"] },
+        { "title": "Syndication", "step": "02", "color": "terra", "items": ["Agentic Storefronts setting", "Catalog API for agents", "Policies travel with products"] },
+        { "title": "AI channel", "step": "03", "color": "sage", "highlight": true, "items": ["ChatGPT, Copilot, Perplexity", "Answers compare and recommend", "Your data decides if you appear"] },
+        { "title": "Checkout", "step": "04", "color": "cream", "items": ["Shopify checkout, you stay the merchant", "Orders land in your admin"] }
+      ] },
+      { "suffix": "path-de", "label": "Vom Katalog zum Checkout im KI-Chat", "cards": [
+        { "title": "Katalog", "step": "01", "items": ["Produkte, Varianten, Preise", "Bestand und Versandregeln", "Strukturierte Attribute"] },
+        { "title": "Syndizierung", "step": "02", "color": "terra", "items": ["Agentic-Storefronts-Einstellung", "Catalog API für Agenten", "Richtlinien reisen mit"] },
+        { "title": "KI-Kanal", "step": "03", "color": "sage", "highlight": true, "items": ["ChatGPT, Copilot, Perplexity", "Antworten vergleichen und empfehlen", "Ihre Daten entscheiden über Sichtbarkeit"] },
+        { "title": "Checkout", "step": "04", "color": "cream", "items": ["Shopify-Checkout, Sie bleiben Händler", "Bestellungen landen in Ihrem Admin"] }
+      ] },
+      { "suffix": "readiness-en", "label": "Product data readiness · checklist", "cards": [
+        { "title": "Titles", "items": ["What it is, not a slogan", "Brand, model, key spec", "No keyword stuffing"] },
+        { "title": "Attributes", "color": "sage", "highlight": true, "items": ["Size, material, compatibility", "Use metafields consistently", "GTIN where it exists"] },
+        { "title": "Answers", "color": "terra", "items": ["Who it is for and not for", "Care, warranty, returns", "Real reviews"] },
+        { "title": "Policies", "color": "cream", "items": ["Shipping times by country", "Return window", "Prices incl. VAT for EU"] }
+      ] },
+      { "suffix": "readiness-de", "label": "Produktdaten-Check · für KI-Kanäle", "cards": [
+        { "title": "Titel", "items": ["Was es ist, kein Slogan", "Marke, Modell, Kernmerkmal", "Kein Keyword-Stuffing"] },
+        { "title": "Attribute", "color": "sage", "highlight": true, "items": ["Größe, Material, Kompatibilität", "Metafelder einheitlich nutzen", "GTIN, wo vorhanden"] },
+        { "title": "Antworten", "color": "terra", "items": ["Für wen geeignet und für wen nicht", "Pflege, Garantie, Rückgabe", "Echte Bewertungen"] },
+        { "title": "Richtlinien", "color": "cream", "items": ["Lieferzeiten pro Land", "Rückgabefrist", "Preise inkl. MwSt. in der EU"] }
+      ] }
+    ]
+  },
+  {
+    "name": "blog-agent-governance",
+    "cover": { "word": "GOVERN", "sub": "AI agents as service accounts", "motif": "identity", "seed": 97 },
+    "diagrams": [
+      { "suffix": "identity-en", "label": "Every agent needs an identity card", "cards": [
+        { "title": "Owner", "items": ["A named person, not a team alias", "Approves changes to prompts and tools"] },
+        { "title": "Scope", "color": "sage", "highlight": true, "items": ["Own service account", "Least-privilege tools", "Read and write separated"] },
+        { "title": "Budget", "color": "terra", "items": ["Max steps per job", "Max spend per day", "Max runtime"] },
+        { "title": "Off switch", "color": "cream", "items": ["One-click disable", "Revoke tokens", "Rollback to last version"] }
+      ] },
+      { "suffix": "identity-de", "label": "Jeder Agent braucht einen Ausweis", "cards": [
+        { "title": "Verantwortlich", "items": ["Eine benannte Person, kein Team-Alias", "Gibt Prompt- und Tool-Änderungen frei"] },
+        { "title": "Rechte", "color": "sage", "highlight": true, "items": ["Eigenes Servicekonto", "Minimale Tool-Rechte", "Lesen und Schreiben getrennt"] },
+        { "title": "Budget", "color": "terra", "items": ["Max. Schritte pro Job", "Max. Kosten pro Tag", "Max. Laufzeit"] },
+        { "title": "Notschalter", "color": "cream", "items": ["Abschalten per Klick", "Tokens widerrufen", "Rollback auf letzte Version"] }
+      ] },
+      { "suffix": "maturity-en", "label": "Agent governance · maturity levels", "cards": [
+        { "title": "Level 1 · Pilot", "items": ["Runs as a person's login", "No logs", "Nobody knows the cost"] },
+        { "title": "Level 2 · Managed", "color": "terra", "items": ["Service account", "Owner and budget", "Basic logs"] },
+        { "title": "Level 3 · Governed", "color": "sage", "highlight": true, "items": ["Registry of all agents", "Evals before release", "Human approval for risky actions"] },
+        { "title": "Level 4 · Audited", "color": "cream", "items": ["Quarterly access review", "Incident playbook", "Reports for DPO and auditors"] }
+      ] },
+      { "suffix": "maturity-de", "label": "Agenten-Governance · Reifegrade", "cards": [
+        { "title": "Stufe 1 · Pilot", "items": ["Läuft mit persönlichem Login", "Keine Logs", "Kosten unbekannt"] },
+        { "title": "Stufe 2 · Verwaltet", "color": "terra", "items": ["Servicekonto", "Verantwortliche und Budget", "Basis-Logs"] },
+        { "title": "Stufe 3 · Gesteuert", "color": "sage", "highlight": true, "items": ["Register aller Agenten", "Evals vor jedem Release", "Freigabe für riskante Aktionen"] },
+        { "title": "Stufe 4 · Geprüft", "color": "cream", "items": ["Quartalsweise Rechteprüfung", "Incident-Playbook", "Berichte für DSB und Prüfer"] }
+      ] }
+    ]
+  },
+  {
+    "name": "blog-ai-roadmap-2027",
+    "cover": { "word": "2027", "sub": "AI automation roadmap", "motif": "timeline", "seed": 107 },
+    "diagrams": [
+      { "suffix": "quarters-en", "label": "A 12-month AI automation roadmap", "cards": [
+        { "title": "Q1 · Foundations", "step": "Jan–Mar", "items": ["Process inventory", "Data and access cleanup", "2 quick-win workflows live"] },
+        { "title": "Q2 · Customers", "step": "Apr–Jun", "color": "terra", "items": ["Website chatbot with RAG", "Lead routing to CRM", "Article 50 disclosure checked"] },
+        { "title": "Q3 · Voice + agents", "step": "Jul–Sep", "color": "sage", "highlight": true, "items": ["AI receptionist", "First agent with approvals", "Cost per job tracked"] },
+        { "title": "Q4 · Scale", "step": "Oct–Dec", "color": "cream", "items": ["Agent registry and reviews", "Retire manual steps", "Plan 2028 budget from real ROI"] }
+      ] },
+      { "suffix": "quarters-de", "label": "12-Monats-Roadmap für KI-Automatisierung", "cards": [
+        { "title": "Q1 · Fundament", "step": "Jan–Mär", "items": ["Prozessinventur", "Daten und Zugänge aufräumen", "2 Quick-Win-Workflows live"] },
+        { "title": "Q2 · Kunden", "step": "Apr–Jun", "color": "terra", "items": ["Website-Chatbot mit RAG", "Lead-Routing ins CRM", "Artikel-50-Hinweis geprüft"] },
+        { "title": "Q3 · Voice + Agenten", "step": "Jul–Sep", "color": "sage", "highlight": true, "items": ["KI-Telefonassistent", "Erster Agent mit Freigaben", "Kosten pro Job gemessen"] },
+        { "title": "Q4 · Skalieren", "step": "Okt–Dez", "color": "cream", "items": ["Agenten-Register und Reviews", "Manuelle Schritte abschaffen", "Budget 2028 aus echtem ROI"] }
+      ] },
+      { "suffix": "priorities-en", "label": "How to pick what to automate first", "cards": [
+        { "title": "Do first", "color": "sage", "highlight": true, "items": ["High volume, clear rules", "Lead intake, invoices, FAQs", "Payback under 6 months"] },
+        { "title": "Plan carefully", "color": "terra", "items": ["High value, messy inputs", "Quotes, support triage, voice", "Needs evals and approvals"] },
+        { "title": "Avoid for now", "items": ["Rare tasks", "Decisions with legal weight and no review", "Processes nobody owns"] }
+      ] },
+      { "suffix": "priorities-de", "label": "Was Sie zuerst automatisieren sollten", "cards": [
+        { "title": "Zuerst umsetzen", "color": "sage", "highlight": true, "items": ["Hohes Volumen, klare Regeln", "Lead-Eingang, Rechnungen, FAQs", "Amortisation unter 6 Monaten"] },
+        { "title": "Sorgfältig planen", "color": "terra", "items": ["Hoher Wert, unstrukturierte Eingaben", "Angebote, Support-Triage, Voice", "Braucht Evals und Freigaben"] },
+        { "title": "Vorerst meiden", "items": ["Seltene Aufgaben", "Rechtlich relevante Entscheidungen ohne Prüfung", "Prozesse ohne Verantwortliche"] }
+      ] }
+    ]
+  }
+]

@@ -2,6 +2,7 @@
 import { NextResponse } from "next/server";
 import fs from "fs";
 import path from "path";
+import { saveLead } from "@/lib/leads-store";
 
 type ContactLead = {
   id: string;
@@ -54,28 +55,9 @@ function escapeHtml(value: string) {
 }
 
 /** Vercel/serverless filesystems are read-only — never fail a successful email on write. */
-function persistLead(lead: ContactLead) {
-  try {
-    const leadsDir = path.join(process.cwd(), "data");
-    const leadsFile = path.join(leadsDir, "leads.json");
-
-    if (!fs.existsSync(leadsDir)) {
-      fs.mkdirSync(leadsDir, { recursive: true });
-    }
-
-    let leads: ContactLead[] = [];
-    if (fs.existsSync(leadsFile)) {
-      const data = fs.readFileSync(leadsFile, "utf-8");
-      leads = JSON.parse(data) as ContactLead[];
-    }
-
-    leads.push(lead);
-    fs.writeFileSync(leadsFile, JSON.stringify(leads, null, 2));
-    return true;
-  } catch (error) {
-    console.error("Lead file persistence skipped (expected on serverless):", error);
-    return false;
-  }
+async function persistLead(lead: ContactLead) {
+  // Stored in Supabase (public.leads) in production; data/leads.json only in local development.
+  return saveLead(lead);
 }
 
 function buildCustomerConfirmationHtml({
@@ -353,7 +335,7 @@ export async function POST(request: Request) {
       console.error("Missing RESEND_API_KEY in server environment.");
       newLead.emailStatus = "failed";
       newLead.emailError = "Missing RESEND_API_KEY";
-      persistLead(newLead);
+      await persistLead(newLead);
       return NextResponse.json({ error: "Email service is not configured" }, { status: 500 });
     }
 
@@ -386,7 +368,7 @@ export async function POST(request: Request) {
       console.error("Resend notification email error:", notificationError);
       newLead.emailStatus = "failed";
       newLead.emailError = notificationError;
-      persistLead(newLead);
+      await persistLead(newLead);
       return NextResponse.json({ error: "Failed to deliver notification email" }, { status: 502 });
     }
 
@@ -394,7 +376,7 @@ export async function POST(request: Request) {
     if (!notificationData?.id) {
       newLead.emailStatus = "failed";
       newLead.emailError = "Missing notification email id in Resend response";
-      persistLead(newLead);
+      await persistLead(newLead);
       return NextResponse.json({ error: "Email provider response was invalid" }, { status: 502 });
     }
 
@@ -444,7 +426,7 @@ export async function POST(request: Request) {
       newLead.notificationEmailId = notificationData.id;
       newLead.customerEmailId = null;
       newLead.emailError = customerEmailError;
-      persistLead(newLead);
+      await persistLead(newLead);
       return NextResponse.json(
         {
           error: "Team notified, but customer confirmation email failed. Please retry or email hello@xcler.dev.",
@@ -461,7 +443,7 @@ export async function POST(request: Request) {
       newLead.emailStatus = "notification_sent";
       newLead.notificationEmailId = notificationData.id;
       newLead.emailError = customerEmailError;
-      persistLead(newLead);
+      await persistLead(newLead);
       return NextResponse.json(
         {
           error: "Team notified, but customer confirmation email failed. Please retry.",
@@ -476,7 +458,7 @@ export async function POST(request: Request) {
     newLead.notificationEmailId = notificationData.id;
     newLead.customerEmailId = customerEmailId;
     newLead.emailError = "";
-    persistLead(newLead);
+    await persistLead(newLead);
 
     return NextResponse.json(
       {

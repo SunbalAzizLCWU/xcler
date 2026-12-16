@@ -1,95 +1,68 @@
-// src/app/api/admin/leads/route.ts
 import { NextResponse } from "next/server";
-import { requireAdmin } from "@/lib/admin-auth";
-import fs from "fs";
-import path from "path";
-
-type LeadStatus = "new" | "contacted" | "closed" | string;
-
-type LeadRecord = {
-  id: string;
-  status: LeadStatus;
-  [key: string]: unknown;
-};
+import { requireAdmin, NO_STORE } from "@/lib/admin-auth";
+import {
+  LEAD_STATUSES,
+  deleteLead,
+  getLeadStoreKind,
+  listLeads,
+  updateLeadStatus,
+  type LeadStatus,
+} from "@/lib/leads-store";
 
 export const dynamic = "force-dynamic";
 
 export async function GET(request: Request) {
   const denied = requireAdmin(request);
   if (denied) return denied;
+  const store = getLeadStoreKind();
   try {
-    const leadsFile = path.join(process.cwd(), "data", "leads.json");
-
-    if (!fs.existsSync(leadsFile)) {
-      return NextResponse.json({ leads: [] });
-    }
-
-    const data = fs.readFileSync(leadsFile, "utf-8");
-    const leads = JSON.parse(data) as LeadRecord[];
-
-    return NextResponse.json({ leads });
-  } catch {
-    return NextResponse.json({ leads: [] });
+    const leads = await listLeads();
+    return NextResponse.json({ leads, store, storeError: null }, { headers: NO_STORE });
+  } catch (error) {
+    console.error("Listing leads failed:", error);
+    const message = error instanceof Error ? error.message : "Unknown error";
+    const missingTable = /leads|42P01|PGRST205|relation/i.test(message);
+    return NextResponse.json(
+      {
+        leads: [],
+        store,
+        storeError: missingTable
+          ? "The leads table does not exist yet. Run scripts/leads_schema.sql in Supabase."
+          : "Lead storage is unavailable right now.",
+      },
+      { headers: NO_STORE }
+    );
   }
 }
 
 export async function PUT(request: Request) {
   const denied = requireAdmin(request);
   if (denied) return denied;
+  const { id, status } = (await request.json().catch(() => ({}))) as { id?: string; status?: string };
+  if (!id || !status || !LEAD_STATUSES.includes(status as LeadStatus)) {
+    return NextResponse.json({ error: "Missing id or invalid status" }, { status: 400 });
+  }
   try {
-    const { id, status } = (await request.json()) as { id?: string; status?: LeadStatus };
-    const leadsFile = path.join(process.cwd(), "data", "leads.json");
-
-    if (!id || !status) {
-      return NextResponse.json({ error: "Missing id or status" }, { status: 400 });
-    }
-
-    if (!fs.existsSync(leadsFile)) {
-      return NextResponse.json({ error: "No leads found" }, { status: 404 });
-    }
-
-    const data = fs.readFileSync(leadsFile, "utf-8");
-    const leads = JSON.parse(data) as LeadRecord[];
-
-    const leadIndex = leads.findIndex((l) => l.id === id);
-    if (leadIndex === -1) {
-      return NextResponse.json({ error: "Lead not found" }, { status: 404 });
-    }
-
-    leads[leadIndex].status = status;
-    fs.writeFileSync(leadsFile, JSON.stringify(leads, null, 2));
-
-    return NextResponse.json({ success: true });
-  } catch {
-    return NextResponse.json(
-      { error: "Internal server error" },
-      { status: 500 }
-    );
+    const updated = await updateLeadStatus(id, status as LeadStatus);
+    if (!updated) return NextResponse.json({ error: "Lead not found" }, { status: 404 });
+    return NextResponse.json({ success: true }, { headers: NO_STORE });
+  } catch (error) {
+    console.error("Updating lead failed:", error);
+    return NextResponse.json({ error: "Could not update the lead" }, { status: 500 });
   }
 }
 
 export async function DELETE(request: Request) {
   const denied = requireAdmin(request);
   if (denied) return denied;
+  const { id } = (await request.json().catch(() => ({}))) as { id?: string };
+  if (!id) return NextResponse.json({ error: "Missing id" }, { status: 400 });
   try {
-    const { id } = (await request.json()) as { id?: string };
-    const leadsFile = path.join(process.cwd(), "data", "leads.json");
-
-    if (!fs.existsSync(leadsFile)) {
-      return NextResponse.json({ error: "No leads found" }, { status: 404 });
-    }
-
-    const data = fs.readFileSync(leadsFile, "utf-8");
-    let leads = JSON.parse(data) as LeadRecord[];
-
-    leads = leads.filter((l) => l.id !== id);
-    fs.writeFileSync(leadsFile, JSON.stringify(leads, null, 2));
-
-    return NextResponse.json({ success: true });
-  } catch {
-    return NextResponse.json(
-      { error: "Internal server error" },
-      { status: 500 }
-    );
+    const deleted = await deleteLead(id);
+    if (!deleted) return NextResponse.json({ error: "Lead not found" }, { status: 404 });
+    return NextResponse.json({ success: true }, { headers: NO_STORE });
+  } catch (error) {
+    console.error("Deleting lead failed:", error);
+    return NextResponse.json({ error: "Could not delete the lead" }, { status: 500 });
   }
 }

@@ -1,7 +1,8 @@
 import type { Metadata, Viewport } from "next";
 import { DM_Sans, IBM_Plex_Mono, Syne } from "next/font/google";
 import dynamic from "next/dynamic";
-import { NextIntlClientProvider } from "next-intl";
+import { NextIntlClientProvider, hasLocale } from "next-intl";
+import { notFound } from "next/navigation";
 import { getMessages, getTranslations, setRequestLocale } from "next-intl/server";
 import { Navbar } from "@/components/layout/Navbar";
 import { Footer } from "@/components/layout/Footer";
@@ -74,6 +75,7 @@ export async function generateMetadata({
   params: Promise<{ locale: string }>;
 }): Promise<Metadata> {
   const { locale } = await params;
+  if (!hasLocale(["de", "en"], locale)) notFound();
   const t = await getTranslations({ locale, namespace: "Metadata" });
   const pageTitle = t("pageTitle");
   const pageDescription = clampDescription(t("pageDescription"));
@@ -170,6 +172,7 @@ export default async function RootLayout({
   children: React.ReactNode;
 }) {
   const { locale } = await params;
+  if (!hasLocale(["de", "en"], locale)) notFound();
   setRequestLocale(locale);
   const messages = await getMessages({ locale });
 

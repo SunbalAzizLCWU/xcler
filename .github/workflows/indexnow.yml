@@ -1,0 +1,28 @@
+# After every successful Vercel production deploy, tell IndexNow (Bing, Yandex, Seznam, Naver …)
+# about pages changed in the last 3 days. Needs the repository secret CRON_SECRET, set to the
+# same value as the CRON_SECRET environment variable in Vercel. Without it the job is skipped.
+name: IndexNow ping after deploy
+
+on:
+  deployment_status:
+
+permissions: {}
+
+jobs:
+  ping:
+    if: github.event.deployment_status.state == 'success' && github.event.deployment.environment == 'Production'
+    runs-on: ubuntu-latest
+    timeout-minutes: 5
+    steps:
+      - name: Submit changed URLs to IndexNow
+        env:
+          CRON_SECRET: ${{ secrets.CRON_SECRET }}
+        run: |
+          if [ -z "$CRON_SECRET" ]; then
+            echo "CRON_SECRET repository secret is not set; skipping IndexNow ping."
+            exit 0
+          fi
+          sleep 20
+          curl --fail-with-body -sS --max-time 60 \
+            -H "Authorization: Bearer $CRON_SECRET" \
+            "https://xcler.dev/api/indexnow?days=3"

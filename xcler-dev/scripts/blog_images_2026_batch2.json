@@ -1,0 +1,276 @@
+[
+  {
+    "name": "blog-e-invoicing",
+    "cover": { "word": "INVOICE", "sub": "E-invoicing · XRechnung · ZUGFeRD", "motif": "flow", "motifArg": ["XML / PDF", "Extract", "Validate", "Approve", "Book"], "seed": 131 },
+    "diagrams": [
+      { "suffix": "timeline-en", "label": "Germany · e-invoicing deadlines", "cards": [
+        { "title": "Since 1 Jan 2025", "color": "stone", "items": ["All domestic B2B businesses must be able to receive e-invoices", "Formats: XRechnung, ZUGFeRD 2.0.1+", "A plain PDF is no longer an e-invoice"] },
+        { "title": "From 1 Jan 2027", "highlight": true, "color": "sage", "items": ["Issuing becomes mandatory above €800,000 prior-year turnover", "Paper and PDF only for smaller firms", "Plan the switch in 2026"] },
+        { "title": "From 1 Jan 2028", "color": "terra", "items": ["All businesses must issue e-invoices", "Transition rules for EDI end", "Invoices up to €250 stay exempt"] }
+      ], "footer": "Applies to domestic B2B invoices between businesses established in Germany. Check details with your tax adviser." },
+      { "suffix": "timeline-de", "label": "Deutschland · Fristen der E-Rechnung", "cards": [
+        { "title": "Seit 1. Jan 2025", "color": "stone", "items": ["Alle inländischen B2B-Unternehmen müssen E-Rechnungen empfangen können", "Formate: XRechnung, ZUGFeRD ab 2.0.1", "Ein reines PDF ist keine E-Rechnung mehr"] },
+        { "title": "Ab 1. Jan 2027", "highlight": true, "color": "sage", "items": ["Ausstellungspflicht über 800.000 € Vorjahresumsatz", "Papier und PDF nur noch für kleinere Firmen", "Umstellung 2026 planen"] },
+        { "title": "Ab 1. Jan 2028", "color": "terra", "items": ["Alle Unternehmen stellen E-Rechnungen aus", "Übergangsregeln für EDI enden", "Rechnungen bis 250 € bleiben ausgenommen"] }
+      ], "footer": "Gilt für inländische B2B-Rechnungen zwischen in Deutschland ansässigen Unternehmen. Details mit der Steuerberatung klären." },
+      { "suffix": "workflow-en", "label": "Automated incoming invoice workflow", "cards": [
+        { "step": "01", "title": "Receive", "items": ["Invoice inbox, portal or Peppol", "XML parsed directly", "PDFs read by AI extraction"] },
+        { "step": "02", "title": "Validate", "color": "terra", "items": ["Format and mandatory fields", "VAT ID and bank details", "Duplicate check", "Match to order"] },
+        { "step": "03", "title": "Approve", "color": "sage", "items": ["Rules by amount and cost centre", "Approval in mail or Teams", "Exceptions to a person"] },
+        { "step": "04", "title": "Book", "color": "cream", "items": ["Export to DATEV or ERP", "GoBD-compliant archive", "Payment run prepared"] }
+      ], "footer": "Typical result: invoices booked in minutes instead of days, with every step logged." },
+      { "suffix": "workflow-de", "label": "Automatisierter Rechnungseingang", "cards": [
+        { "step": "01", "title": "Empfangen", "items": ["Rechnungspostfach, Portal oder Peppol", "XML direkt auslesen", "PDFs per KI-Extraktion lesen"] },
+        { "step": "02", "title": "Prüfen", "color": "terra", "items": ["Format und Pflichtangaben", "USt-IdNr. und Bankdaten", "Dublettenprüfung", "Abgleich mit Bestellung"] },
+        { "step": "03", "title": "Freigeben", "color": "sage", "items": ["Regeln nach Betrag und Kostenstelle", "Freigabe per Mail oder Teams", "Ausnahmen an einen Menschen"] },
+        { "step": "04", "title": "Buchen", "color": "cream", "items": ["Export an DATEV oder ERP", "GoBD-konforme Archivierung", "Zahllauf vorbereitet"] }
+      ], "footer": "Typisches Ergebnis: Rechnungen in Minuten statt Tagen gebucht, jeder Schritt protokolliert." }
+    ]
+  },
+  {
+    "name": "blog-accessibility-act",
+    "cover": { "word": "ACCESS", "sub": "BFSG · European Accessibility Act", "motif": "shield", "motifArg": "WCAG 2.1 AA", "seed": 137 },
+    "diagrams": [
+      { "suffix": "scope-en", "label": "Accessibility Act · who is affected", "cards": [
+        { "title": "In scope", "color": "terra", "items": ["Online shops selling to consumers", "Booking and ticketing", "Consumer banking services", "E-books and related apps"] },
+        { "title": "Usually exempt", "color": "stone", "items": ["Micro-enterprises providing services (under 10 staff and up to €2m turnover)", "Pure B2B offers", "Purely informational sites without contracts"] },
+        { "title": "What you need", "highlight": true, "color": "sage", "items": ["WCAG 2.1 AA as the practical standard", "Accessible checkout and forms", "Accessibility statement", "Feedback contact"] }
+      ], "footer": "In force in Germany since 28 June 2025. Market surveillance can order fixes and impose fines." },
+      { "suffix": "scope-de", "label": "BFSG · wer betroffen ist", "cards": [
+        { "title": "Betroffen", "color": "terra", "items": ["Onlineshops für Verbraucher", "Buchungs- und Ticketportale", "Bankdienstleistungen für Verbraucher", "E-Books und zugehörige Apps"] },
+        { "title": "Meist ausgenommen", "color": "stone", "items": ["Kleinstunternehmen mit Dienstleistungen (unter 10 Beschäftigte und bis 2 Mio. € Umsatz)", "Reine B2B-Angebote", "Reine Infoseiten ohne Vertragsabschluss"] },
+        { "title": "Was Sie brauchen", "highlight": true, "color": "sage", "items": ["WCAG 2.1 AA als praktischer Maßstab", "Barrierefreier Checkout und Formulare", "Erklärung zur Barrierefreiheit", "Kontakt für Rückmeldungen"] }
+      ], "footer": "In Deutschland seit 28. Juni 2025 in Kraft. Die Marktüberwachung kann Nachbesserung anordnen und Bußgelder verhängen." },
+      { "suffix": "checklist-en", "label": "WCAG in practice · four principles", "cards": [
+        { "title": "Perceivable", "items": ["Alt text for images", "Contrast at least 4.5:1", "Captions for video", "No info by colour only"] },
+        { "title": "Operable", "color": "terra", "items": ["Everything works by keyboard", "Visible focus", "No keyboard traps", "Enough time for tasks"] },
+        { "title": "Understandable", "color": "sage", "items": ["Labels on every field", "Clear error messages", "Page language set", "Consistent navigation"] },
+        { "title": "Robust", "color": "cream", "items": ["Semantic HTML", "ARIA only where needed", "Screen reader tested", "Works when zoomed to 200%"] }
+      ], "footer": "Automated scanners find roughly a third of issues. Manual keyboard and screen reader tests find the rest." },
+      { "suffix": "checklist-de", "label": "WCAG in der Praxis · vier Prinzipien", "cards": [
+        { "title": "Wahrnehmbar", "items": ["Alt-Texte für Bilder", "Kontrast mindestens 4,5:1", "Untertitel für Videos", "Infos nicht nur über Farbe"] },
+        { "title": "Bedienbar", "color": "terra", "items": ["Alles per Tastatur nutzbar", "Sichtbarer Fokus", "Keine Tastaturfallen", "Genug Zeit für Aufgaben"] },
+        { "title": "Verständlich", "color": "sage", "items": ["Beschriftung an jedem Feld", "Klare Fehlermeldungen", "Seitensprache gesetzt", "Einheitliche Navigation"] },
+        { "title": "Robust", "color": "cream", "items": ["Semantisches HTML", "ARIA nur wo nötig", "Mit Screenreader getestet", "Funktioniert bei 200 % Zoom"] }
+      ], "footer": "Automatische Scanner finden etwa ein Drittel der Probleme. Den Rest finden manuelle Tests mit Tastatur und Screenreader." }
+    ]
+  },
+  {
+    "name": "blog-lead-qualification",
+    "cover": { "word": "LEADS", "sub": "AI lead qualification · CRM", "motif": "network", "seed": 139 },
+    "diagrams": [
+      { "suffix": "flow-en", "label": "AI lead qualification flow", "cards": [
+        { "step": "01", "title": "Capture", "items": ["Web forms", "Chat and WhatsApp", "Calls and email", "Events and imports"] },
+        { "step": "02", "title": "Enrich", "color": "terra", "items": ["Company and industry", "Size and location", "Website signals", "Existing CRM history"] },
+        { "step": "03", "title": "Score", "color": "sage", "items": ["Fit: does it match your ICP?", "Intent: how urgent?", "AI summary of the request"] },
+        { "step": "04", "title": "Route", "color": "cream", "items": ["Hot: sales within minutes", "Warm: nurture sequence", "Cold: newsletter", "Spam: discarded"] }
+      ], "footer": "AI sorts and prepares. People decide which deals to pursue." },
+      { "suffix": "flow-de", "label": "KI-Lead-Qualifizierung im Ablauf", "cards": [
+        { "step": "01", "title": "Erfassen", "items": ["Webformulare", "Chat und WhatsApp", "Anrufe und E-Mail", "Messen und Importe"] },
+        { "step": "02", "title": "Anreichern", "color": "terra", "items": ["Firma und Branche", "Größe und Standort", "Signale der Website", "Bisherige CRM-Historie"] },
+        { "step": "03", "title": "Bewerten", "color": "sage", "items": ["Passung: entspricht es Ihrem Zielkunden?", "Absicht: wie dringend?", "KI-Zusammenfassung der Anfrage"] },
+        { "step": "04", "title": "Verteilen", "color": "cream", "items": ["Heiß: Vertrieb in Minuten", "Warm: Nurturing-Strecke", "Kalt: Newsletter", "Spam: verworfen"] }
+      ], "footer": "Die KI sortiert und bereitet vor. Menschen entscheiden, welche Deals sie verfolgen." },
+      { "suffix": "signals-en", "label": "What the score is built from", "cards": [
+        { "title": "Fit signals", "color": "sage", "items": ["Industry you serve", "Company size in range", "Region you cover", "Role of the contact"] },
+        { "title": "Intent signals", "color": "cream", "items": ["Budget or timeline mentioned", "Pricing page visited", "Specific problem described", "Repeat visits"] },
+        { "title": "Red flags", "color": "terra", "items": ["Free-mail and no company", "Job seekers and vendors", "Out-of-scope requests", "Obvious spam patterns"] }
+      ], "footer": "Start with simple, explainable rules plus an AI summary. Tune weights with real win and loss data." },
+      { "suffix": "signals-de", "label": "Woraus der Score entsteht", "cards": [
+        { "title": "Passung", "color": "sage", "items": ["Branche, die Sie bedienen", "Unternehmensgröße passt", "Region, die Sie abdecken", "Rolle des Kontakts"] },
+        { "title": "Kaufabsicht", "color": "cream", "items": ["Budget oder Zeitrahmen genannt", "Preisseite besucht", "Konkretes Problem beschrieben", "Wiederholte Besuche"] },
+        { "title": "Warnsignale", "color": "terra", "items": ["Freemailer ohne Firma", "Bewerber und Anbieter", "Anfragen außerhalb des Angebots", "Typische Spam-Muster"] }
+      ], "footer": "Mit einfachen, nachvollziehbaren Regeln plus KI-Zusammenfassung starten. Gewichte mit echten Gewinn- und Verlustdaten justieren." }
+    ]
+  },
+  {
+    "name": "blog-inbox-automation",
+    "cover": { "word": "INBOX", "sub": "AI email triage and replies", "motif": "flow", "motifArg": ["Email", "Classify", "Extract", "Draft", "Review"], "seed": 149 },
+    "diagrams": [
+      { "suffix": "triage-en", "label": "Shared inbox · what AI does with each mail", "cards": [
+        { "title": "Orders & invoices", "color": "cream", "items": ["Extract order or invoice data", "Create record in ERP", "File attachment"] },
+        { "title": "Support", "color": "sage", "items": ["Create ticket with category", "Look up order status", "Draft reply for review"] },
+        { "title": "Sales enquiries", "color": "terra", "items": ["Qualify and score", "Create lead in CRM", "Book first call"] },
+        { "title": "Noise", "color": "stone", "items": ["Newsletters and notices", "Auto-replies", "Spam and phishing"] }
+      ], "footer": "Every mail gets a category, a priority and a next step within seconds." },
+      { "suffix": "triage-de", "label": "Gemeinsames Postfach · was die KI mit jeder Mail tut", "cards": [
+        { "title": "Bestellungen", "color": "cream", "items": ["Bestell- oder Rechnungsdaten auslesen", "Datensatz im ERP anlegen", "Anhang ablegen"] },
+        { "title": "Support", "color": "sage", "items": ["Ticket mit Kategorie anlegen", "Bestellstatus nachschlagen", "Antwort zur Prüfung entwerfen"] },
+        { "title": "Vertrieb", "color": "terra", "items": ["Anfrage qualifizieren", "Lead im CRM anlegen", "Erstgespräch buchen"] },
+        { "title": "Rauschen", "color": "stone", "items": ["Newsletter und Hinweise", "Abwesenheitsnotizen", "Spam und Phishing"] }
+      ], "footer": "Jede Mail erhält in Sekunden Kategorie, Priorität und nächsten Schritt." },
+      { "suffix": "levels-en", "label": "Four levels of inbox automation", "cards": [
+        { "step": "L1", "title": "Sort", "items": ["Categories and tags", "Priority", "Routing to the right team"] },
+        { "step": "L2", "title": "Extract", "color": "terra", "items": ["Data into ERP, CRM, helpdesk", "Attachments filed", "Tickets created"] },
+        { "step": "L3", "title": "Draft", "color": "sage", "items": ["Reply drafts from your knowledge base", "Human reviews and sends"] },
+        { "step": "L4", "title": "Auto-send", "color": "cream", "items": ["Only safe, repetitive cases", "Status and confirmation mails", "Monitored with spot checks"] }
+      ], "footer": "Most teams get the biggest gain from levels 1 to 3. Level 4 only where mistakes are cheap." },
+      { "suffix": "levels-de", "label": "Vier Stufen der Postfach-Automatisierung", "cards": [
+        { "step": "S1", "title": "Sortieren", "items": ["Kategorien und Tags", "Priorität", "Weiterleitung an das richtige Team"] },
+        { "step": "S2", "title": "Auslesen", "color": "terra", "items": ["Daten in ERP, CRM, Helpdesk", "Anhänge abgelegt", "Tickets angelegt"] },
+        { "step": "S3", "title": "Entwerfen", "color": "sage", "items": ["Antwortentwürfe aus Ihrer Wissensbasis", "Mensch prüft und sendet"] },
+        { "step": "S4", "title": "Autoversand", "color": "cream", "items": ["Nur sichere, wiederkehrende Fälle", "Status- und Bestätigungsmails", "Überwacht mit Stichproben"] }
+      ], "footer": "Den größten Nutzen bringen meist die Stufen 1 bis 3. Stufe 4 nur, wo Fehler billig sind." }
+    ]
+  },
+  {
+    "name": "blog-app-comparison",
+    "cover": { "word": "APPS", "sub": "PWA · cross-platform · native", "motif": "layers", "motifArg": ["PWA", "REACT NATIVE", "FLUTTER", "NATIVE iOS · ANDROID"], "seed": 151 },
+    "diagrams": [
+      { "suffix": "compare-en", "label": "Three ways to build an app", "cards": [
+        { "title": "PWA", "color": "sage", "items": ["One web codebase", "No app store needed", "Installable, works offline", "Limited device features on iOS", "Lowest cost"] },
+        { "title": "Cross-platform", "highlight": true, "color": "cream", "items": ["React Native or Flutter", "One codebase, two stores", "Near-native feel", "Most device APIs", "Medium cost"] },
+        { "title": "Native", "color": "terra", "items": ["Swift and Kotlin", "Two codebases", "Best performance", "Newest platform features first", "Highest cost"] }
+      ], "footer": "For most business apps in 2026, cross-platform is the default. PWA and native are the exceptions." },
+      { "suffix": "compare-de", "label": "Drei Wege zur eigenen App", "cards": [
+        { "title": "PWA", "color": "sage", "items": ["Eine Web-Codebasis", "Kein App Store nötig", "Installierbar, offlinefähig", "Eingeschränkte Gerätefunktionen auf iOS", "Geringste Kosten"] },
+        { "title": "Cross-Platform", "highlight": true, "color": "cream", "items": ["React Native oder Flutter", "Eine Codebasis, zwei Stores", "Fast natives Gefühl", "Die meisten Geräte-APIs", "Mittlere Kosten"] },
+        { "title": "Nativ", "color": "terra", "items": ["Swift und Kotlin", "Zwei Codebasen", "Beste Performance", "Neueste Plattformfunktionen zuerst", "Höchste Kosten"] }
+      ], "footer": "Für die meisten Business-Apps ist 2026 Cross-Platform der Standard. PWA und nativ sind die Ausnahmen." },
+      { "suffix": "decision-en", "label": "Which one fits your project", "cards": [
+        { "title": "Choose a PWA if", "color": "sage", "items": ["Users mostly come from the web", "Content, booking or internal tools", "You need to launch fast on a budget"] },
+        { "title": "Choose cross-platform if", "color": "cream", "items": ["You need iOS and Android in the stores", "Push, camera, payments", "One team should maintain it"] },
+        { "title": "Choose native if", "color": "terra", "items": ["Heavy graphics, AR or audio", "Deep hardware integration", "The app is your core product"] }
+      ], "footer": "Decide by user journey and required device features, not by technology preference." },
+      { "suffix": "decision-de", "label": "Was zu Ihrem Projekt passt", "cards": [
+        { "title": "PWA, wenn", "color": "sage", "items": ["Nutzer überwiegend aus dem Web kommen", "Inhalte, Buchungen oder interne Tools", "Schneller Start mit kleinem Budget"] },
+        { "title": "Cross-Platform, wenn", "color": "cream", "items": ["iOS und Android in die Stores sollen", "Push, Kamera, Zahlungen", "Ein Team pflegen soll"] },
+        { "title": "Nativ, wenn", "color": "terra", "items": ["Aufwendige Grafik, AR oder Audio", "Tiefe Hardware-Integration", "Die App Ihr Kernprodukt ist"] }
+      ], "footer": "Entscheiden Sie nach Nutzerweg und benötigten Gerätefunktionen, nicht nach Technologievorliebe." }
+    ]
+  },
+  {
+    "name": "blog-shopify-woocommerce",
+    "cover": { "word": "SHOP", "sub": "Shopify vs WooCommerce", "motif": "store", "motifArg": ["Shopify", "WooCommerce", "Checkout"], "seed": 157 },
+    "diagrams": [
+      { "suffix": "compare-en", "label": "Shopify vs WooCommerce at a glance", "cards": [
+        { "title": "Shopify", "color": "sage", "items": ["Hosted SaaS, updates included", "Monthly plan plus payment fees", "Fast launch, strong checkout", "Apps for most extras", "Less code-level control"] },
+        { "title": "WooCommerce", "color": "terra", "items": ["Free plugin on WordPress", "You pay hosting and maintenance", "Full control of code and data", "Strong for content-heavy sites", "Updates and security are on you"] }
+      ], "footer": "Both can run a serious business. The difference is who carries the technical responsibility." },
+      { "suffix": "compare-de", "label": "Shopify vs. WooCommerce im Überblick", "cards": [
+        { "title": "Shopify", "color": "sage", "items": ["Gehostetes SaaS, Updates inklusive", "Monatstarif plus Zahlungsgebühren", "Schneller Start, starker Checkout", "Apps für die meisten Extras", "Weniger Kontrolle auf Code-Ebene"] },
+        { "title": "WooCommerce", "color": "terra", "items": ["Kostenloses Plugin für WordPress", "Sie zahlen Hosting und Wartung", "Volle Kontrolle über Code und Daten", "Stark bei inhaltsreichen Websites", "Updates und Sicherheit liegen bei Ihnen"] }
+      ], "footer": "Beide tragen ein ernsthaftes Geschäft. Der Unterschied ist, wer die technische Verantwortung trägt." },
+      { "suffix": "decision-en", "label": "Decision guide", "cards": [
+        { "title": "Pick Shopify if", "color": "sage", "items": ["Selling is the main job of the site", "Small team, no in-house developer", "Multi-channel and international sales"] },
+        { "title": "Pick WooCommerce if", "color": "terra", "items": ["Content and SEO drive sales", "Unusual product or pricing logic", "You already run WordPress well"] },
+        { "title": "Consider headless if", "color": "cream", "items": ["Very large catalogue or traffic", "Custom frontend experience", "Budget for a dev team"] }
+      ], "footer": "Compare the total cost over three years, not the first invoice." },
+      { "suffix": "decision-de", "label": "Entscheidungshilfe", "cards": [
+        { "title": "Shopify, wenn", "color": "sage", "items": ["Verkaufen die Hauptaufgabe der Website ist", "Kleines Team ohne eigene Entwickler", "Mehrkanal- und internationaler Verkauf"] },
+        { "title": "WooCommerce, wenn", "color": "terra", "items": ["Inhalte und SEO den Umsatz treiben", "Ungewöhnliche Produkt- oder Preislogik", "Sie WordPress bereits gut betreiben"] },
+        { "title": "Headless, wenn", "color": "cream", "items": ["Sehr großer Katalog oder viel Traffic", "Individuelles Frontend-Erlebnis", "Budget für ein Entwicklerteam"] }
+      ], "footer": "Vergleichen Sie die Gesamtkosten über drei Jahre, nicht die erste Rechnung." }
+    ]
+  },
+  {
+    "name": "blog-inp",
+    "cover": { "word": "INP", "sub": "Core Web Vitals · responsiveness", "motif": "blocks", "motifArg": "TAP · PROCESS · PAINT", "seed": 163 },
+    "diagrams": [
+      { "suffix": "thresholds-en", "label": "Core Web Vitals · thresholds", "cards": [
+        { "title": "LCP", "color": "cream", "items": ["Largest Contentful Paint", "Good: 2.5 s or less", "Poor: over 4 s", "Measures loading"] },
+        { "title": "INP", "highlight": true, "color": "sage", "items": ["Interaction to Next Paint", "Good: 200 ms or less", "Poor: over 500 ms", "Measures responsiveness"] },
+        { "title": "CLS", "color": "terra", "items": ["Cumulative Layout Shift", "Good: 0.1 or less", "Poor: over 0.25", "Measures visual stability"] }
+      ], "footer": "Assessed at the 75th percentile of real visits. INP replaced FID as a Core Web Vital in March 2024." },
+      { "suffix": "thresholds-de", "label": "Core Web Vitals · Grenzwerte", "cards": [
+        { "title": "LCP", "color": "cream", "items": ["Largest Contentful Paint", "Gut: 2,5 s oder weniger", "Schlecht: über 4 s", "Misst das Laden"] },
+        { "title": "INP", "highlight": true, "color": "sage", "items": ["Interaction to Next Paint", "Gut: 200 ms oder weniger", "Schlecht: über 500 ms", "Misst die Reaktionsfähigkeit"] },
+        { "title": "CLS", "color": "terra", "items": ["Cumulative Layout Shift", "Gut: 0,1 oder weniger", "Schlecht: über 0,25", "Misst die visuelle Stabilität"] }
+      ], "footer": "Bewertet am 75. Perzentil echter Besuche. INP hat FID im März 2024 als Core Web Vital abgelöst." },
+      { "suffix": "anatomy-en", "label": "Anatomy of one interaction", "cards": [
+        { "step": "01", "title": "Input delay", "color": "terra", "items": ["Main thread busy when user taps", "Fix: split long tasks", "Defer third-party scripts"] },
+        { "step": "02", "title": "Processing", "color": "cream", "items": ["Your event handlers run", "Fix: do less per click", "Move heavy work off the main thread"] },
+        { "step": "03", "title": "Presentation", "color": "sage", "items": ["Browser renders the update", "Fix: smaller DOM", "Avoid layout thrashing"] }
+      ], "footer": "INP is the slowest of these three-step interactions during a visit, roughly. Fix the worst one first." },
+      { "suffix": "anatomy-de", "label": "Anatomie einer Interaktion", "cards": [
+        { "step": "01", "title": "Eingabeverzögerung", "color": "terra", "items": ["Hauptthread belegt, wenn getippt wird", "Lösung: lange Tasks aufteilen", "Drittanbieter-Skripte verzögern"] },
+        { "step": "02", "title": "Verarbeitung", "color": "cream", "items": ["Ihre Event-Handler laufen", "Lösung: weniger pro Klick tun", "Schwere Arbeit vom Hauptthread verlagern"] },
+        { "step": "03", "title": "Darstellung", "color": "sage", "items": ["Browser rendert die Änderung", "Lösung: kleineres DOM", "Layout-Thrashing vermeiden"] }
+      ], "footer": "INP entspricht grob der langsamsten dieser Interaktionen während eines Besuchs. Die schlimmste zuerst beheben." }
+    ]
+  },
+  {
+    "name": "blog-local-llm",
+    "cover": { "word": "LOCAL", "sub": "LLMs on your own servers", "motif": "plugs", "motifArg": { "center": "LLM", "ends": ["ERP", "CRM", "Docs", "Mail", "Wiki", "DB"] }, "seed": 167 },
+    "diagrams": [
+      { "suffix": "options-en", "label": "Where your language model can run", "cards": [
+        { "title": "Cloud API", "color": "cream", "items": ["Fastest start, strongest models", "Choose EU region and DPA", "Pay per token", "Data leaves your network"] },
+        { "title": "Private cloud", "highlight": true, "color": "sage", "items": ["Open-weight model on dedicated GPUs", "EU data centre", "Fixed monthly cost", "You control the stack"] },
+        { "title": "On-premise", "color": "terra", "items": ["Server in your own building", "Data never leaves", "Hardware and ops are yours", "Best for strict secrecy"] }
+      ], "footer": "Many companies combine them: local for sensitive data, cloud for everything else." },
+      { "suffix": "options-de", "label": "Wo Ihr Sprachmodell laufen kann", "cards": [
+        { "title": "Cloud-API", "color": "cream", "items": ["Schnellster Start, stärkste Modelle", "EU-Region und AV-Vertrag wählen", "Bezahlung pro Token", "Daten verlassen Ihr Netz"] },
+        { "title": "Private Cloud", "highlight": true, "color": "sage", "items": ["Open-Weight-Modell auf eigenen GPUs", "Rechenzentrum in der EU", "Feste Monatskosten", "Sie kontrollieren den Stack"] },
+        { "title": "On-Premise", "color": "terra", "items": ["Server im eigenen Haus", "Daten bleiben im Haus", "Hardware und Betrieb liegen bei Ihnen", "Ideal bei strenger Geheimhaltung"] }
+      ], "footer": "Viele Unternehmen kombinieren: lokal für sensible Daten, Cloud für alles andere." },
+      { "suffix": "sizing-en", "label": "Rough sizing guide", "cards": [
+        { "title": "Small 7–14B", "color": "sage", "items": ["One GPU with 16–24 GB", "Classification, extraction, summaries", "Fast and cheap"] },
+        { "title": "Medium 27–35B", "color": "cream", "items": ["One 48 GB GPU or two 24 GB", "Good RAG chat and drafting", "Best value for most SMEs"] },
+        { "title": "Large 70B+", "color": "terra", "items": ["Several GPUs or 80 GB cards", "Complex reasoning", "Consider cloud instead"] }
+      ], "footer": "Assumes 4-bit quantisation. Test with your own tasks before buying hardware." },
+      { "suffix": "sizing-de", "label": "Grobe Dimensionierung", "cards": [
+        { "title": "Klein 7–14B", "color": "sage", "items": ["Eine GPU mit 16–24 GB", "Klassifizieren, Extrahieren, Zusammenfassen", "Schnell und günstig"] },
+        { "title": "Mittel 27–35B", "color": "cream", "items": ["Eine 48-GB-GPU oder zwei mit 24 GB", "Guter RAG-Chat und Entwürfe", "Bestes Preis-Leistungs-Verhältnis für KMU"] },
+        { "title": "Groß 70B+", "color": "terra", "items": ["Mehrere GPUs oder 80-GB-Karten", "Komplexes Schlussfolgern", "Hier eher Cloud erwägen"] }
+      ], "footer": "Annahme: 4-Bit-Quantisierung. Vor dem Hardwarekauf mit eigenen Aufgaben testen." }
+    ]
+  },
+  {
+    "name": "blog-relaunch-seo",
+    "cover": { "word": "301", "sub": "Website relaunch without losing rankings", "motif": "search", "motifArg": { "query": "old-url.html → new-url", "panel": "301 MOVED PERMANENTLY", "badge": "RANKING KEPT" }, "seed": 173 },
+    "diagrams": [
+      { "suffix": "phases-en", "label": "SEO-safe relaunch in four phases", "cards": [
+        { "step": "01", "title": "Before", "items": ["Crawl the old site", "Export rankings and traffic", "List top pages and backlinks"] },
+        { "step": "02", "title": "Build", "color": "terra", "items": ["Keep URLs where possible", "Redirect map old → new", "Carry over titles and content", "Staging set to noindex"] },
+        { "step": "03", "title": "Launch", "color": "sage", "items": ["301 redirects live", "Remove noindex", "New sitemap submitted", "Search Console checked"] },
+        { "step": "04", "title": "After", "color": "cream", "items": ["Watch 404s daily", "Compare rankings weekly", "Fix and re-crawl"] }
+      ], "footer": "Most ranking losses after a relaunch come from missing redirects and lost content, not from the new design." },
+      { "suffix": "phases-de", "label": "SEO-sicherer Relaunch in vier Phasen", "cards": [
+        { "step": "01", "title": "Vorher", "items": ["Alte Website crawlen", "Rankings und Traffic sichern", "Top-Seiten und Backlinks erfassen"] },
+        { "step": "02", "title": "Umsetzen", "color": "terra", "items": ["URLs wo möglich behalten", "Weiterleitungsplan alt → neu", "Titel und Inhalte übernehmen", "Staging auf noindex"] },
+        { "step": "03", "title": "Livegang", "color": "sage", "items": ["301-Weiterleitungen aktiv", "noindex entfernen", "Neue Sitemap eingereicht", "Search Console geprüft"] },
+        { "step": "04", "title": "Danach", "color": "cream", "items": ["404-Fehler täglich prüfen", "Rankings wöchentlich vergleichen", "Beheben und neu crawlen"] }
+      ], "footer": "Die meisten Rankingverluste nach einem Relaunch entstehen durch fehlende Weiterleitungen und verlorene Inhalte, nicht durch das neue Design." },
+      { "suffix": "mistakes-en", "label": "Five relaunch mistakes we see most", "cards": [
+        { "title": "No redirects", "color": "terra", "items": ["Old URLs return 404", "Backlinks lose their value"] },
+        { "title": "noindex left on", "color": "terra", "items": ["Staging setting goes live", "Site drops out of Google"] },
+        { "title": "Content cut", "color": "cream", "items": ["Long pages shortened for design", "Rankings for detail terms vanish"] },
+        { "title": "JS-only content", "color": "stone", "items": ["Text rendered late", "Crawlers see empty pages"] }
+      ], "footer": "Plus: redirect chains, changed internal links and missing hreflang on multilingual sites." },
+      { "suffix": "mistakes-de", "label": "Die häufigsten Relaunch-Fehler", "cards": [
+        { "title": "Keine 301", "color": "terra", "items": ["Alte URLs liefern 404", "Backlinks verlieren ihren Wert"] },
+        { "title": "noindex aktiv", "color": "terra", "items": ["Staging-Einstellung geht live", "Website fällt aus Google"] },
+        { "title": "Inhalte gekürzt", "color": "cream", "items": ["Lange Seiten fürs Design gekürzt", "Rankings für Detailbegriffe weg"] },
+        { "title": "Nur per JS", "color": "stone", "items": ["Text wird spät gerendert", "Crawler sehen leere Seiten"] }
+      ], "footer": "Dazu: Weiterleitungsketten, geänderte interne Links und fehlendes hreflang bei mehrsprachigen Websites." }
+    ]
+  },
+  {
+    "name": "blog-product-content",
+    "cover": { "word": "CATALOG", "sub": "AI product content at scale", "motif": "flow", "motifArg": ["PIM / CSV", "Attributes", "AI draft", "Review", "Publish"], "seed": 179 },
+    "diagrams": [
+      { "suffix": "pipeline-en", "label": "AI product content pipeline", "cards": [
+        { "step": "01", "title": "Source data", "items": ["PIM, ERP or CSV", "Supplier data sheets", "Images"] },
+        { "step": "02", "title": "Enrich", "color": "terra", "items": ["Fill missing attributes", "Normalise units and names", "Flag gaps for humans"] },
+        { "step": "03", "title": "Generate", "color": "sage", "items": ["Titles and descriptions", "Bullet points, meta tags", "Alt text, translations"] },
+        { "step": "04", "title": "Review", "color": "cream", "items": ["Spot checks by category", "Legal claims checked", "Publish to shop"] }
+      ], "footer": "The model only writes what the data supports. Facts come from your product data, not from the AI." },
+      { "suffix": "pipeline-de", "label": "Pipeline für KI-Produkttexte", "cards": [
+        { "step": "01", "title": "Quelldaten", "items": ["PIM, ERP oder CSV", "Datenblätter der Lieferanten", "Bilder"] },
+        { "step": "02", "title": "Anreichern", "color": "terra", "items": ["Fehlende Attribute ergänzen", "Einheiten und Namen vereinheitlichen", "Lücken für Menschen markieren"] },
+        { "step": "03", "title": "Generieren", "color": "sage", "items": ["Titel und Beschreibungen", "Bulletpoints, Meta-Tags", "Alt-Texte, Übersetzungen"] },
+        { "step": "04", "title": "Prüfen", "color": "cream", "items": ["Stichproben je Kategorie", "Werbeaussagen rechtlich geprüft", "Veröffentlichung im Shop"] }
+      ], "footer": "Das Modell schreibt nur, was die Daten hergeben. Fakten kommen aus Ihren Produktdaten, nicht aus der KI." },
+      { "suffix": "rules-en", "label": "Quality rules for AI product copy", "cards": [
+        { "title": "Accurate", "color": "sage", "items": ["Only facts from data", "No invented materials or sizes", "Units and specs checked"] },
+        { "title": "Unique", "color": "cream", "items": ["No copied supplier text", "Variant pages not duplicated", "Answers buyer questions"] },
+        { "title": "Compliant", "color": "terra", "items": ["No unprovable claims", "Labelling rules respected", "Green claims backed by evidence"] }
+      ], "footer": "Brand voice guide, banned words list and a review sample per batch keep quality stable." },
+      { "suffix": "rules-de", "label": "Qualitätsregeln für KI-Produkttexte", "cards": [
+        { "title": "Korrekt", "color": "sage", "items": ["Nur Fakten aus den Daten", "Keine erfundenen Materialien oder Größen", "Einheiten und Specs geprüft"] },
+        { "title": "Einzigartig", "color": "cream", "items": ["Kein kopierter Herstellertext", "Variantenseiten nicht doppelt", "Beantwortet Kundenfragen"] },
+        { "title": "Rechtssicher", "color": "terra", "items": ["Keine unbelegbaren Aussagen", "Kennzeichnungsregeln beachtet", "Umweltaussagen belegt"] }
+      ], "footer": "Markenstimme, Liste verbotener Begriffe und eine Prüfstichprobe pro Charge halten die Qualität stabil." }
+    ]
+  }
+]

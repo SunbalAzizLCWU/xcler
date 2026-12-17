@@ -102,7 +102,7 @@ function motifFlow(labels) {
   return s;
 }
 
-function motifBlocks() {
+function motifBlocks(arg) {
   let s = `<circle cx="1190" cy="460" r="400" fill="url(#glowS)"/>`;
   const r = rng(7);
   for (let row = 0; row < 6; row++) for (let col = 0; col < 7; col++) {
@@ -110,28 +110,32 @@ function motifBlocks() {
     const fill = v > 0.82 ? C.terra : v > 0.45 ? C.sageDim : "#1a202b";
     s += `<rect x="${x}" y="${y}" width="66" height="66" rx="8" fill="${fill}" opacity="${v > 0.45 ? 0.85 : 0.9}" stroke="#2b3444"/>`;
   }
-  s += `<path d="M880 760 h600" stroke="${C.sage}" stroke-width="2"/><text x="880" y="800" font-family="${MONO}" font-size="20" letter-spacing="5" fill="${C.stone}">STATIC SHELL · STREAMED DATA</text>`;
+  s += `<path d="M880 760 h600" stroke="${C.sage}" stroke-width="2"/><text x="880" y="800" font-family="${MONO}" font-size="20" letter-spacing="5" fill="${C.stone}">${esc(typeof arg === "string" ? arg : "STATIC SHELL · STREAMED DATA")}</text>`;
   return s;
 }
 
-function motifSearch() {
+function motifSearch(arg) {
+  const o = arg && typeof arg === "object" ? arg : {};
   let s = `<circle cx="1200" cy="460" r="400" fill="url(#glowT)"/>`;
   s += `<rect x="880" y="190" width="640" height="70" rx="35" fill="${C.panel}" stroke="${C.sage}" stroke-width="2"/>
   <circle cx="925" cy="225" r="14" fill="none" stroke="${C.cream}" stroke-width="3"/><line x1="935" y1="235" x2="947" y2="247" stroke="${C.cream}" stroke-width="3"/>
-  <text x="965" y="233" font-family="${MONO}" font-size="21" fill="${C.text}">best ai automation agency…</text>
+  <text x="965" y="233" font-family="${MONO}" font-size="21" fill="${C.text}">${esc(o.query ?? "best ai automation agency…")}</text>
   <rect x="880" y="290" width="640" height="210" rx="18" fill="#0f1a15" stroke="${C.sageDim}"/>
-  <text x="910" y="330" font-family="${MONO}" font-size="17" letter-spacing="4" fill="${C.sage}">AI OVERVIEW</text>`;
+  <text x="910" y="330" font-family="${MONO}" font-size="17" letter-spacing="4" fill="${C.sage}">${esc(o.panel ?? "AI OVERVIEW")}</text>`;
   for (let i = 0; i < 4; i++) s += `<rect x="910" y="${352 + i * 32}" width="${560 - i * 70}" height="12" rx="6" fill="${C.stone}" opacity="0.45"/>`;
-  s += `<rect x="1330" y="450" width="160" height="34" rx="17" fill="${C.terra}"/><text x="1352" y="473" font-family="${MONO}" font-size="16" fill="${C.ink}">SOURCE · YOU</text>`;
+  s += `<rect x="1330" y="450" width="160" height="34" rx="17" fill="${C.terra}"/><text x="1352" y="473" font-family="${MONO}" font-size="16" fill="${C.ink}">${esc(o.badge ?? "SOURCE · YOU")}</text>`;
   for (let i = 0; i < 3; i++) s += `<rect x="880" y="${530 + i * 80}" width="640" height="62" rx="12" fill="${C.panel}" stroke="#2b3444" opacity="${0.9 - i * 0.25}"/><rect x="905" y="${552 + i * 80}" width="${300 - i * 40}" height="12" rx="6" fill="${C.stone}" opacity="${0.4 - i * 0.1}"/>`;
   return s;
 }
 
-function motifPlugs() {
+function motifPlugs(arg) {
+  const center = arg && arg.center ? arg.center : "MCP";
+  const names = arg && Array.isArray(arg.ends) ? arg.ends : ["CRM", "ERP", "Docs", "Mail", "Shop", "DB"];
   let s = `<circle cx="1190" cy="470" r="410" fill="url(#glowS)"/>
   <rect x="1110" y="390" width="160" height="160" rx="26" fill="${C.charcoal}" stroke="${C.sage}" stroke-width="2.5"/>
-  <text x="1190" y="482" text-anchor="middle" font-family="${MONO}" font-size="34" fill="${C.sage}">MCP</text>`;
-  const ends = [["CRM", 880, 220], ["ERP", 1500, 220], ["Docs", 860, 700], ["Mail", 1520, 700], ["Shop", 1190, 160], ["DB", 1190, 800]];
+  <text x="1190" y="482" text-anchor="middle" font-family="${MONO}" font-size="34" fill="${C.sage}">${esc(center)}</text>`;
+  const pos = [[880, 220], [1500, 220], [860, 700], [1520, 700], [1190, 160], [1190, 800]];
+  const ends = pos.map(([x, y], i) => [esc(names[i] ?? ""), x, y]);
   for (const [label, x, y] of ends) {
     s += `<path d="M1190 470 L${x} ${y}" stroke="${C.terra}" stroke-width="1.5" stroke-dasharray="6 8" opacity="0.8"/>
     <rect x="${x - 60}" y="${y - 28}" width="120" height="56" rx="12" fill="${C.panel}" stroke="#2f3a4a"/>
@@ -140,9 +144,10 @@ function motifPlugs() {
   return s;
 }
 
-function motifStore() {
+function motifStore(arg) {
   let s = `<circle cx="1190" cy="470" r="410" fill="url(#glowT)"/>`;
-  const chats = [[880, 210, "ChatGPT"], [1230, 260, "Copilot"], [940, 560, "Perplexity"]];
+  const names = Array.isArray(arg) ? arg : ["ChatGPT", "Copilot", "Perplexity"];
+  const chats = [[880, 210, names[0]], [1230, 260, names[1]], [940, 560, names[2]]];
   for (const [x, y, label] of chats) {
     s += `<rect x="${x}" y="${y}" width="300" height="230" rx="20" fill="${C.panel}" stroke="#2f3a4a"/>
     <text x="${x + 24}" y="${y + 40}" font-family="${MONO}" font-size="17" letter-spacing="3" fill="${C.stone}">${label.toUpperCase()}</text>
@@ -155,28 +160,29 @@ function motifStore() {
   return s;
 }
 
-function motifTimeline() {
+function motifTimeline(arg) {
   let s = `<circle cx="1190" cy="470" r="410" fill="url(#glowS)"/><line x1="880" y1="470" x2="1520" y2="470" stroke="${C.stone}" stroke-width="2"/>`;
-  const q = ["Q1", "Q2", "Q3", "Q4"];
+  const q = arg && Array.isArray(arg.points) ? arg.points : ["Q1", "Q2", "Q3", "Q4"];
+  const tag = arg && arg.tag ? arg.tag : "2027";
   q.forEach((label, i) => {
     const x = 930 + i * 180;
     const up = i % 2 === 0;
     s += `<circle cx="${x}" cy="470" r="16" fill="${i === 0 ? C.terra : C.sage}"/>
     <line x1="${x}" y1="470" x2="${x}" y2="${up ? 330 : 610}" stroke="${C.sageDim}" stroke-width="1.5"/>
     <rect x="${x - 70}" y="${up ? 250 : 610}" width="140" height="80" rx="14" fill="${C.panel}" stroke="#2f3a4a"/>
-    <text x="${x}" y="${up ? 300 : 660}" text-anchor="middle" font-family="${MONO}" font-size="26" fill="${C.cream}">${label}</text>`;
+    <text x="${x}" y="${up ? 300 : 660}" text-anchor="middle" font-family="${MONO}" font-size="26" fill="${C.cream}">${esc(label)}</text>`;
   });
-  s += `<text x="1520" y="790" text-anchor="end" font-family="${MONO}" font-size="22" letter-spacing="8" fill="${C.stone}">2027</text>`;
+  s += `<text x="1520" y="790" text-anchor="end" font-family="${MONO}" font-size="22" letter-spacing="8" fill="${C.stone}">${esc(tag)}</text>`;
   return s;
 }
 
-function motifLayers() {
+function motifLayers(arg) {
   let s = `<circle cx="1190" cy="470" r="410" fill="url(#glowT)"/>`;
-  const labels = ["AGENTS · MCP", "ABILITIES API", "AI CLIENT", "WORDPRESS CORE"];
+  const labels = Array.isArray(arg) ? arg : ["AGENTS · MCP", "ABILITIES API", "AI CLIENT", "WORDPRESS CORE"];
   labels.forEach((label, i) => {
     const y = 230 + i * 130;
     s += `<polygon points="${980 - i * 30},${y} ${1400 + i * 30},${y} ${1460 + i * 30},${y + 90} ${920 - i * 30},${y + 90}" fill="${i === 0 ? "#1c2a22" : C.panel}" stroke="${i === 0 ? C.sage : "#2f3a4a"}" stroke-width="${i === 0 ? 2 : 1.2}"/>
-    <text x="1190" y="${y + 55}" text-anchor="middle" font-family="${MONO}" font-size="22" letter-spacing="4" fill="${i === 0 ? C.sage : C.text}">${label}</text>`;
+    <text x="1190" y="${y + 55}" text-anchor="middle" font-family="${MONO}" font-size="22" letter-spacing="4" fill="${i === 0 ? C.sage : C.text}">${esc(label)}</text>`;
   });
   return s;
 }
@@ -256,7 +262,11 @@ async function render(svg, file, width) {
   console.log("wrote", path.relative(process.cwd(), dest));
 }
 
-const spec = JSON.parse(fs.readFileSync(new URL("./december_blog_images.json", import.meta.url), "utf8"));
+// Usage: node scripts/build_december_blog_images.mjs [spec.json]  (defaults to december_blog_images.json)
+const specPath = process.argv[2]
+  ? path.resolve(process.argv[2])
+  : new URL("./december_blog_images.json", import.meta.url);
+const spec = JSON.parse(fs.readFileSync(specPath, "utf8"));
 for (const item of spec) {
   await render(coverSvg(item.cover), `${item.name}-cover.webp`, 1600);
   for (const [i, d] of item.diagrams.entries()) {

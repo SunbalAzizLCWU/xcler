@@ -4,7 +4,6 @@ import { useState } from "react";
 import { motion } from "framer-motion";
 import { useTranslations } from "next-intl";
 import { AnimatedSection } from "@/components/ui/AnimatedSection";
-import { Link } from "@/navigation";
 
 export function ContactSection() {
   const t = useTranslations("CTA");
@@ -127,12 +126,12 @@ export function ContactSection() {
                   <p className="text-xs text-cream/55">
                     Email
                   </p>
-                  <Link
-                    href="/contact"
+                  <a
+                    href="mailto:hello@xcler.dev"
                     className="font-medium text-cream transition-colors hover:text-sage"
                   >
-                    hello [at] xcler.dev
-                  </Link>
+                    hello@xcler.dev
+                  </a>
                 </div>
               </div>
 

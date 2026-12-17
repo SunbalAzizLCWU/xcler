@@ -65,7 +65,9 @@ export default async function ContactPage({
                   {t("emailLabel")}
                 </p>
                 <p className="mt-1 font-medium text-cream">
-                  hello [at] xcler.dev
+                  <a href="mailto:hello@xcler.dev" className="transition-colors hover:text-sage">
+                    hello@xcler.dev
+                  </a>
                 </p>
               </div>
 

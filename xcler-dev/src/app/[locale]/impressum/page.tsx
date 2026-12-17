@@ -110,7 +110,10 @@ export default async function ImpressumPage({
             <h2 className="mb-2 font-heading text-xl text-richblack dark:text-white">{l.contact}</h2>
             <p className="whitespace-pre-line">
               {l.phone}: +923154823517{"\n"}
-              {l.email}: hello [at] xcler.dev
+              {l.email}:{" "}
+              <a href="mailto:hello@xcler.dev" className="text-terracotta hover:underline">
+                hello@xcler.dev
+              </a>
             </p>
           </section>
 

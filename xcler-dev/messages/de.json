@@ -371,7 +371,7 @@
     "nameLabel": "Ihr Name",
     "namePlaceholder": "Max Mustermann",
     "emailLabel": "E-Mail",
-    "emailPlaceholder": "name [at] company.de",
+    "emailPlaceholder": "name@company.de",
     "companyLabel": "Unternehmen / Website",
     "companyPlaceholder": "Name Ihres Unternehmens oder Website",
     "serviceLabel": "Was benötigen Sie?",

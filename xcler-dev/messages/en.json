@@ -371,7 +371,7 @@
     "nameLabel": "Your Name",
     "namePlaceholder": "John Müller",
     "emailLabel": "Email",
-    "emailPlaceholder": "name [at] company.de",
+    "emailPlaceholder": "name@company.de",
     "companyLabel": "Company / Website",
     "companyPlaceholder": "Your company name or website",
     "serviceLabel": "What do you need?",

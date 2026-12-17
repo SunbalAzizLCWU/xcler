@@ -193,9 +193,9 @@ export async function Footer({ locale }: { locale: string }) {
             {t("copyright", { year: currentYear })}
           </p>
           <p className="text-xs text-stone-light">
-            <Link href="/contact" className="transition-colors hover:text-white">
-              hello [at] xcler.dev
-            </Link>
+            <a href="mailto:hello@xcler.dev" className="transition-colors hover:text-white">
+              hello@xcler.dev
+            </a>
           </p>
         </div>
       </div>

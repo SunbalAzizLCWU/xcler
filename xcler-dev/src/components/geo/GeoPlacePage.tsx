@@ -1,5 +1,6 @@
 import { Link } from "@/navigation";
 import { getGeoPlace, type GeoLocale, type GeoPlace } from "@/data/geo";
+import { getGeoAnswer, getGeoFacts } from "@/data/geo/facts";
 import {
   SERVICE_LABELS,
   resolveBlogPosts,
@@ -97,6 +98,8 @@ export function GeoPlacePage({ place, locale }: { place: GeoPlace; locale: GeoLo
   const parentName = parent?.name[locale] ?? parent?.name.en;
   const hubHref = place.market === "dach" ? ("/regions/dach" as const) : ("/regions/usa" as const);
   const hubLabel = place.market === "dach" ? ui.hubDach : ui.hubUsa;
+  const answer = getGeoAnswer(place, locale);
+  const facts = getGeoFacts(place, locale);
 
   const services: ResolvedLink[] = place.services.map((href) => ({
     kind: "static",
@@ -145,7 +148,8 @@ export function GeoPlacePage({ place, locale }: { place: GeoPlace; locale: GeoLo
         <h1 className="mt-4 max-w-4xl font-heading text-4xl font-bold leading-[1.05] tracking-tight md:text-5xl lg:text-6xl">
           {c.h1}
         </h1>
-        <div className="mt-8 max-w-3xl space-y-4 text-lg leading-relaxed text-cream/75">
+        <p className="mt-8 max-w-3xl text-lg font-medium leading-relaxed text-cream/90">{answer}</p>
+        <div className="mt-4 max-w-3xl space-y-4 text-lg leading-relaxed text-cream/75">
           {c.intro.map((p) => (
             <p key={p.slice(0, 32)}>{p}</p>
           ))}
@@ -159,6 +163,20 @@ export function GeoPlacePage({ place, locale }: { place: GeoPlace; locale: GeoLo
             {ui.pricing}
           </Link>
         </div>
+
+        <section aria-labelledby="geo-facts" className="panel mt-14 max-w-4xl p-6 md:p-8">
+          <h2 id="geo-facts" className="font-heading text-2xl font-bold">
+            {facts.heading}
+          </h2>
+          <dl className="mt-5 divide-y divide-cream/10">
+            {facts.rows.map((row) => (
+              <div key={row.label} className="grid gap-1 py-3 sm:grid-cols-[10rem_minmax(0,1fr)] sm:gap-6">
+                <dt className="font-mono text-xs uppercase tracking-[0.15em] text-sage">{row.label}</dt>
+                <dd className="text-cream/75">{row.value}</dd>
+              </div>
+            ))}
+          </dl>
+        </section>
 
         <div className="mt-20 grid gap-12 lg:grid-cols-[minmax(0,1fr)_20rem]">
           <div className="min-w-0 space-y-16">

@@ -7,10 +7,10 @@ export const otherUsPlaces: GeoPlace[] = [
     kind: "city",
     name: { en: "New York" },
     area: { type: "City", name: "New York", containedIn: { type: "State", name: "New York" } },
-    updatedAt: "2026-12-16",
+    updatedAt: "2026-12-18",
     services: ["/services/ai-automation", "/services/ai-chatbots-agents", "/services/workflow-automation"],
     caseStudies: ["aegisflow", "overwatch-ai"],
-    blogEn: ["enterprise-agent-platform-integrations", "desktop-agent-security-credential-hijacking", "ai-automation-roi-calculation"],
+    blogEn: ["alternatives-to-hiring-ai-engineer", "enterprise-agent-platform-integrations", "desktop-agent-security-credential-hijacking", "ai-automation-roi-calculation"],
     nearby: ["boston", "chicago", "miami"],
     content: {
       en: {
@@ -65,10 +65,10 @@ export const otherUsPlaces: GeoPlace[] = [
     kind: "city",
     name: { en: "Austin" },
     area: { type: "City", name: "Austin", containedIn: { type: "State", name: "Texas" } },
-    updatedAt: "2026-12-16",
+    updatedAt: "2026-12-18",
     services: ["/services/ai-chatbots-agents", "/services/app-development", "/services/workflow-automation"],
     caseStudies: ["green-navigator", "visapath"],
-    blogEn: ["nocode-lowcode-agent-builders", "n8n-vs-make-vs-zapier-2026", "ai-chatbot-cost-2026"],
+    blogEn: ["offshore-vs-local-ai-agency", "nocode-lowcode-agent-builders", "n8n-vs-make-vs-zapier-2026", "ai-chatbot-cost-2026"],
     nearby: ["chicago", "seattle", "san-francisco"],
     content: {
       en: {
@@ -123,10 +123,10 @@ export const otherUsPlaces: GeoPlace[] = [
     kind: "city",
     name: { en: "Chicago" },
     area: { type: "City", name: "Chicago", containedIn: { type: "State", name: "Illinois" } },
-    updatedAt: "2026-12-16",
+    updatedAt: "2026-12-18",
     services: ["/services/workflow-automation", "/services/ai-automation", "/services/ai-chatbots-agents"],
     caseStudies: ["aegisflow", "green-navigator"],
-    blogEn: ["voice-multimodal-workflow-automation", "ai-agents-vs-workflow-automation", "generative-ai-use-cases-sme"],
+    blogEn: ["how-to-choose-n8n-agency", "voice-multimodal-workflow-automation", "ai-agents-vs-workflow-automation", "generative-ai-use-cases-sme"],
     nearby: ["new-york", "austin", "boston"],
     content: {
       en: {
@@ -181,10 +181,10 @@ export const otherUsPlaces: GeoPlace[] = [
     kind: "city",
     name: { en: "Seattle" },
     area: { type: "City", name: "Seattle", containedIn: { type: "State", name: "Washington" } },
-    updatedAt: "2026-12-16",
+    updatedAt: "2026-12-18",
     services: ["/services/ai-chatbots-agents", "/services/wordpress-shopify", "/services/ai-automation"],
     caseStudies: ["green-navigator", "overwatch-ai"],
-    blogEn: ["agentic-commerce-autonomous-shopping", "agent-native-messaging-work-chat", "open-weight-frontier-parity-distillation"],
+    blogEn: ["alternatives-to-hiring-ai-engineer", "agentic-commerce-autonomous-shopping", "agent-native-messaging-work-chat", "open-weight-frontier-parity-distillation"],
     nearby: ["san-francisco", "san-jose", "austin"],
     content: {
       en: {
@@ -239,10 +239,10 @@ export const otherUsPlaces: GeoPlace[] = [
     kind: "city",
     name: { en: "Boston" },
     area: { type: "City", name: "Boston", containedIn: { type: "State", name: "Massachusetts" } },
-    updatedAt: "2026-12-16",
+    updatedAt: "2026-12-18",
     services: ["/services/ai-automation", "/services/ai-chatbots-agents", "/services/app-development"],
     caseStudies: ["green-navigator", "aegisflow"],
-    blogEn: ["ai-research-agents-scientific-discovery", "vision-language-action-models-robotics", "rag-chatbot-company-knowledge"],
+    blogEn: ["offshore-vs-local-ai-agency", "ai-research-agents-scientific-discovery", "vision-language-action-models-robotics", "rag-chatbot-company-knowledge"],
     nearby: ["new-york", "chicago", "miami"],
     content: {
       en: {

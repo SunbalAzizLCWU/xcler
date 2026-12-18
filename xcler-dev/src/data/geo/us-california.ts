@@ -7,10 +7,10 @@ export const californiaPlaces: GeoPlace[] = [
     kind: "state",
     name: { en: "California" },
     area: { type: "State", name: "California", containedIn: { type: "Country", name: "United States" } },
-    updatedAt: "2026-12-16",
+    updatedAt: "2026-12-18",
     services: ["/services/ai-chatbots-agents", "/services/ai-automation", "/services/workflow-automation", "/services/web-development"],
     caseStudies: ["overwatch-ai", "aegisflow", "green-navigator"],
-    blogEn: ["gdpr-compliant-ai-chatbot", "enterprise-multi-agent-systems-2026", "rag-chatbot-company-knowledge"],
+    blogEn: ["offshore-vs-local-ai-agency", "gdpr-compliant-ai-chatbot", "enterprise-multi-agent-systems-2026", "rag-chatbot-company-knowledge"],
     nearby: ["los-angeles", "san-francisco", "san-diego", "san-jose"],
     content: {
       en: {
@@ -67,10 +67,10 @@ export const californiaPlaces: GeoPlace[] = [
     parent: "california",
     name: { en: "Los Angeles" },
     area: { type: "City", name: "Los Angeles", containedIn: { type: "State", name: "California" } },
-    updatedAt: "2026-12-16",
+    updatedAt: "2026-12-18",
     services: ["/services/ai-chatbots-agents", "/services/wordpress-shopify", "/services/workflow-automation"],
     caseStudies: ["overwatch-ai", "visapath"],
-    blogEn: ["agentic-commerce-autonomous-shopping", "how-much-does-a-shopify-store-cost", "voice-multimodal-workflow-automation"],
+    blogEn: ["alternatives-to-hiring-ai-engineer", "agentic-commerce-autonomous-shopping", "how-much-does-a-shopify-store-cost", "voice-multimodal-workflow-automation"],
     nearby: ["san-diego", "san-francisco", "san-jose"],
     content: {
       en: {
@@ -126,10 +126,10 @@ export const californiaPlaces: GeoPlace[] = [
     parent: "california",
     name: { en: "San Francisco Bay Area" },
     area: { type: "City", name: "San Francisco", containedIn: { type: "State", name: "California" } },
-    updatedAt: "2026-12-16",
+    updatedAt: "2026-12-18",
     services: ["/services/ai-chatbots-agents", "/services/ai-automation", "/services/app-development"],
     caseStudies: ["overwatch-ai", "aegisflow"],
-    blogEn: ["enterprise-multi-agent-systems-2026", "agent-memory-benchmarks-reliability", "decoupled-architectures-computer-use-agents"],
+    blogEn: ["alternatives-to-hiring-ai-engineer", "enterprise-multi-agent-systems-2026", "agent-memory-benchmarks-reliability", "decoupled-architectures-computer-use-agents"],
     nearby: ["san-jose", "los-angeles", "san-diego"],
     content: {
       en: {
@@ -185,10 +185,10 @@ export const californiaPlaces: GeoPlace[] = [
     parent: "california",
     name: { en: "San Diego" },
     area: { type: "City", name: "San Diego", containedIn: { type: "State", name: "California" } },
-    updatedAt: "2026-12-16",
+    updatedAt: "2026-12-18",
     services: ["/services/ai-automation", "/services/ai-chatbots-agents", "/services/workflow-automation"],
     caseStudies: ["green-navigator", "overwatch-ai"],
-    blogEn: ["ai-research-agents-scientific-discovery", "rag-chatbot-company-knowledge", "generative-ai-use-cases-sme"],
+    blogEn: ["offshore-vs-local-ai-agency", "ai-research-agents-scientific-discovery", "rag-chatbot-company-knowledge", "generative-ai-use-cases-sme"],
     nearby: ["los-angeles", "san-jose", "san-francisco"],
     content: {
       en: {
@@ -245,10 +245,10 @@ export const californiaPlaces: GeoPlace[] = [
     parent: "california",
     name: { en: "San Jose" },
     area: { type: "City", name: "San Jose", containedIn: { type: "State", name: "California" } },
-    updatedAt: "2026-12-16",
+    updatedAt: "2026-12-18",
     services: ["/services/ai-automation", "/services/workflow-automation", "/services/app-development"],
     caseStudies: ["aegisflow", "green-navigator"],
-    blogEn: ["agent-infrastructure-gpu-cpu-on-device", "enterprise-agent-platform-integrations", "ai-agents-vs-workflow-automation"],
+    blogEn: ["how-to-choose-n8n-agency", "agent-infrastructure-gpu-cpu-on-device", "enterprise-agent-platform-integrations", "ai-agents-vs-workflow-automation"],
     nearby: ["san-francisco", "los-angeles", "san-diego"],
     content: {
       en: {

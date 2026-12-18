@@ -1,8 +1,10 @@
-This is a [Next.js](https://nextjs.org) project bootstrapped with [`create-next-app`](https://nextjs.org/docs/app/api-reference/cli/create-next-app).
+# xcler.dev
 
-## Getting Started
+Source of [xcler.dev](https://xcler.dev), the website of XCLER, a remote AI automation agency operating from Lahore, Pakistan. XCLER builds AI chatbots, AI agents, voice agents, RAG assistants and n8n / Make.com workflows for companies in Germany, Austria, Switzerland and the United States. It has no offices in those markets; all delivery is remote. Contact: hello@xcler.dev.
 
-First, run the development server:
+## Development
+
+Next.js project. First, run the development server:
 
 ```bash
 npm run dev

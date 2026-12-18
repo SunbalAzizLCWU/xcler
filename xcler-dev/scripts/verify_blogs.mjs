@@ -23,6 +23,11 @@ const STATIC_PATHS = new Set([
   "/en/services/shopify-development-germany", "/en/services/workflow-automation",
   "/en/services/ai-chatbots-agents", "/en/services/ai-automation", "/en/work",
   "/en/about", "/en/blog", "/en/pricing", "/en/contact",
+  "/ki-agentur", "/en/ai-agency-dach", "/en/ai-agency-usa",
+  ...["berlin", "muenchen", "hamburg", "frankfurt", "koeln", "stuttgart", "duesseldorf", "wien", "zuerich"].map((c) => `/ki-agentur/${c}`),
+  ...["berlin", "muenchen", "hamburg", "frankfurt", "koeln", "stuttgart", "duesseldorf", "wien", "zuerich",
+    "florida", "miami", "tampa", "orlando", "jacksonville", "california", "los-angeles", "san-francisco", "san-diego",
+    "san-jose", "new-york", "austin", "chicago", "seattle", "boston"].map((c) => `/en/ai-agency/${c}`),
 ]);
 
 const errors = [];

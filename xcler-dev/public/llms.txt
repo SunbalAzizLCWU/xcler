@@ -4,6 +4,26 @@
 
 XCLER focuses ~80% on AI automation and ~20% on product surfaces. Contact: hello@xcler.dev · WhatsApp: https://wa.me/923154823517
 
+## Key facts
+
+- Delivery: remote from Lahore, Pakistan; no local offices; workshops and reviews over video
+- Markets: Germany, Austria, Switzerland (primary); United States; Netherlands and Belgium
+- Hours: Mon–Fri 09:00–18:00 CET for DACH; US calls scheduled in the client's business hours; reply within 24 hours on business days
+- Languages: German and English
+- Pricing (starting prices, fixed price after a free discovery call): workflow automation from €200, AI chatbot integration from €300, AI call agent from €500, maintenance from €50/month; website packages Starter from €150, Professional from €1,500, Enterprise from €5,000
+- Ownership: workflows, code and accounts belong to the client; documentation and runbooks at handover
+
+## Buyer guides
+
+- [Offshore vs local AI agency](https://xcler.dev/en/blog/offshore-vs-local-ai-agency): When a remote agency fits and when it does not
+- [Alternatives to hiring a full-time AI engineer](https://xcler.dev/en/blog/alternatives-to-hiring-ai-engineer): No-code, products, freelancers, agencies, fractional leads
+- [How to choose an n8n agency](https://xcler.dev/en/blog/how-to-choose-n8n-agency): Vetting questions, cost drivers, self-hosting
+- [n8n-Agentur finden](https://xcler.dev/blog/n8n-agentur-finden-kosten): Auswahl, Kosten, Self-Hosting (German)
+- [Eingangsrechnungen automatisch in DATEV](https://xcler.dev/blog/eingangsrechnungen-datev-automatisieren): Rechnungseingang bis DATEV (German)
+- [AI receptionist for a dental practice](https://xcler.dev/en/blog/dental-practice-ai-receptionist): Booking, emergency handoff, HIPAA basics
+- [Bilingual English/Spanish WhatsApp chatbot for real estate](https://xcler.dev/en/blog/bilingual-whatsapp-chatbot-real-estate): Qualification, viewings, agent handoff
+- [AI chatbot cost 2026](https://xcler.dev/en/blog/ai-chatbot-cost-2026): Price ranges and running costs
+
 ## Services
 
 - [KI-Automatisierung / AI Automation](https://xcler.dev/leistungen/ki-automatisierung): KI-Automatisierungsagentur for chatbots, agents, and workflow automation
@@ -22,7 +42,7 @@ XCLER focuses ~80% on AI automation and ~20% on product surfaces. Contact: hello
 - [Work / Case studies](https://xcler.dev/projekte): Selected automation and product projects
 - [About](https://xcler.dev/ueber-uns): Positioning and the three practices (AI & Automation, Product Engineering, Commerce & CMS)
 - [Blog](https://xcler.dev/blog): AI, automation, and delivery articles
-- [Pricing](https://xcler.dev/preise): Engagement packages
+- [Pricing](https://xcler.dev/preise): Packages and add-on starting prices (EN: https://xcler.dev/en/pricing)
 - [Contact](https://xcler.dev/kontakt): Start a discovery call
 
 ## Regions (remote delivery, market-specific pages)

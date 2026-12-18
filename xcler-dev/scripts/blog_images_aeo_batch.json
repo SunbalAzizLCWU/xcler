@@ -1,0 +1,548 @@
+[
+ {
+  "name": "blog-offshore-local",
+  "cover": {
+   "word": "REMOTE",
+   "sub": "Offshore vs local AI agency",
+   "motif": "plugs",
+   "motifArg": {
+    "center": "PILOT",
+    "ends": [
+     "Scope",
+     "IP",
+     "Data",
+     "Overlap",
+     "Proof",
+     "Cost"
+    ]
+   },
+   "seed": 211
+  },
+  "diagrams": [
+   {
+    "suffix": "decision-en",
+    "label": "Offshore or local AI agency?",
+    "cards": [
+     {
+      "title": "Offshore fits",
+      "color": "sage",
+      "items": [
+       "Clear, stable scope",
+       "Tight runway",
+       "Work you can review",
+       "Integration-heavy automation"
+      ],
+      "highlight": true
+     },
+     {
+      "title": "Local fits",
+      "color": "terra",
+      "items": [
+       "Product still being discovered",
+       "HIPAA, finance, government",
+       "Strict vendor audits",
+       "Plan to hire the team"
+      ]
+     },
+     {
+      "title": "Check either way",
+      "color": "stone",
+      "items": [
+       "Shipped proof",
+       "IP assigned to you",
+       "Accounts in your name",
+       "Small paid pilot"
+      ]
+     }
+    ],
+    "footer": "Location matters less than scope clarity, regulation and proof of shipped systems."
+   },
+   {
+    "suffix": "decision-de",
+    "label": "Remote- oder lokale KI-Agentur?",
+    "cards": [
+     {
+      "title": "Remote passt",
+      "color": "sage",
+      "items": [
+       "Klarer Umfang",
+       "Begrenztes Budget",
+       "Ergebnisse prüfbar",
+       "Integrationsprojekte"
+      ],
+      "highlight": true
+     },
+     {
+      "title": "Lokal passt",
+      "color": "terra",
+      "items": [
+       "Produkt entsteht erst",
+       "Stark regulierte Branche",
+       "Strenge Lieferantenaudits",
+       "Daten nur in der EU"
+      ]
+     },
+     {
+      "title": "In jedem Fall",
+      "color": "stone",
+      "items": [
+       "Nachweis laufender Systeme",
+       "Rechte bei Ihnen",
+       "Konten auf Ihren Namen",
+       "Bezahlter Pilot"
+      ]
+     }
+    ],
+    "footer": "Der Standort zählt weniger als klarer Umfang, Regulierung und nachweisbare Ergebnisse."
+   }
+  ]
+ },
+ {
+  "name": "blog-ai-engineer-alternatives",
+  "cover": {
+   "word": "NO HIRE",
+   "sub": "Alternatives to a full-time AI engineer",
+   "motif": "layers",
+   "motifArg": [
+    "No-code tools",
+    "Ready-made AI",
+    "Freelancer",
+    "AI agency",
+    "Fractional lead"
+   ],
+   "seed": 223
+  },
+  "diagrams": [
+   {
+    "suffix": "options-en",
+    "label": "Five alternatives to a full-time AI engineer",
+    "cards": [
+     {
+      "title": "Simple",
+      "color": "stone",
+      "items": [
+       "No-code: Zapier, Make, n8n",
+       "Ready-made AI products",
+       "Standard chatbots, call answering"
+      ]
+     },
+     {
+      "title": "Integrated",
+      "color": "sage",
+      "items": [
+       "Freelancer for one workflow",
+       "AI automation agency",
+       "CRM, helpdesk, ERP, documents"
+      ],
+      "highlight": true
+     },
+     {
+      "title": "Hire when",
+      "color": "terra",
+      "items": [
+       "AI is part of your product",
+       "Several AI systems need weekly care",
+       "Costs approach a salary"
+      ]
+     }
+    ],
+    "footer": "Most automation needs are projects, not permanent roles."
+   },
+   {
+    "suffix": "options-de",
+    "label": "Fünf Alternativen zum fest angestellten KI-Entwickler",
+    "cards": [
+     {
+      "title": "Einfach",
+      "color": "stone",
+      "items": [
+       "No-Code: Zapier, Make, n8n",
+       "Fertige KI-Produkte",
+       "Standard-Chatbots, Anrufannahme"
+      ]
+     },
+     {
+      "title": "Integriert",
+      "color": "sage",
+      "items": [
+       "Freelancer für einen Workflow",
+       "KI-Automatisierungsagentur",
+       "CRM, Helpdesk, ERP, Dokumente"
+      ],
+      "highlight": true
+     },
+     {
+      "title": "Einstellen, wenn",
+      "color": "terra",
+      "items": [
+       "KI Teil des Produkts ist",
+       "Mehrere KI-Systeme wöchentlich gepflegt werden",
+       "Kosten nahe einem Gehalt liegen"
+      ]
+     }
+    ],
+    "footer": "Die meisten Automatisierungen sind Projekte, keine Stellen."
+   }
+  ]
+ },
+ {
+  "name": "blog-dental-receptionist",
+  "cover": {
+   "word": "RECEPTION",
+   "sub": "AI receptionist for dental practices",
+   "motif": "flow",
+   "motifArg": [
+    "Call",
+    "Understand",
+    "Book",
+    "Confirm",
+    "Handoff"
+   ],
+   "seed": 227
+  },
+  "diagrams": [
+   {
+    "suffix": "flow-en",
+    "label": "How an AI receptionist handles dental calls",
+    "cards": [
+     {
+      "title": "Handles",
+      "color": "sage",
+      "items": [
+       "New patients and booking",
+       "Reschedules and cancellations",
+       "Recall and confirmations",
+       "After-hours FAQs"
+      ],
+      "highlight": true
+     },
+     {
+      "title": "Connects to",
+      "color": "stone",
+      "items": [
+       "Phone number forwarding",
+       "Practice management software",
+       "Knowledge base of your facts",
+       "Transcripts and logs"
+      ]
+     },
+     {
+      "title": "Hands to staff",
+      "color": "terra",
+      "items": [
+       "Pain, swelling, trauma",
+       "Billing disputes",
+       "Anything uncertain"
+      ]
+     }
+    ],
+    "footer": "Use providers that sign a BAA and keep data minimal. Not legal advice."
+   },
+   {
+    "suffix": "flow-de",
+    "label": "So bearbeitet ein KI-Telefonassistent Praxisanrufe",
+    "cards": [
+     {
+      "title": "Übernimmt",
+      "color": "sage",
+      "items": [
+       "Neupatienten und Buchung",
+       "Verschieben und Absagen",
+       "Recall und Bestätigungen",
+       "Fragen außerhalb der Sprechzeit"
+      ],
+      "highlight": true
+     },
+     {
+      "title": "Angebunden an",
+      "color": "stone",
+      "items": [
+       "Telefonweiterleitung",
+       "Praxissoftware",
+       "Wissensbasis Ihrer Praxis",
+       "Transkripte und Protokolle"
+      ]
+     },
+     {
+      "title": "Übergibt ans Team",
+      "color": "terra",
+      "items": [
+       "Schmerzen, Schwellung, Unfall",
+       "Abrechnungsfragen",
+       "Alles Unklare"
+      ]
+     }
+    ],
+    "footer": "Auftragsverarbeitung, Datensparsamkeit, KI-Kennzeichnung. Keine Rechtsberatung."
+   }
+  ]
+ },
+ {
+  "name": "blog-whatsapp-real-estate",
+  "cover": {
+   "word": "HOLA · HI",
+   "sub": "Bilingual WhatsApp chatbot for real estate",
+   "motif": "flow",
+   "motifArg": [
+    "WhatsApp",
+    "Language",
+    "Listing Q&A",
+    "Qualify",
+    "Agent"
+   ],
+   "seed": 229
+  },
+  "diagrams": [
+   {
+    "suffix": "flow-en",
+    "label": "Bilingual WhatsApp lead flow for real estate",
+    "cards": [
+     {
+      "title": "Answer",
+      "color": "sage",
+      "items": [
+       "Detect English or Spanish",
+       "Listing facts from live feed",
+       "Fees, size, availability"
+      ],
+      "highlight": true
+     },
+     {
+      "title": "Qualify and book",
+      "color": "stone",
+      "items": [
+       "Buy or rent, budget, area",
+       "Timeline and financing",
+       "Viewing or video tour"
+      ]
+     },
+     {
+      "title": "Hand over",
+      "color": "terra",
+      "items": [
+       "Hot lead to agent in minutes",
+       "Summary in English",
+       "Template follow-ups"
+      ]
+     }
+    ],
+    "footer": "Official WhatsApp Business Platform, opt-in, fair housing, human always available."
+   },
+   {
+    "suffix": "flow-de",
+    "label": "Zweisprachiger WhatsApp-Ablauf für Makler",
+    "cards": [
+     {
+      "title": "Antworten",
+      "color": "sage",
+      "items": [
+       "Deutsch oder Englisch erkennen",
+       "Objektdaten live",
+       "Kosten, Größe, Verfügbarkeit"
+      ],
+      "highlight": true
+     },
+     {
+      "title": "Qualifizieren und buchen",
+      "color": "stone",
+      "items": [
+       "Kauf oder Miete, Budget, Lage",
+       "Einzug und Finanzierung",
+       "Besichtigung oder Video"
+      ]
+     },
+     {
+      "title": "Übergeben",
+      "color": "terra",
+      "items": [
+       "Heißer Lead in Minuten beim Makler",
+       "Zusammenfassung auf Deutsch",
+       "Nachfassen mit Vorlagen"
+      ]
+     }
+    ],
+    "footer": "Offizielle API, Einwilligung, DSGVO, AGG – und immer ein Mensch erreichbar."
+   }
+  ]
+ },
+ {
+  "name": "blog-datev-invoices",
+  "cover": {
+   "word": "DATEV",
+   "sub": "Incoming invoices · automated",
+   "motif": "flow",
+   "motifArg": [
+    "Inbox",
+    "Extract",
+    "Check",
+    "Approve",
+    "DATEV"
+   ],
+   "seed": 233
+  },
+  "diagrams": [
+   {
+    "suffix": "flow-en",
+    "label": "Incoming invoice to DATEV in five steps",
+    "cards": [
+     {
+      "title": "Collect and extract",
+      "color": "stone",
+      "items": [
+       "One invoice inbox and portals",
+       "XRechnung / ZUGFeRD read directly",
+       "OCR and AI for PDFs and scans"
+      ]
+     },
+     {
+      "title": "Check and approve",
+      "color": "sage",
+      "items": [
+       "Duplicates and mandatory fields",
+       "Match with purchase orders",
+       "Approval by cost centre"
+      ],
+      "highlight": true
+     },
+     {
+      "title": "Transfer",
+      "color": "terra",
+      "items": [
+       "Document and data to DATEV",
+       "Tax adviser posts",
+       "GoBD archiving"
+      ]
+     }
+    ],
+    "footer": "Agree the process with your tax adviser. Uncertain cases go to human review."
+   },
+   {
+    "suffix": "flow-de",
+    "label": "Eingangsrechnung bis DATEV in fünf Schritten",
+    "cards": [
+     {
+      "title": "Einsammeln und auslesen",
+      "color": "stone",
+      "items": [
+       "Zentrales Rechnungspostfach",
+       "XRechnung / ZUGFeRD direkt",
+       "OCR und KI für PDFs und Scans"
+      ]
+     },
+     {
+      "title": "Prüfen und freigeben",
+      "color": "sage",
+      "items": [
+       "Dubletten und Pflichtangaben",
+       "Abgleich mit Bestellung",
+       "Freigabe nach Kostenstelle"
+      ],
+      "highlight": true
+     },
+     {
+      "title": "Übergeben",
+      "color": "terra",
+      "items": [
+       "Beleg und Daten an DATEV",
+       "Kanzlei bucht",
+       "GoBD-konforme Archivierung"
+      ]
+     }
+    ],
+    "footer": "Ablauf mit der Kanzlei abstimmen. Unsichere Fälle gehen in die manuelle Prüfung."
+   }
+  ]
+ },
+ {
+  "name": "blog-n8n-agency",
+  "cover": {
+   "word": "n8n",
+   "sub": "How to choose an n8n agency",
+   "motif": "plugs",
+   "motifArg": {
+    "center": "n8n",
+    "ends": [
+     "CRM",
+     "Email",
+     "AI",
+     "Database",
+     "Slack",
+     "Webhook"
+    ]
+   },
+   "seed": 239
+  },
+  "diagrams": [
+   {
+    "suffix": "checklist-en",
+    "label": "Checklist: choosing an n8n agency",
+    "cards": [
+     {
+      "title": "Proof",
+      "color": "sage",
+      "items": [
+       "Running workflow like yours",
+       "Error handling and alerts",
+       "Documentation and runbooks"
+      ],
+      "highlight": true
+     },
+     {
+      "title": "Ownership",
+      "color": "stone",
+      "items": [
+       "Instance in your account",
+       "Credentials stay yours",
+       "Self-hosting option"
+      ]
+     },
+     {
+      "title": "Costs",
+      "color": "terra",
+      "items": [
+       "Systems and API quality",
+       "AI usage and hosting",
+       "Maintenance listed separately"
+      ]
+     }
+    ],
+    "footer": "Start with one well-defined workflow at a fixed price."
+   },
+   {
+    "suffix": "checklist-de",
+    "label": "Checkliste: n8n-Agentur auswählen",
+    "cards": [
+     {
+      "title": "Nachweis",
+      "color": "sage",
+      "items": [
+       "Laufender Workflow wie Ihrer",
+       "Fehlerbehandlung und Alarme",
+       "Dokumentation und Runbooks"
+      ],
+      "highlight": true
+     },
+     {
+      "title": "Eigentum",
+      "color": "stone",
+      "items": [
+       "Instanz in Ihrem Konto",
+       "Zugangsdaten bei Ihnen",
+       "Self-Hosting in der EU"
+      ]
+     },
+     {
+      "title": "Kosten",
+      "color": "terra",
+      "items": [
+       "Anzahl Systeme, Schnittstellen",
+       "KI-Nutzung und Hosting",
+       "Wartung separat ausgewiesen"
+      ]
+     }
+    ],
+    "footer": "Mit einem klar umrissenen Workflow zum Festpreis starten."
+   }
+  ]
+ }
+]

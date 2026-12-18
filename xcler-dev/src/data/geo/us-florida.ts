@@ -10,10 +10,10 @@ export const floridaPlaces: GeoPlace[] = [
     kind: "state",
     name: { en: "Florida" },
     area: { type: "State", name: "Florida", containedIn: { type: "Country", name: "United States" } },
-    updatedAt: "2026-12-16",
+    updatedAt: "2026-12-18",
     services: ["/services/ai-chatbots-agents", "/services/workflow-automation", "/services/ai-automation", "/services/web-development"],
     caseStudies: ["aegisflow", "visapath"],
-    blogEn: ["ai-chatbot-cost-2026", "whatsapp-business-automation-ai", "ai-automation-roi-calculation"],
+    blogEn: ["dental-practice-ai-receptionist", "offshore-vs-local-ai-agency", "ai-chatbot-cost-2026", "whatsapp-business-automation-ai", "ai-automation-roi-calculation"],
     nearby: ["miami", "tampa", "orlando", "jacksonville"],
     content: {
       en: {
@@ -71,10 +71,10 @@ export const floridaPlaces: GeoPlace[] = [
     parent: "florida",
     name: { en: "Miami" },
     area: { type: "City", name: "Miami", containedIn: { type: "State", name: "Florida" } },
-    updatedAt: "2026-12-16",
+    updatedAt: "2026-12-18",
     services: ["/services/ai-chatbots-agents", "/services/workflow-automation", "/services/web-development"],
     caseStudies: ["aegisflow", "visapath"],
-    blogEn: ["whatsapp-business-automation-ai", "rag-chatbot-company-knowledge", "agentic-commerce-autonomous-shopping"],
+    blogEn: ["bilingual-whatsapp-chatbot-real-estate", "whatsapp-business-automation-ai", "rag-chatbot-company-knowledge", "agentic-commerce-autonomous-shopping"],
     nearby: ["tampa", "orlando", "jacksonville"],
     content: {
       en: {
@@ -131,10 +131,10 @@ export const floridaPlaces: GeoPlace[] = [
     parent: "florida",
     name: { en: "Tampa" },
     area: { type: "City", name: "Tampa", containedIn: { type: "State", name: "Florida" } },
-    updatedAt: "2026-12-16",
+    updatedAt: "2026-12-18",
     services: ["/services/ai-automation", "/services/workflow-automation", "/services/ai-chatbots-agents"],
     caseStudies: ["aegisflow", "overwatch-ai"],
-    blogEn: ["ai-agents-vs-workflow-automation", "enterprise-agent-platform-integrations", "desktop-agent-security-credential-hijacking"],
+    blogEn: ["dental-practice-ai-receptionist", "ai-agents-vs-workflow-automation", "enterprise-agent-platform-integrations", "desktop-agent-security-credential-hijacking"],
     nearby: ["orlando", "miami", "jacksonville"],
     content: {
       en: {
@@ -190,10 +190,10 @@ export const floridaPlaces: GeoPlace[] = [
     parent: "florida",
     name: { en: "Orlando" },
     area: { type: "City", name: "Orlando", containedIn: { type: "State", name: "Florida" } },
-    updatedAt: "2026-12-16",
+    updatedAt: "2026-12-18",
     services: ["/services/ai-chatbots-agents", "/services/workflow-automation", "/services/app-development"],
     caseStudies: ["visapath", "green-navigator"],
-    blogEn: ["voice-multimodal-workflow-automation", "ai-chatbot-cost-2026", "generative-ai-use-cases-sme"],
+    blogEn: ["offshore-vs-local-ai-agency", "voice-multimodal-workflow-automation", "ai-chatbot-cost-2026", "generative-ai-use-cases-sme"],
     nearby: ["tampa", "jacksonville", "miami"],
     content: {
       en: {
@@ -249,10 +249,10 @@ export const floridaPlaces: GeoPlace[] = [
     parent: "florida",
     name: { en: "Jacksonville" },
     area: { type: "City", name: "Jacksonville", containedIn: { type: "State", name: "Florida" } },
-    updatedAt: "2026-12-16",
+    updatedAt: "2026-12-18",
     services: ["/services/workflow-automation", "/services/ai-automation", "/services/app-development"],
     caseStudies: ["aegisflow", "green-navigator"],
-    blogEn: ["n8n-vs-make-vs-zapier-2026", "ai-automation-roi-calculation", "enterprise-multi-agent-systems-2026"],
+    blogEn: ["how-to-choose-n8n-agency", "n8n-vs-make-vs-zapier-2026", "ai-automation-roi-calculation", "enterprise-multi-agent-systems-2026"],
     nearby: ["orlando", "tampa", "miami"],
     content: {
       en: {

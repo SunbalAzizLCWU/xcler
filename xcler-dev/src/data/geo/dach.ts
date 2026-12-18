@@ -10,10 +10,10 @@ export const dachPlaces: GeoPlace[] = [
     kind: "city",
     name: { de: "Berlin", en: "Berlin" },
     area: { type: "City", name: "Berlin", containedIn: { type: "Country", name: "Germany" } },
-    updatedAt: "2026-12-16",
+    updatedAt: "2026-12-18",
     services: ["/services/ai-chatbots-agents", "/services/app-development", "/services/workflow-automation"],
     caseStudies: ["green-navigator", "visapath"],
-    blogEn: ["gdpr-compliant-ai-chatbot", "agent-native-messaging-work-chat", "nocode-lowcode-agent-builders"],
+    blogEn: ["how-to-choose-n8n-agency", "gdpr-compliant-ai-chatbot", "agent-native-messaging-work-chat", "nocode-lowcode-agent-builders"],
     nearby: ["hamburg", "muenchen", "frankfurt"],
     content: {
       de: {
@@ -113,10 +113,10 @@ export const dachPlaces: GeoPlace[] = [
     kind: "city",
     name: { de: "München", en: "Munich" },
     area: { type: "City", name: "Munich", containedIn: { type: "Country", name: "Germany" } },
-    updatedAt: "2026-12-16",
+    updatedAt: "2026-12-18",
     services: ["/services/ai-automation", "/services/ai-chatbots-agents", "/services/shopify-development-germany"],
     caseStudies: ["aegisflow", "overwatch-ai"],
-    blogEn: ["shopify-agency-pricing-costs-munich", "enterprise-multi-agent-systems-2026", "rag-chatbot-company-knowledge"],
+    blogEn: ["bilingual-whatsapp-chatbot-real-estate", "shopify-agency-pricing-costs-munich", "enterprise-multi-agent-systems-2026", "rag-chatbot-company-knowledge"],
     nearby: ["stuttgart", "wien", "zuerich"],
     content: {
       de: {
@@ -215,10 +215,10 @@ export const dachPlaces: GeoPlace[] = [
     kind: "city",
     name: { de: "Hamburg" },
     area: { type: "City", name: "Hamburg", containedIn: { type: "Country", name: "Germany" } },
-    updatedAt: "2026-12-16",
+    updatedAt: "2026-12-18",
     services: ["/services/workflow-automation", "/services/ai-chatbots-agents", "/services/wordpress-shopify"],
     caseStudies: ["visapath", "green-navigator"],
-    blogEn: ["n8n-vs-make-vs-zapier-2026", "whatsapp-business-automation-ai", "agentic-commerce-autonomous-shopping"],
+    blogEn: ["how-to-choose-n8n-agency", "n8n-vs-make-vs-zapier-2026", "whatsapp-business-automation-ai", "agentic-commerce-autonomous-shopping"],
     nearby: ["berlin", "duesseldorf", "koeln"],
     content: {
       de: {
@@ -274,10 +274,10 @@ export const dachPlaces: GeoPlace[] = [
     kind: "city",
     name: { de: "Frankfurt am Main" },
     area: { type: "City", name: "Frankfurt am Main", containedIn: { type: "Country", name: "Germany" } },
-    updatedAt: "2026-12-16",
+    updatedAt: "2026-12-18",
     services: ["/services/ai-automation", "/services/ai-chatbots-agents", "/services/workflow-automation"],
     caseStudies: ["aegisflow", "overwatch-ai"],
-    blogEn: ["desktop-agent-security-credential-hijacking", "enterprise-agent-platform-integrations", "ai-automation-roi-calculation"],
+    blogEn: ["datev-invoice-automation", "desktop-agent-security-credential-hijacking", "enterprise-agent-platform-integrations", "ai-automation-roi-calculation"],
     nearby: ["koeln", "stuttgart", "duesseldorf"],
     content: {
       de: {
@@ -332,10 +332,10 @@ export const dachPlaces: GeoPlace[] = [
     kind: "city",
     name: { de: "Köln" },
     area: { type: "City", name: "Cologne", containedIn: { type: "Country", name: "Germany" } },
-    updatedAt: "2026-12-16",
+    updatedAt: "2026-12-18",
     services: ["/services/ai-chatbots-agents", "/services/workflow-automation", "/services/web-development"],
     caseStudies: ["visapath", "overwatch-ai"],
-    blogEn: ["voice-multimodal-workflow-automation", "generative-ai-use-cases-sme", "ai-chatbot-cost-2026"],
+    blogEn: ["how-to-choose-n8n-agency", "voice-multimodal-workflow-automation", "generative-ai-use-cases-sme", "ai-chatbot-cost-2026"],
     nearby: ["duesseldorf", "frankfurt", "hamburg"],
     content: {
       de: {
@@ -390,10 +390,10 @@ export const dachPlaces: GeoPlace[] = [
     kind: "city",
     name: { de: "Stuttgart" },
     area: { type: "City", name: "Stuttgart", containedIn: { type: "Country", name: "Germany" } },
-    updatedAt: "2026-12-16",
+    updatedAt: "2026-12-18",
     services: ["/services/workflow-automation", "/services/ai-automation", "/services/app-development"],
     caseStudies: ["aegisflow", "green-navigator"],
-    blogEn: ["generative-ai-use-cases-sme", "vision-language-action-models-robotics", "ai-agents-vs-workflow-automation"],
+    blogEn: ["alternatives-to-hiring-ai-engineer", "generative-ai-use-cases-sme", "vision-language-action-models-robotics", "ai-agents-vs-workflow-automation"],
     nearby: ["muenchen", "frankfurt", "zuerich"],
     content: {
       de: {
@@ -448,10 +448,10 @@ export const dachPlaces: GeoPlace[] = [
     kind: "city",
     name: { de: "Düsseldorf" },
     area: { type: "City", name: "Düsseldorf", containedIn: { type: "Country", name: "Germany" } },
-    updatedAt: "2026-12-16",
+    updatedAt: "2026-12-18",
     services: ["/services/workflow-automation", "/services/ai-chatbots-agents", "/services/web-development"],
     caseStudies: ["visapath", "aegisflow"],
-    blogEn: ["n8n-vs-make-vs-zapier-2026", "ai-automation-roi-calculation", "nextjs-vs-wordpress-business-website"],
+    blogEn: ["how-to-choose-n8n-agency", "n8n-vs-make-vs-zapier-2026", "ai-automation-roi-calculation", "nextjs-vs-wordpress-business-website"],
     nearby: ["koeln", "frankfurt", "hamburg"],
     content: {
       de: {
@@ -506,10 +506,10 @@ export const dachPlaces: GeoPlace[] = [
     kind: "city",
     name: { de: "Wien" },
     area: { type: "City", name: "Vienna", containedIn: { type: "Country", name: "Austria" } },
-    updatedAt: "2026-12-16",
+    updatedAt: "2026-12-18",
     services: ["/services/ai-chatbots-agents", "/services/workflow-automation", "/services/web-development"],
     caseStudies: ["visapath", "green-navigator"],
-    blogEn: ["gdpr-compliant-ai-chatbot", "rag-chatbot-company-knowledge", "website-cost-germany-2026"],
+    blogEn: ["offshore-vs-local-ai-agency", "gdpr-compliant-ai-chatbot", "rag-chatbot-company-knowledge", "website-cost-germany-2026"],
     nearby: ["muenchen", "zuerich", "berlin"],
     content: {
       de: {
@@ -564,10 +564,10 @@ export const dachPlaces: GeoPlace[] = [
     kind: "city",
     name: { de: "Zürich", en: "Zurich" },
     area: { type: "City", name: "Zurich", containedIn: { type: "Country", name: "Switzerland" } },
-    updatedAt: "2026-12-16",
+    updatedAt: "2026-12-18",
     services: ["/services/ai-automation", "/services/ai-chatbots-agents", "/services/workflow-automation"],
     caseStudies: ["aegisflow", "overwatch-ai"],
-    blogEn: ["gdpr-compliant-ai-chatbot", "open-weight-frontier-parity-distillation", "enterprise-agent-platform-integrations"],
+    blogEn: ["offshore-vs-local-ai-agency", "gdpr-compliant-ai-chatbot", "open-weight-frontier-parity-distillation", "enterprise-agent-platform-integrations"],
     nearby: ["muenchen", "stuttgart", "wien"],
     content: {
       de: {

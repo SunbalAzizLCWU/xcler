@@ -1,0 +1,858 @@
+[
+ {
+  "name": "blog-rag-finetune",
+  "cover": {
+   "word": "RAG",
+   "sub": "RAG vs fine-tuning",
+   "motif": "layers",
+   "motifArg": [
+    "Question",
+    "Retrieve passages",
+    "Ground the answer",
+    "Cite sources"
+   ],
+   "seed": 307
+  },
+  "diagrams": [
+   {
+    "suffix": "compare-en",
+    "label": "RAG vs fine-tuning",
+    "cards": [
+     {
+      "title": "RAG",
+      "color": "sage",
+      "items": [
+       "Answers from current documents",
+       "Update by re-indexing",
+       "Shows sources",
+       "Per-user permissions"
+      ],
+      "highlight": true
+     },
+     {
+      "title": "Fine-tuning",
+      "color": "terra",
+      "items": [
+       "Style, format, narrow tasks",
+       "Retrain to change",
+       "No citations",
+       "Needs many examples"
+      ]
+     },
+     {
+      "title": "Start here",
+      "color": "stone",
+      "items": [
+       "Prompting + RAG",
+       "Evaluation set",
+       "Fine-tune later if needed"
+      ]
+     }
+    ],
+    "footer": "Most business chatbots need RAG first."
+   },
+   {
+    "suffix": "compare-de",
+    "label": "RAG oder Fine-Tuning",
+    "cards": [
+     {
+      "title": "RAG",
+      "color": "sage",
+      "items": [
+       "Antworten aus aktuellen Dokumenten",
+       "Neu indexieren statt trainieren",
+       "Zeigt Quellen",
+       "Rechte pro Nutzer"
+      ],
+      "highlight": true
+     },
+     {
+      "title": "Fine-Tuning",
+      "color": "terra",
+      "items": [
+       "Stil, Format, enge Aufgaben",
+       "Neues Training bei Änderung",
+       "Keine Quellen",
+       "Viele Beispiele nötig"
+      ]
+     },
+     {
+      "title": "Einstieg",
+      "color": "stone",
+      "items": [
+       "Prompts + RAG",
+       "Testfragen",
+       "Fine-Tuning später bei Bedarf"
+      ]
+     }
+    ],
+    "footer": "Die meisten Unternehmens-Chatbots brauchen zuerst RAG."
+   }
+  ]
+ },
+ {
+  "name": "blog-hubspot-forms",
+  "cover": {
+   "word": "LEADS",
+   "sub": "Website forms to HubSpot",
+   "motif": "flow",
+   "motifArg": [
+    "Form",
+    "Validate",
+    "Dedupe",
+    "Qualify",
+    "HubSpot"
+   ],
+   "seed": 311
+  },
+  "diagrams": [
+   {
+    "suffix": "options-en",
+    "label": "Three ways to get form leads into HubSpot",
+    "cards": [
+     {
+      "title": "Built-in capture",
+      "color": "stone",
+      "items": [
+       "HubSpot tracking code",
+       "Simple forms",
+       "Quick start"
+      ]
+     },
+     {
+      "title": "Connector",
+      "color": "terra",
+      "items": [
+       "Zapier or Make.com",
+       "Several form tools",
+       "Basic mapping"
+      ]
+     },
+     {
+      "title": "Workflow",
+      "color": "sage",
+      "items": [
+       "n8n or Make.com webhook",
+       "Dedupe, enrich, AI scoring",
+       "Routing and alerts"
+      ],
+      "highlight": true
+     }
+    ],
+    "footer": "Always store lead source, UTM data and consent."
+   },
+   {
+    "suffix": "options-de",
+    "label": "Drei Wege von Formular zu HubSpot",
+    "cards": [
+     {
+      "title": "Bordmittel",
+      "color": "stone",
+      "items": [
+       "HubSpot-Tracking-Code",
+       "Einfache Formulare",
+       "Schneller Start"
+      ]
+     },
+     {
+      "title": "Connector",
+      "color": "terra",
+      "items": [
+       "Zapier oder Make.com",
+       "Mehrere Formular-Tools",
+       "Einfache Zuordnung"
+      ]
+     },
+     {
+      "title": "Workflow",
+      "color": "sage",
+      "items": [
+       "n8n- oder Make.com-Webhook",
+       "Dubletten, Anreicherung, KI",
+       "Zuweisung und Alarme"
+      ],
+      "highlight": true
+     }
+    ],
+    "footer": "Lead-Quelle, UTM-Daten und Einwilligung immer speichern."
+   }
+  ]
+ },
+ {
+  "name": "blog-voice-ivr",
+  "cover": {
+   "word": "VOICE",
+   "sub": "AI voice agent vs IVR",
+   "motif": "wave",
+   "seed": 313
+  },
+  "diagrams": [
+   {
+    "suffix": "compare-en",
+    "label": "AI voice agent vs IVR",
+    "cards": [
+     {
+      "title": "Classic IVR",
+      "color": "stone",
+      "items": [
+       "Keypad menu",
+       "Routes calls",
+       "Voicemail after hours",
+       "Fine for 2–3 choices"
+      ]
+     },
+     {
+      "title": "AI voice agent",
+      "color": "sage",
+      "items": [
+       "Natural speech",
+       "Answers, books, updates",
+       "Works 24/7",
+       "Summarised handoff"
+      ],
+      "highlight": true
+     },
+     {
+      "title": "Switch safely",
+      "color": "terra",
+      "items": [
+       "Start with overflow",
+       "Review transcripts weekly",
+       "Always offer a human"
+      ]
+     }
+    ],
+    "footer": "Disclose AI and follow call recording rules."
+   },
+   {
+    "suffix": "compare-de",
+    "label": "KI-Voice-Agent oder IVR",
+    "cards": [
+     {
+      "title": "Klassisches IVR",
+      "color": "stone",
+      "items": [
+       "Tastenmenü",
+       "Leitet weiter",
+       "Anrufbeantworter am Abend",
+       "Reicht für 2–3 Optionen"
+      ]
+     },
+     {
+      "title": "KI-Voice-Agent",
+      "color": "sage",
+      "items": [
+       "Natürliche Sprache",
+       "Beantwortet, bucht, aktualisiert",
+       "Rund um die Uhr",
+       "Übergabe mit Zusammenfassung"
+      ],
+      "highlight": true
+     },
+     {
+      "title": "Sicher umsteigen",
+      "color": "terra",
+      "items": [
+       "Mit Überlauf starten",
+       "Wöchentlich Transkripte prüfen",
+       "Immer Mensch erreichbar"
+      ]
+     }
+    ],
+    "footer": "KI kennzeichnen, Aufzeichnungsregeln beachten."
+   }
+  ]
+ },
+ {
+  "name": "blog-app-cost",
+  "cover": {
+   "word": "APP",
+   "sub": "App development cost 2026",
+   "motif": "blocks",
+   "motifArg": "MVP",
+   "seed": 317
+  },
+  "diagrams": [
+   {
+    "suffix": "drivers-en",
+    "label": "What drives app cost",
+    "cards": [
+     {
+      "title": "Scope",
+      "color": "sage",
+      "items": [
+       "Screens and flows",
+       "User roles",
+       "Platforms: web, iOS, Android"
+      ],
+      "highlight": true
+     },
+     {
+      "title": "Complexity",
+      "color": "terra",
+      "items": [
+       "Backend logic",
+       "Integrations and payments",
+       "Data protection"
+      ]
+     },
+     {
+      "title": "After launch",
+      "color": "stone",
+      "items": [
+       "Hosting and services",
+       "Store fees",
+       "Monthly maintenance"
+      ]
+     }
+    ],
+    "footer": "Keep version one focused on one job for one user."
+   },
+   {
+    "suffix": "drivers-de",
+    "label": "Was die Kosten einer App bestimmt",
+    "cards": [
+     {
+      "title": "Umfang",
+      "color": "sage",
+      "items": [
+       "Ansichten und Abläufe",
+       "Nutzerrollen",
+       "Plattformen: Web, iOS, Android"
+      ],
+      "highlight": true
+     },
+     {
+      "title": "Komplexität",
+      "color": "terra",
+      "items": [
+       "Backend-Logik",
+       "Schnittstellen und Zahlung",
+       "Datenschutz"
+      ]
+     },
+     {
+      "title": "Nach dem Launch",
+      "color": "stone",
+      "items": [
+       "Hosting und Dienste",
+       "Store-Gebühren",
+       "Monatliche Wartung"
+      ]
+     }
+    ],
+    "footer": "Version eins auf eine Aufgabe für einen Nutzer fokussieren."
+   }
+  ]
+ },
+ {
+  "name": "blog-shopify-automation",
+  "cover": {
+   "word": "ORDERS",
+   "sub": "Shopify order automation",
+   "motif": "store",
+   "motifArg": [
+    "Flow",
+    "n8n",
+    "Make",
+    "ERP"
+   ],
+   "seed": 331
+  },
+  "diagrams": [
+   {
+    "suffix": "compare-en",
+    "label": "Shopify Flow vs n8n or Make.com",
+    "cards": [
+     {
+      "title": "Shopify Flow",
+      "color": "stone",
+      "items": [
+       "Actions inside Shopify",
+       "Tag orders and customers",
+       "Low stock alerts"
+      ]
+     },
+     {
+      "title": "n8n or Make.com",
+      "color": "sage",
+      "items": [
+       "ERP, 3PL, accounting",
+       "Retries and alerts",
+       "AI steps"
+      ],
+      "highlight": true
+     },
+     {
+      "title": "Start with",
+      "color": "terra",
+      "items": [
+       "Most frequent manual step",
+       "Document every automation",
+       "Avoid duplicate triggers"
+      ]
+     }
+    ],
+    "footer": "Flow for inside Shopify, workflow tools for everything outside."
+   },
+   {
+    "suffix": "compare-de",
+    "label": "Shopify Flow oder n8n und Make.com",
+    "cards": [
+     {
+      "title": "Shopify Flow",
+      "color": "stone",
+      "items": [
+       "Aktionen in Shopify",
+       "Bestellungen und Kunden markieren",
+       "Bestandswarnungen"
+      ]
+     },
+     {
+      "title": "n8n oder Make.com",
+      "color": "sage",
+      "items": [
+       "ERP, Lager, Buchhaltung",
+       "Wiederholungen und Alarme",
+       "KI-Schritte"
+      ],
+      "highlight": true
+     },
+     {
+      "title": "Start mit",
+      "color": "terra",
+      "items": [
+       "Häufigstem Handgriff",
+       "Jede Automatisierung dokumentieren",
+       "Doppelte Auslöser vermeiden"
+      ]
+     }
+    ],
+    "footer": "Flow für innerhalb von Shopify, Workflow-Tools für alles außerhalb."
+   }
+  ]
+ },
+ {
+  "name": "blog-chatbot-kpis",
+  "cover": {
+   "word": "KPIs",
+   "sub": "Measure an AI chatbot",
+   "motif": "network",
+   "seed": 337
+  },
+  "diagrams": [
+   {
+    "suffix": "overview-en",
+    "label": "8 KPIs for an AI chatbot",
+    "cards": [
+     {
+      "title": "Quality",
+      "color": "sage",
+      "items": [
+       "Resolution rate",
+       "Answer accuracy (test set)",
+       "Customer satisfaction"
+      ],
+      "highlight": true
+     },
+     {
+      "title": "Handoffs",
+      "color": "stone",
+      "items": [
+       "Handoff rate",
+       "Handoff quality"
+      ]
+     },
+     {
+      "title": "Business",
+      "color": "terra",
+      "items": [
+       "Time saved",
+       "Leads and bookings",
+       "Cost per resolved conversation"
+      ]
+     }
+    ],
+    "footer": "Compare against a baseline from before launch."
+   },
+   {
+    "suffix": "overview-de",
+    "label": "8 KPIs für einen KI-Chatbot",
+    "cards": [
+     {
+      "title": "Qualität",
+      "color": "sage",
+      "items": [
+       "Lösungsquote",
+       "Antwortgenauigkeit (Testfragen)",
+       "Kundenzufriedenheit"
+      ],
+      "highlight": true
+     },
+     {
+      "title": "Übergaben",
+      "color": "stone",
+      "items": [
+       "Übergabequote",
+       "Übergabequalität"
+      ]
+     },
+     {
+      "title": "Geschäft",
+      "color": "terra",
+      "items": [
+       "Eingesparte Zeit",
+       "Leads und Termine",
+       "Kosten pro gelöstem Gespräch"
+      ]
+     }
+    ],
+    "footer": "Immer gegen einen Ausgangswert vor dem Start vergleichen."
+   }
+  ]
+ },
+ {
+  "name": "blog-ghl-hubspot",
+  "cover": {
+   "word": "CRM",
+   "sub": "GoHighLevel vs HubSpot",
+   "motif": "plugs",
+   "motifArg": {
+    "center": "CRM",
+    "ends": [
+     "SMS",
+     "Funnels",
+     "Booking",
+     "Email",
+     "Reports",
+     "Deals"
+    ]
+   },
+   "seed": 347
+  },
+  "diagrams": [
+   {
+    "suffix": "compare-en",
+    "label": "GoHighLevel vs HubSpot",
+    "cards": [
+     {
+      "title": "GoHighLevel",
+      "color": "terra",
+      "items": [
+       "All-in-one, flat pricing",
+       "SMS, booking, reviews",
+       "Agencies and local businesses"
+      ]
+     },
+     {
+      "title": "HubSpot",
+      "color": "sage",
+      "items": [
+       "Modular hubs, free CRM",
+       "Reporting and email marketing",
+       "B2B sales teams"
+      ],
+      "highlight": true
+     },
+     {
+      "title": "Either way",
+      "color": "stone",
+      "items": [
+       "Check data hosting and DPA",
+       "Add AI lead qualification",
+       "Connect with n8n or Make.com"
+      ]
+     }
+    ],
+    "footer": "Pricing changes often; check current plans."
+   },
+   {
+    "suffix": "compare-de",
+    "label": "GoHighLevel oder HubSpot",
+    "cards": [
+     {
+      "title": "GoHighLevel",
+      "color": "terra",
+      "items": [
+       "All-in-one, Pauschalpreis",
+       "SMS, Termine, Bewertungen",
+       "Agenturen und lokale Betriebe"
+      ]
+     },
+     {
+      "title": "HubSpot",
+      "color": "sage",
+      "items": [
+       "Modulare Hubs, kostenloses CRM",
+       "Reporting und E-Mail-Marketing",
+       "B2B-Vertriebsteams"
+      ],
+      "highlight": true
+     },
+     {
+      "title": "In jedem Fall",
+      "color": "stone",
+      "items": [
+       "Datenspeicherort und AVV prüfen",
+       "KI-Lead-Qualifizierung ergänzen",
+       "Mit n8n oder Make.com verbinden"
+      ]
+     }
+    ],
+    "footer": "Preise ändern sich häufig; aktuelle Tarife prüfen."
+   }
+  ]
+ },
+ {
+  "name": "blog-order-status",
+  "cover": {
+   "word": "WISMO",
+   "sub": "Where is my order? · AI chatbot",
+   "motif": "flow",
+   "motifArg": [
+    "Ask",
+    "Verify",
+    "Order",
+    "Tracking",
+    "Answer"
+   ],
+   "seed": 349
+  },
+  "diagrams": [
+   {
+    "suffix": "flow-en",
+    "label": "How an order status chatbot works",
+    "cards": [
+     {
+      "title": "Verify",
+      "color": "stone",
+      "items": [
+       "Order number + email or postcode",
+       "No data without a match"
+      ]
+     },
+     {
+      "title": "Look up",
+      "color": "sage",
+      "items": [
+       "Shop order status",
+       "Carrier tracking",
+       "Clear answer with link"
+      ],
+      "highlight": true
+     },
+     {
+      "title": "Exceptions",
+      "color": "terra",
+      "items": [
+       "No tracking movement",
+       "Lost or damaged parcel",
+       "Ticket + human handoff"
+      ]
+     }
+    ],
+    "footer": "Share only what is needed; never promise dates the carrier has not given."
+   },
+   {
+    "suffix": "flow-de",
+    "label": "So arbeitet ein Bestellstatus-Chatbot",
+    "cards": [
+     {
+      "title": "Prüfen",
+      "color": "stone",
+      "items": [
+       "Bestellnummer + E-Mail oder PLZ",
+       "Ohne Treffer keine Daten"
+      ]
+     },
+     {
+      "title": "Nachschlagen",
+      "color": "sage",
+      "items": [
+       "Bestellstatus im Shop",
+       "Sendungsverfolgung",
+       "Klare Antwort mit Link"
+      ],
+      "highlight": true
+     },
+     {
+      "title": "Ausnahmen",
+      "color": "terra",
+      "items": [
+       "Keine Sendungsbewegung",
+       "Verlorenes oder beschädigtes Paket",
+       "Ticket + Übergabe"
+      ]
+     }
+    ],
+    "footer": "Nur Nötiges nennen, keine Termine versprechen, die der Versender nicht nennt."
+   }
+  ]
+ },
+ {
+  "name": "blog-chatbot-timeline",
+  "cover": {
+   "word": "LAUNCH",
+   "sub": "How long an AI chatbot takes",
+   "motif": "timeline",
+   "motifArg": {
+    "points": [
+     "Discovery",
+     "Content",
+     "Build",
+     "Launch"
+    ],
+    "tag": "WEEKS"
+   },
+   "seed": 353
+  },
+  "diagrams": [
+   {
+    "suffix": "phases-en",
+    "label": "Typical AI chatbot timelines",
+    "cards": [
+     {
+      "title": "Days",
+      "color": "stone",
+      "items": [
+       "FAQ bot on a website",
+       "Approved answers"
+      ]
+     },
+     {
+      "title": "About 2–4 weeks",
+      "color": "sage",
+      "items": [
+       "RAG assistant on documents",
+       "Lead qualification with CRM"
+      ],
+      "highlight": true
+     },
+     {
+      "title": "Several weeks",
+      "color": "terra",
+      "items": [
+       "AI agent with several integrations",
+       "Voice agent on the phone"
+      ]
+     }
+    ],
+    "footer": "Delays usually come from content, approvals and system access, not the AI."
+   },
+   {
+    "suffix": "phases-de",
+    "label": "Typische Dauer eines KI-Chatbots",
+    "cards": [
+     {
+      "title": "Tage",
+      "color": "stone",
+      "items": [
+       "FAQ-Bot auf der Website",
+       "Freigegebene Antworten"
+      ]
+     },
+     {
+      "title": "Etwa 2–4 Wochen",
+      "color": "sage",
+      "items": [
+       "RAG-Assistent auf Dokumenten",
+       "Lead-Qualifizierung mit CRM"
+      ],
+      "highlight": true
+     },
+     {
+      "title": "Mehrere Wochen",
+      "color": "terra",
+      "items": [
+       "KI-Agent mit mehreren Schnittstellen",
+       "Voice-Agent am Telefon"
+      ]
+     }
+    ],
+    "footer": "Verzögerungen entstehen meist durch Inhalte, Freigaben und Zugänge, nicht durch die KI."
+   }
+  ]
+ },
+ {
+  "name": "blog-maintenance",
+  "cover": {
+   "word": "CARE",
+   "sub": "Website maintenance per month",
+   "motif": "shield",
+   "motifArg": "UPDATED",
+   "seed": 359
+  },
+  "diagrams": [
+   {
+    "suffix": "tiers-en",
+    "label": "What website maintenance includes",
+    "cards": [
+     {
+      "title": "Basic",
+      "color": "stone",
+      "items": [
+       "Updates",
+       "Daily backups",
+       "Security and uptime monitoring"
+      ]
+     },
+     {
+      "title": "Standard",
+      "color": "sage",
+      "items": [
+       "Form and integration checks",
+       "Performance and Core Web Vitals",
+       "Monthly report"
+      ],
+      "highlight": true
+     },
+     {
+      "title": "Extended",
+      "color": "terra",
+      "items": [
+       "Content changes",
+       "Support hours",
+       "Faster response times"
+      ]
+     }
+    ],
+    "footer": "XCLER maintenance starts from €50 per month."
+   },
+   {
+    "suffix": "tiers-de",
+    "label": "Was Website-Wartung umfasst",
+    "cards": [
+     {
+      "title": "Basis",
+      "color": "stone",
+      "items": [
+       "Updates",
+       "Tägliche Backups",
+       "Sicherheits- und Uptime-Monitoring"
+      ]
+     },
+     {
+      "title": "Standard",
+      "color": "sage",
+      "items": [
+       "Formulare und Schnittstellen prüfen",
+       "Ladezeit und Core Web Vitals",
+       "Monatsbericht"
+      ],
+      "highlight": true
+     },
+     {
+      "title": "Erweitert",
+      "color": "terra",
+      "items": [
+       "Inhaltsänderungen",
+       "Support-Stunden",
+       "Schnellere Reaktionszeiten"
+      ]
+     }
+    ],
+    "footer": "Wartung bei XCLER ab 50 € pro Monat."
+   }
+  ]
+ }
+]

@@ -1,12 +1,17 @@
 # After every successful Vercel production deploy, tell IndexNow (Bing, Yandex, Seznam, Naver …)
 # about pages changed in the last 3 days. Needs the repository secret CRON_SECRET, set to the
 # same value as the CRON_SECRET environment variable in Vercel. Without it the job is skipped.
+#
+# Blog posts can be back-dated (publishedAt in the past), so their sitemap lastmod is old and the
+# date filter alone would miss them. The job therefore also sends every blog post file added or
+# edited in commits from the last 3 days, read from git history.
 name: IndexNow ping after deploy
 
 on:
   deployment_status:
 
-permissions: {}
+permissions:
+  contents: read
 
 jobs:
   ping:
@@ -14,6 +19,15 @@ jobs:
     runs-on: ubuntu-latest
     timeout-minutes: 5
     steps:
+      - name: Check out the deployed commit (history only, no file contents)
+        uses: actions/checkout@v4
+        with:
+          ref: ${{ github.event.deployment.sha }}
+          fetch-depth: 0
+          filter: blob:none
+          sparse-checkout: .github
+          persist-credentials: false
+
       - name: Submit changed URLs to IndexNow
         env:
           CRON_SECRET: ${{ secrets.CRON_SECRET }}
@@ -22,7 +36,14 @@ jobs:
             echo "CRON_SECRET repository secret is not set; skipping IndexNow ping."
             exit 0
           fi
+          posts=$(git log --since="3 days ago" --diff-filter=AM --name-only --pretty=format: -- \
+              'xcler-dev/content/blog/en/*.md' 'xcler-dev/content/blog/de/*.md' \
+            | sed -nE 's#^xcler-dev/content/blog/(en|de)/([a-z0-9-]+)\.md$#\1/\2#p' \
+            | sort -u | paste -sd, -)
+          echo "Blog posts changed in the last 3 days: ${posts:-none}"
           sleep 20
-          curl --fail-with-body -sS --max-time 60 \
+          curl --fail-with-body -sS --max-time 60 --get \
             -H "Authorization: Bearer $CRON_SECRET" \
-            "https://xcler.dev/api/indexnow?days=3"
+            --data-urlencode "days=3" \
+            --data-urlencode "posts=$posts" \
+            "https://xcler.dev/api/indexnow"

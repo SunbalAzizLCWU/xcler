@@ -60,7 +60,7 @@ Ask your tax adviser first: many firms have fixed requirements for how documents
 
 ## Where XCLER fits
 
-XCLER builds workflow automation with n8n and Make.com, including AI extraction, approvals and handover to accounting systems, aligned with your tax adviser. Workflow automation starts from €200, with a fixed price after a free discovery call. Read more about [e-invoicing in Germany from 2027](/en/blog/e-invoicing-germany-2027-automation), [workflow automation](/en/services/workflow-automation) and our page for [Frankfurt](/en/ai-agency/frankfurt).
+XCLER builds workflow automation with n8n and Make.com, including AI extraction, approvals and handover to accounting systems, aligned with your tax adviser. Workflow automation starts from €200, with a fixed price after a free discovery call. Read more about [e-invoicing in Germany from 2027](/en/blog/e-invoicing-germany-2027-automation), [workflow automation](/en/services/workflow-automation) and our page for [DACH companies](/en/ai-agency-dach).
 
 ## Bottom line
 

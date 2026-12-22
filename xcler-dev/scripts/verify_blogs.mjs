@@ -25,7 +25,8 @@ const STATIC_PATHS = new Set([
   "/en/about", "/en/blog", "/en/pricing", "/en/contact",
   "/ki-agentur", "/en/ai-agency-dach", "/en/ai-agency-usa",
   ...["berlin", "muenchen", "hamburg", "frankfurt", "koeln", "stuttgart", "duesseldorf", "wien", "zuerich"].map((c) => `/ki-agentur/${c}`),
-  ...["berlin", "muenchen", "hamburg", "frankfurt", "koeln", "stuttgart", "duesseldorf", "wien", "zuerich",
+  // English DACH pages exist only for these cities; the other DACH cities are German-only.
+  ...["berlin", "muenchen", "zuerich",
     "florida", "miami", "tampa", "orlando", "jacksonville", "california", "los-angeles", "san-francisco", "san-diego",
     "san-jose", "new-york", "austin", "chicago", "seattle", "boston"].map((c) => `/en/ai-agency/${c}`),
 ]);

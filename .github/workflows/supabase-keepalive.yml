@@ -45,10 +45,10 @@ jobs:
         env:
           CRON_SECRET: ${{ secrets.CRON_SECRET }}
         run: |
-          code=$(curl -s -o /dev/null -w '%{http_code}' --max-time 30 \
+          code=$(curl -s -o route.json -w '%{http_code}' --max-time 30 \
             -H "Authorization: Bearer $CRON_SECRET" \
             https://xcler.dev/api/cron/supabase-keepalive || true)
-          echo "xcler.dev keep-alive route: HTTP $code"
+          echo "xcler.dev keep-alive route: HTTP $code $(head -c 300 route.json 2>/dev/null)"
           if [ "$code" != "200" ]; then
             echo "::warning::The Vercel keep-alive route returned HTTP $code; the direct ping above still keeps Supabase active."
           fi

@@ -1,0 +1,54 @@
+name: Supabase keep-alive
+
+# Free Supabase projects pause after 7 days without enough activity. This runs
+# twice a day straight against the Supabase REST API, so it does not depend on
+# the Vercel cron. It also calls the site's own keep-alive route and reports
+# whether that path works, without failing the job on it.
+
+on:
+  schedule:
+    - cron: "23 5,17 * * *"
+  workflow_dispatch:
+
+permissions:
+  contents: read
+
+jobs:
+  ping:
+    runs-on: ubuntu-latest
+    timeout-minutes: 5
+    steps:
+      - name: Query Supabase tables
+        env:
+          SUPABASE_URL: ${{ secrets.SUPABASE_URL }}
+          SUPABASE_SERVICE_KEY: ${{ secrets.SUPABASE_SERVICE_KEY }}
+        run: |
+          set -euo pipefail
+          if [ -z "${SUPABASE_URL}" ] || [ -z "${SUPABASE_SERVICE_KEY}" ]; then
+            echo "::error::SUPABASE_URL or SUPABASE_SERVICE_KEY secret is missing"
+            exit 1
+          fi
+          base="${SUPABASE_URL%/}"
+          failed=0
+          for table in kb_documents leads; do
+            code=$(curl -s -o /dev/null -w '%{http_code}' --max-time 20 \
+              "$base/rest/v1/$table?select=id&limit=1" \
+              -H "apikey: $SUPABASE_SERVICE_KEY" \
+              -H "Authorization: Bearer $SUPABASE_SERVICE_KEY")
+            echo "$table: HTTP $code"
+            [ "$code" = "200" ] || failed=1
+          done
+          exit $failed
+
+      - name: Check the site's keep-alive route
+        if: always()
+        env:
+          CRON_SECRET: ${{ secrets.CRON_SECRET }}
+        run: |
+          code=$(curl -s -o /dev/null -w '%{http_code}' --max-time 30 \
+            -H "Authorization: Bearer $CRON_SECRET" \
+            https://xcler.dev/api/cron/supabase-keepalive || true)
+          echo "xcler.dev keep-alive route: HTTP $code"
+          if [ "$code" != "200" ]; then
+            echo "::warning::The Vercel keep-alive route returned HTTP $code; the direct ping above still keeps Supabase active."
+          fi
